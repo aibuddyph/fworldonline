@@ -1,1 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fatima Biston | Author, Founder & Entrepreneur</title>
+<meta name="description" content="Meet Fatima Biston, author of The Hidden Key – 2027. Discover her journey in entrepreneurship, leadership, personal growth and writing.">
+<meta name="author" content="Fatima Biston">
+<meta property="og:title" content="Fatima Biston | Official Author Profile">
+<meta property="og:description" content="The woman behind the words. Author, founder, entrepreneur and mentor.">
+<meta property="og:image" content="https://www.fworld.online/Founder.picture.jpg">
+<meta property="og:type" content="profile">
+
+<style>
+:root {
+--black:#111;
+--white:#fff;
+--gray:#777;
+--line:#e8e8e8;
+--gold:#b99a62;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+color:var(--black);
+background:#fff;
+}
+a {color:inherit;text-decoration:none}
+header {
+background:#fff;
+border-bottom:1px solid var(--line);
+padding:20px 7%;
+}
+.nav {
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+}
+.logo {
+font-size:21px;
+font-weight:900;
+letter-spacing:3px;
+}
+nav {
+display:flex;
+gap:25px;
+font-size:12px;
+font-weight:700;
+letter-spacing:1px;
+}
+nav a:hover {color:var(--gold)}
+.hero {
+background:var(--black);
+color:white;
+padding:75px 7%;
+}
+.hero-inner {
+max-width:1150px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 0.85fr;
+gap:65px;
+align-items:center;
+}
+.eyebrow {
+color:var(--gold);
+font-size:11px;
+letter-spacing:3px;
+font-weight:bold;
+}
+.hero h1 {
+font-size:clamp(48px,7vw,82px);
+line-height:.95;
+margin:22px 0;
+letter-spacing:-3px;
+}
+.hero h1 span {color:var(--gold)}
+.hero p {
+color:#ccc;
+line-height:1.9;
+max-width:520px;
+font-size:15px;
+}
+.hero-photo {
+width:100%;
+max-height:520px;
+aspect-ratio:4/5;
+object-fit:cover;
+object-position:center;
+filter:grayscale(100%);
+border:1px solid #444;
+}
+.hero-caption {
+color:#aaa;
+font-size:10px;
+letter-spacing:2px;
+margin-top:12px;
+}
+.section {
+padding:85px 7%;
+}
+.wrap {
+max-width:1050px;
+margin:auto;
+}
+.section-label {
+color:var(--gold);
+font-size:11px;
+font-weight:bold;
+letter-spacing:3px;
+}
+.section h2 {
+font-size:clamp(30px,4vw,45px);
+margin:15px 0 25px;
+letter-spacing:-1px;
+}
+.bio {
+max-width:850px;
+font-size:16px;
+color:#555;
+line-height:2;
+}
+.bio p {margin-bottom:22px}
+.divider {
+width:55px;
+height:2px;
+background:var(--gold);
+margin:30px 0;
+}
+.values {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-top:35px;
+}
+.value {
+padding:28px;
+border:1px solid var(--line);
+}
+.value small {
+color:var(--gold);
+font-weight:bold;
+letter-spacing:2px;
+}
+.value h3 {font-size:19px}
+.value p {
+color:var(--gray);
+font-size:13px;
+line-height:1.8;
+}
+.book-section {
+background:#111;
+color:white;
+padding:80px 7%;
+}
+.book-inner {
+max-width:950px;
+margin:auto;
+display:grid;
+grid-template-columns:0.75fr 1fr;
+gap:55px;
+align-items:center;
+}
+.book-cover {
+background:#080808;
+border:1px solid #806a43;
+min-height:380px;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:30px;
+text-align:center;
+box-shadow:12px 12px 0 #282828;
+}
+.book-cover .key {
+font-size:60px;
+color:#c7a65d;
+margin:25px;
+}
+.book-cover h2 {
+color:#d4b56e;
+font-size:27px;
+letter-spacing:3px;
+}
+.book-cover p {
+color:#d4b56e;
+letter-spacing:4px;
+font-size:12px;
+}
+.book-info h2 {
+font-size:40px;
+line-height:1.1;
+}
+.book-info p {
+color:#bbb;
+line-height:1.9;
+}
+.book-info .author {
+color:var(--gold);
+letter-spacing:2px;
+font-size:12px;
+}
+.journal-cta {
+background:#f6f6f4;
+text-align:center;
+padding:75px 7%;
+}
+.button {
+display:inline-block;
+padding:15px 25px;
+background:#111;
+color:white;
+font-size:11px;
+letter-spacing:1.5px;
+font-weight:bold;
+margin-top:15px;
+transition:.2s;
+}
+.button:hover {
+background:var(--gold);
+color:#111;
+}
+footer {
+background:#111;
+color:#aaa;
+padding:30px 7%;
+text-align:center;
+font-size:11px;
+letter-spacing:1px;
+}
+footer a {color:white}
+@media(max-width:750px) {
+header {padding:18px 6%}
+nav {gap:12px;font-size:10px}
+.hero {padding:55px 7%}
+.hero-inner,.book-inner {
+grid-template-columns:1fr;
+gap:35px;
+}
+.hero-photo {max-height:470px}
+.section {padding:60px 7%}
+.values {grid-template-columns:1fr}
+.book-cover {max-width:330px;margin:auto;width:100%}
+.book-info {text-align:center}
+}
+@media(max-width:420px) {
+nav {gap:9px;font-size:9px}
+.logo {font-size:17px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<a class="logo" href="index.html">FWORLD</a>
+<nav>
+<a href="journal.html">JOURNAL</a>
+<a href="#about">ABOUT</a>
+<a href="#book">MY BOOK</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="hero-inner">
+<div>
+<div class="eyebrow">FWORLD JOURNAL PRESENTS</div>
+<h1>FATIMA<br><span>BISTON.</span></h1>
+<p>
+Author. Founder. Entrepreneur. Mentor.
+A woman shaped by experiences, driven by purpose,
+and inspired by the lessons that life continues to teach.
+</p>
+<p>
+Welcome to my world — where stories become lessons
+and experiences become words worth sharing.
+</p>
+</div>
+
+<div>
+<img
+src="Founder.picture.jpg"
+alt="Fatima Biston - Author and Founder"
+class="hero-photo"
+>
+<div class="hero-caption">
+THE WOMAN BEHIND THE WORDS
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="wrap">
+<div class="section-label">MY STORY</div>
+<h2>Beyond Business.<br>Beyond the Pages.</h2>
+
+<div class="divider"></div>
+
+<div class="bio">
+<p>
+Fatima Biston is an entrepreneur, mentor, and writer
+whose journey has been shaped by experiences in business,
+leadership, relationships, and personal growth.
+</p>
+
+<p>
+With a background in Business and Marketing from
+Ateneo de Davao University, she has spent years building
+businesses, developing people, mentoring aspiring leaders,
+and exploring opportunities across different industries.
+</p>
+
+<p>
+Her professional journey has taught her valuable lessons
+about resilience, discipline, leadership, and the importance
+of believing in one's own potential.
+</p>
+
+<p>
+Beyond business, Fatima finds inspiration in the realities
+of everyday life — unexpected turns, difficult decisions,
+meaningful connections, disappointments, and moments of
+rediscovery that shape who we become.
+</p>
+
+<p>
+Her writing reflects a personal philosophy: life's most
+important lessons are not always found in success, but
+often in the experiences that challenge us to think
+differently, stand stronger, and understand ourselves better.
+</p>
+
+<p>
+Through her words, she hopes to encourage people to pause,
+reflect, embrace their experiences, and discover the
+strength within themselves.
+</p>
+</div>
+</div>
+</section>
+
+<section class="section" style="background:#f7f7f5">
+<div class="wrap">
+<div class="section-label">WHAT DEFINES MY JOURNEY</div>
+<h2>Lessons That Shape Us.</h2>
+
+<div class="values">
+<div class="value">
+<small>01 / LEADERSHIP</small>
+<h3>Empower People</h3>
+<p>
+Building confidence, developing leaders, and
+helping people recognize their potential.
+</p>
+</div>
+
+<div class="value">
+<small>02 / ENTREPRENEURSHIP</small>
+<h3>Build With Purpose</h3>
+<p>
+Turning ideas into opportunities through courage,
+discipline, creativity, and determination.
+</p>
+</div>
+
+<div class="value">
+<small>03 / PERSONAL GROWTH</small>
+<h3>Keep Becoming</h3>
+<p>
+Learning from experiences, embracing change,
+and finding meaning in every chapter of life.
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="book-section" id="book">
+<div class="book-inner">
+
+<div class="book-cover">
+<div class="eyebrow">A BOOK BY FATIMA BISTON</div>
+<h2>THE HIDDEN KEY</h2>
+<div class="key">⚿</div>
+<p>2027</p>
+</div>
+
+<div class="book-info">
+<div class="author">MY BOOK • 2027</div>
+<h2>THE HIDDEN KEY</h2>
+<p>
+A collection of 43 laws drawn from life's experiences,
+reflections, and lessons.
+</p>
+<p>
+More than a book, it is an invitation to reflect,
+set intentions, write your goals, and create your
+own meaningful chapters.
+</p>
+<p>
+Because sometimes, the key we are searching for
+has been within us all along.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="journal-cta">
+<div class="wrap">
+<div class="section-label">FWORLD JOURNAL</div>
+<h2>Stories. Lessons. Real Life.</h2>
+<p>
+Explore more thoughts, reflections, and stories
+from the FWORLD Journal.
+</p>
+<a class="button" href="journal.html">
+BACK TO FWORLD JOURNAL →
+</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 FATIMA BISTON • FWORLD JOURNAL</p>
+<a href="https://www.fworld.online/">WWW.FWORLD.ONLINE</a>
+</footer>
+
+</body>
+</html>
 
