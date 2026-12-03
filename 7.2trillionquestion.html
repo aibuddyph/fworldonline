@@ -16,342 +16,281 @@
 <meta name="theme-color" content="#ffffff">
 
 <style>
-* {
-box-sizing: border-box;
-margin: 0;
-padding: 0;
+:root {
+--blue: #1677d2;
+--black: #111;
+--gray: #666;
+--line: #e8e8e8;
 }
 
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
 body {
+margin: 0;
 background: #fff;
-color: #222;
-font-family: Georgia, "Times New Roman", serif;
+color: var(--black);
+font-family: Arial, Helvetica, sans-serif;
 line-height: 1.8;
 }
 
-a {
-color: #168bd2;
-text-decoration: none;
-}
-
-a:hover {
-text-decoration: underline;
-}
-
-.header {
-max-width: 850px;
-margin: auto;
-padding: 25px 25px 18px;
-border-bottom: 1px solid #ddd;
+header {
+padding: 17px 6%;
+border-bottom: 1px solid var(--line);
 display: flex;
 justify-content: space-between;
 align-items: center;
-gap: 15px;
+flex-wrap: wrap;
+gap: 14px;
 }
 
-.logo {
-font-family: Arial, sans-serif;
-font-weight: 800;
-font-size: 25px;
+.brand {
+font-size: 23px;
+font-weight: 900;
 letter-spacing: 3px;
 }
 
-.logo span {
-color: #168bd2;
+.brand span { color: var(--blue); }
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
 }
 
-.header-label {
-font-family: Arial, sans-serif;
-font-size: 11px;
-letter-spacing: 2px;
-color: #777;
-font-weight: bold;
-}
-
-.article {
-max-width: 850px;
-margin: 45px auto 65px;
-padding: 0 25px;
-}
-
-.issue-number {
-font-family: Arial, sans-serif;
+nav a {
+text-decoration: none;
+color: #111;
 font-size: 11px;
 font-weight: bold;
-letter-spacing: 2px;
-color: #168bd2;
-margin-bottom: 18px;
+letter-spacing: 1px;
+}
+
+nav a:hover { color: var(--blue); }
+
+.container {
+max-width: 900px;
+padding: 35px 22px 65px;
+margin: auto;
+}
+
+.kicker {
+color: var(--blue);
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 3px;
 }
 
 h1 {
-font-family: Arial, sans-serif;
-font-size: clamp(34px, 6vw, 53px);
-line-height: 1.13;
-color: #168bd2;
-margin-bottom: 15px;
-letter-spacing: -1px;
+font-size: clamp(38px, 7vw, 68px);
+line-height: 1.05;
+letter-spacing: -2px;
+margin: 15px 0;
 }
 
 .subtitle {
-font-size: 22px;
-line-height: 1.45;
-color: #444;
-margin-bottom: 22px;
-}
-
-.byline {
-font-family: Arial, sans-serif;
-font-size: 11px;
-color: #777;
-letter-spacing: 1px;
-border-top: 1px solid #ddd;
-border-bottom: 1px solid #ddd;
-padding: 13px 0;
-margin-bottom: 25px;
-}
-
-figure {
-margin: 25px 0 30px;
-}
-
-figure img {
-width: 100%;
-height: auto;
-display: block;
-}
-
-figcaption {
-font-family: Arial, sans-serif;
-font-size: 11px;
-color: #777;
-margin-top: 8px;
+font-size: clamp(19px, 3vw, 24px);
+color: #555;
 line-height: 1.5;
 }
 
-.share-area {
-text-align: center;
-margin: 30px 0 40px;
+.meta {
+color: #777;
+font-size: 11px;
+margin: 20px 0;
+letter-spacing: 1px;
 }
 
-.share-button {
-display: inline-block;
-background: #168bd2;
-color: white;
-font-family: Arial, sans-serif;
-font-size: 12px;
-font-weight: bold;
-letter-spacing: 1.5px;
-padding: 14px 30px;
-border-radius: 3px;
-transition: .2s ease;
+figure { margin: 28px 0; }
+
+figure img {
+display: block;
+width: 100%;
+max-height: 430px;
+object-fit: cover;
+border-radius: 4px;
 }
 
-.share-button:hover {
-background: #111;
-color: white;
-text-decoration: none;
-}
+.hero img { max-height: 470px; }
 
-p {
-font-size: 17px;
-margin-bottom: 20px;
-}
-
-.intro {
-font-size: 21px;
-line-height: 1.7;
-margin-bottom: 25px;
+figcaption {
+color: #777;
+font-size: 11px;
+line-height: 1.5;
+margin-top: 8px;
 }
 
 h2 {
-font-family: Arial, sans-serif;
-color: #168bd2;
-font-size: 24px;
+font-size: 28px;
 line-height: 1.3;
-margin: 42px 0 17px;
+margin-top: 48px;
 }
+
+h3 { font-size: 19px; }
+
+p { font-size: 16px; }
 
 .highlight {
-border-left: 4px solid #168bd2;
-background: #f5f9fc;
-padding: 20px 23px;
-margin: 28px 0;
+border-left: 4px solid var(--blue);
+background: #f4f8fd;
+padding: 20px;
+margin: 30px 0;
+font-size: 19px;
+font-weight: bold;
+line-height: 1.5;
 }
 
-.highlight strong {
-display: block;
-color: #168bd2;
-font-family: Arial, sans-serif;
-font-size: 36px;
+.budget-card {
+background: #f4f8fd;
+text-align: center;
+padding: 30px 15px;
+margin: 30px 0;
+}
+
+.budget-number {
+color: var(--blue);
+font-size: clamp(42px, 9vw, 68px);
+font-weight: 900;
 line-height: 1.2;
-margin-bottom: 5px;
 }
 
-.highlight small {
-font-family: Arial, sans-serif;
-color: #666;
+.budget-label {
+font-size: 12px;
+letter-spacing: 2px;
+font-weight: bold;
+}
+
+table {
+border-collapse: collapse;
+width: 100%;
+margin: 25px 0;
+font-size: 14px;
+}
+
+th {
+background: #111;
+color: #fff;
+text-align: left;
+}
+
+th, td {
+padding: 13px 10px;
+border-bottom: 1px solid #ddd;
+}
+
+td:last-child, th:last-child {
+text-align: right;
+}
+
+tr:nth-child(even) { background: #f6f8fb; }
+
+.small-note {
+color: #777;
 font-size: 12px;
 }
 
 .question {
-border-left: 4px solid #168bd2;
-padding: 18px 22px;
-margin: 28px 0;
-background: #f5f9fc;
-font-size: 21px;
-font-style: italic;
+background: #111;
+color: white;
+padding: 28px;
+margin: 35px 0;
 }
 
-ul {
-padding-left: 25px;
-margin: 10px 0 25px;
-}
-
-li {
-font-size: 16px;
-margin-bottom: 8px;
-}
-
-.sources {
-border-top: 1px solid #ddd;
-padding-top: 22px;
-margin-top: 45px;
-}
-
-.sources h2 {
+.question h2 {
+color: #66b0ff;
 margin-top: 0;
 }
 
-.sources li {
-font-family: Arial, sans-serif;
+.question p { font-size: 18px; }
+
+.sources {
+background: #f6f6f6;
+padding: 22px;
+margin-top: 35px;
+}
+
+.sources a {
+display: block;
+margin: 12px 0;
+color: #126bc0;
 font-size: 13px;
 overflow-wrap: anywhere;
 }
 
-.editorial-note {
-border-top: 3px solid #168bd2;
-background: #f6f6f6;
-padding: 22px;
-margin-top: 40px;
-}
-
-.editorial-note h3 {
-font-family: Arial, sans-serif;
-font-size: 13px;
+.share {
+display: block;
+background: #1877f2;
+color: white;
+padding: 17px;
+text-align: center;
+text-decoration: none;
+font-weight: bold;
 letter-spacing: 1px;
-margin-bottom: 10px;
+border-radius: 4px;
+margin: 35px 0;
+transition: .2s;
 }
 
-.editorial-note p {
-font-family: Arial, sans-serif;
-font-size: 12px;
-line-height: 1.7;
-color: #555;
-margin: 0;
+.share:hover {
+background: #075fc9;
+transform: translateY(-2px);
 }
 
-.closing {
-font-size: 23px;
-line-height: 1.5;
+.disclaimer {
 border-top: 1px solid #ddd;
-padding-top: 25px;
+padding-top: 20px;
 margin-top: 35px;
-}
-
-.closing strong {
-color: #168bd2;
+font-size: 12px;
+color: #666;
 }
 
 footer {
 background: #111;
-color: #fff;
+color: white;
 text-align: center;
-padding: 30px 20px;
-font-family: Arial, sans-serif;
+padding: 32px 15px;
 }
 
-.footer-logo {
-font-size: 23px;
-font-weight: bold;
-letter-spacing: 4px;
-margin-bottom: 7px;
+footer strong {
+font-size: 21px;
+letter-spacing: 3px;
 }
 
-.footer-tagline {
-color: #168bd2;
-font-size: 10px;
-font-weight: bold;
-letter-spacing: 2px;
-}
+footer span { color: #66b0ff; }
 
-.footer-copy {
+footer p {
+font-size: 11px;
 color: #aaa;
-font-size: 10px;
-margin-top: 14px;
-letter-spacing: 1px;
 }
 
-@media(max-width: 600px) {
-.header {
-padding: 20px 18px;
+@media(max-width:600px) {
+header { padding: 15px 18px; }
+nav { gap: 13px; }
+nav a { font-size: 10px; }
+.container { padding: 28px 18px 50px; }
+h2 { font-size: 24px; }
+figure img { max-height: 280px; }
+table { font-size: 12px; }
+th, td { padding: 10px 7px; }
 }
-
-.logo {
-font-size: 21px;
-}
-
-.header-label {
-font-size: 9px;
-letter-spacing: 1px;
-}
-
-.article {
-margin-top: 30px;
-padding: 0 18px;
-}
-
-h1 {
-font-size: 36px;
-}
-
-.subtitle {
-font-size: 19px;
-}
-
-p {
-font-size: 16px;
-}
-
-.intro {
-font-size: 19px;
-}
-
-h2 {
-font-size: 21px;
-}
-
-.share-button {
-display: block;
-width: 100%;
-}
-}
-  
 </style>
 </head>
 
 <body>
 
-<header class="header">
-<div class="logo">MERI<span>DIAN</span></div>
-<div class="header-label">INDEPENDENT EDITORIAL PUBLICATION</div>
+<header>
+<div class="brand">FWORLD <span>MERIDIAN</span></div>
+
+<nav>
+<a href="meridian.html">MERIDIAN</a>
+
+</nav>
 </header>
 
-<main class="article">
+<main class="container">
 
-<div class="issue-number">
-VOL. 01 | ISSUE 006 | DECEMBER 2026
-</div>
-
+<div class="kicker">MERIDIAN | ISSUE 006</div>
 
 <h1>THE ₱7.2-TRILLION QUESTION</h1>
 
@@ -761,13 +700,10 @@ or prejudge any person or institution.
 </main>
 
 <footer>
-<div class="footer-logo">MERIDIAN</div>
-<div class="footer-tagline">WHERE PERSPECTIVE MEETS TRUTH</div>
-<div class="footer-copy">
-© 2026 FWORLD ONLINE. ALL RIGHTS RESERVED.
-</div>
+<strong>FWORLD <span>MERIDIAN</span></strong>
+<p>WHERE PERSPECTIVE MEETS TRUTH</p>
+<p>© 2026 FWORLD ONLINE. ALL RIGHTS RESERVED.</p>
 </footer>
 
 </body>
 </html>
-
