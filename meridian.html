@@ -146,18 +146,20 @@ DROPDOWN MENU
 display: none;
 position: absolute;
 top: 100%;
-left: 0;
-right: auto;
+left: auto;
+right: 0;
 min-width: 250px;
-background: #fff;
-border: 1px solid #e5e5e5;
-box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-z-index: 99999;
+background: #ffffff;
+border: 1px solid #dddddd;
+box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+z-index: 999999;
 text-align: left;
 }
 
 .issue-menu.show {
-display: block;
+display: block !important;
+visibility: visible !important;
+opacity: 1 !important;
 }
 
 .issue-menu a {
