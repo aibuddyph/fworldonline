@@ -55,36 +55,51 @@ font:10px Arial,sans-serif;
 letter-spacing:2px;
 }
 
-/* NAVIGATION */
+
+
+/* =================================
+MERIDIAN NAVIGATION
+================================= */
 
 .meridian-nav {
 display: flex;
+justify-content: flex-start;
 align-items: center;
-gap: 25px;
+gap: 22px;
+width: 100%;
+text-align: left;
 font-family: Arial, sans-serif;
+position: relative;
 }
 
-.meridian-nav a {
+.meridian-nav > a {
 color: #111;
 text-decoration: none;
 font-size: 13px;
 font-weight: 700;
+letter-spacing: 0.5px;
 }
 
-.meridian-nav a:hover {
+.meridian-nav > a:hover {
 color: #2584D8;
 }
 
+/* =================================
+ISSUE DROPDOWN
+================================= */
+
 .issue-dropdown {
 position: relative;
+display: inline-block;
 }
 
 .issue-dropbtn {
-background: none;
+background: transparent;
 border: none;
 color: #111;
 font-size: 13px;
 font-weight: 700;
+letter-spacing: 0.5px;
 cursor: pointer;
 padding: 10px 0;
 }
@@ -93,15 +108,27 @@ padding: 10px 0;
 color: #2584D8;
 }
 
+.issue-dropbtn span {
+color: #2584D8;
+margin-left: 4px;
+}
+
+/* =================================
+DROPDOWN MENU
+================================= */
+
 .issue-menu {
 display: none;
 position: absolute;
 top: 100%;
 left: 0;
 right: auto;
-min-width: 245px;
-display: none;
-z-index: 9999;
+min-width: 250px;
+background: #fff;
+border: 1px solid #e5e5e5;
+box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+z-index: 99999;
+text-align: left;
 }
 
 .issue-menu.show {
@@ -112,8 +139,15 @@ display: block;
 display: block;
 padding: 14px 16px;
 color: #111;
-border-bottom: 1px solid #eee;
+text-decoration: none;
+font-size: 13px;
+font-weight: 700;
 line-height: 1.5;
+border-bottom: 1px solid #eee;
+}
+
+.issue-menu a:last-child {
+border-bottom: none;
 }
 
 .issue-menu a:hover {
@@ -125,61 +159,33 @@ color: #2584D8;
 display: block;
 color: #2584D8;
 font-size: 10px;
+font-weight: 700;
 margin-bottom: 3px;
 }
 
-@media (max-width: 600px) {
-.meridian-nav {
-gap: 16px;
-}
+/* =================================
+MOBILE RESPONSIVE
+================================= */
 
-.issue-menu {
-left: 0;
-min-width: 220px;
-}
-
+@media screen and (max-width: 600px) {
 
 .meridian-nav {
-display: flex;
 justify-content: flex-start;
-align-items: center;
-gap: 22px;
+gap: 18px;
 width: 100%;
 }
 
-.issue-dropdown {
-position: relative;
+.meridian-nav > a,
+.issue-dropbtn {
+font-size: 12px;
 }
 
 .issue-menu {
-display: none;
-position: absolute;
-top: 100%;
+min-width: 225px;
 left: 0;
-left: auto;
-min-width: 245px;
-background: #fff;
-z-index: 9999;
+right: auto;
 }
 
-.issue-menu.show {
-display: block;
-}
-
-.meridian-nav {
-display: flex !important;
-justify-content: flex-start !important;
-align-items: center !important;
-width: 100% !important;
-margin-left: auto !important;
-margin-left: 0 !important;
-gap: 22px;
-}
-
-.issue-menu {
-left: 0 !important;
-left: auto !important;
-}
 }
 
 
