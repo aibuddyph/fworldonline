@@ -1,1 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="THE ICON by MERIDIAN — People. Influence. Legacy. Independent editorial profiles of leaders, personalities, and business icons.">
+<meta name="theme-color" content="#080808">
+<title>THE ICON | MERIDIAN — People. Influence. Legacy.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--black: #080808;
+--black-soft: #111111;
+--black-card: #171717;
+--gold: #c6a45b;
+--gold-light: #e5cb8d;
+--blue: #1688e8;
+--white: #ffffff;
+--muted: #aaa6a0;
+--line: rgba(198,164,91,.28);
+--serif: "Cormorant Garamond", Georgia, serif;
+--sans: "DM Sans", Arial, sans-serif;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #f7f6f3;
+color: #171717;
+font-family: var(--sans);
+line-height: 1.7;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+img {
+display: block;
+width: 100%;
+}
+
+/* TOP BAR */
+
+.topbar {
+background: var(--black);
+color: var(--gold);
+text-align: center;
+padding: 9px 15px;
+font-size: 10px;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+
+/* HEADER */
+
+header {
+background: var(--black);
+color: var(--white);
+padding: 25px 6% 18px;
+border-bottom: 1px solid var(--line);
+}
+
+.brand {
+text-align: center;
+}
+
+.brand-name {
+font-family: var(--serif);
+color: var(--gold-light);
+font-size: clamp(48px, 8vw, 82px);
+line-height: .95;
+letter-spacing: 5px;
+font-weight: 600;
+}
+
+.brand-subtitle {
+color: #f4f0e7;
+font-size: 11px;
+letter-spacing: 5px;
+margin-top: 12px;
+text-transform: uppercase;
+}
+
+.brand-line {
+width: 70px;
+height: 2px;
+background: var(--blue);
+margin: 19px auto 0;
+}
+
+nav {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 35px;
+margin-top: 25px;
+}
+
+nav a {
+color: #e7e3dc;
+font-size: 11px;
+letter-spacing: 2px;
+text-transform: uppercase;
+transition: .25s;
+}
+
+nav a:hover,
+nav a.active {
+color: var(--gold-light);
+}
+
+/* COVER HERO */
+
+.hero {
+background:
+linear-gradient(90deg, rgba(0,0,0,.94), rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85");
+background-size: cover;
+background-position: center;
+color: var(--white);
+padding: 105px 7% 100px;
+text-align: center;
+position: relative;
+overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+content: "";
+position: absolute;
+width: 220px;
+height: 220px;
+border: 1px solid rgba(198,164,91,.18);
+border-radius: 50%;
+pointer-events: none;
+}
+
+.hero::before {
+top: -130px;
+left: -100px;
+}
+
+.hero::after {
+bottom: -150px;
+right: -100px;
+}
+
+.eyebrow {
+color: var(--gold-light);
+font-size: 11px;
+letter-spacing: 4px;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+
+.hero h1 {
+font-family: var(--serif);
+font-size: clamp(54px, 10vw, 112px);
+font-weight: 500;
+letter-spacing: 5px;
+line-height: .95;
+color: var(--gold-light);
+}
+
+.hero h2 {
+font-family: var(--serif);
+font-size: clamp(20px, 3vw, 30px);
+font-weight: 400;
+letter-spacing: 5px;
+margin-top: 20px;
+}
+
+.hero-rule {
+width: 75px;
+height: 2px;
+background: var(--blue);
+margin: 27px auto;
+}
+
+.hero p {
+max-width: 690px;
+margin: 0 auto;
+color: #d2cec6;
+font-size: 15px;
+font-weight: 300;
+}
+
+.hero-tagline {
+margin-top: 32px;
+color: var(--blue);
+font-size: 11px;
+letter-spacing: 3px;
+text-transform: uppercase;
+font-weight: 600;
+}
+
+/* INTRODUCTION */
+
+.intro {
+max-width: 1000px;
+margin: auto;
+padding: 85px 7%;
+text-align: center;
+}
+
+.section-kicker {
+color: #a17d35;
+font-size: 10px;
+letter-spacing: 3px;
+text-transform: uppercase;
+font-weight: 700;
+margin-bottom: 15px;
+}
+
+.intro h2,
+.section-heading {
+font-family: var(--serif);
+font-weight: 500;
+font-size: clamp(34px, 5vw, 52px);
+line-height: 1.08;
+color: #171717;
+}
+
+.intro .blue-line {
+width: 55px;
+height: 2px;
+background: var(--blue);
+margin: 25px auto;
+}
+
+.intro p {
+color: #55514b;
+font-size: 15px;
+margin: 0 auto 17px;
+max-width: 790px;
+}
+
+.intro .closing {
+font-family: var(--serif);
+color: #92702f;
+font-size: 25px;
+font-weight: 600;
+margin-top: 30px;
+}
+
+/* FEATURED PROFILE */
+
+.featured {
+background: var(--black);
+color: var(--white);
+padding: 75px 7%;
+}
+
+.featured-inner {
+max-width: 1120px;
+margin: auto;
+}
+
+.featured-heading {
+text-align: center;
+margin-bottom: 42px;
+}
+
+.featured-heading .section-kicker {
+color: var(--gold);
+}
+
+.featured-heading h2 {
+font-family: var(--serif);
+color: var(--gold-light);
+font-size: clamp(38px, 5vw, 55px);
+font-weight: 500;
+}
+
+.featured-card {
+display: grid;
+grid-template-columns: 1fr 1.1fr;
+background: #151515;
+border: 1px solid var(--line);
+min-height: 440px;
+}
+
+.featured-image {
+min-height: 440px;
+overflow: hidden;
+background: #222;
+}
+
+.featured-image img {
+height: 100%;
+min-height: 440px;
+object-fit: cover;
+object-position: center top;
+filter: saturate(.82);
+transition: transform .6s;
+}
+
+.featured-card:hover .featured-image img {
+transform: scale(1.035);
+}
+
+.featured-copy {
+padding: clamp(28px, 5vw, 58px);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+}
+
+.issue-label {
+color: var(--blue);
+font-size: 10px;
+letter-spacing: 3px;
+text-transform: uppercase;
+font-weight: 700;
+margin-bottom: 18px;
+}
+
+.featured-copy h3 {
+font-family: var(--serif);
+font-size: clamp(37px, 5vw, 58px);
+line-height: .98;
+font-weight: 500;
+color: var(--gold-light);
+margin-bottom: 20px;
+}
+
+.featured-copy p {
+color: #c5c0b7;
+font-size: 14px;
+margin-bottom: 25px;
+}
+
+.gold-button {
+display: inline-block;
+border: 1px solid var(--gold);
+color: var(--gold-light);
+padding: 13px 22px;
+font-size: 10px;
+letter-spacing: 2px;
+text-transform: uppercase;
+transition: .25s;
+}
+
+.gold-button:hover {
+background: var(--gold);
+color: var(--black);
+}
+
+/* CATEGORIES */
+
+.categories {
+padding: 85px 7%;
+max-width: 1250px;
+margin: auto;
+}
+
+.categories-header {
+text-align: center;
+margin-bottom: 42px;
+}
+
+.categories-header .section-kicker {
+color: #a17d35;
+}
+
+.category-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 22px;
+}
+
+.category-card {
+position: relative;
+min-height: 390px;
+overflow: hidden;
+background: var(--black);
+color: var(--white);
+}
+
+.category-card img {
+height: 390px;
+object-fit: cover;
+opacity: .68;
+transition: .5s;
+}
+
+.category-card:hover img {
+transform: scale(1.06);
+opacity: .48;
+}
+
+.category-overlay {
+position: absolute;
+inset: 0;
+background: linear-gradient(to top, rgba(0,0,0,.96), rgba(0,0,0,.05) 75%);
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+padding: 28px;
+}
+
+.category-number {
+color: var(--gold);
+font-family: var(--serif);
+font-size: 30px;
+margin-bottom: 8px;
+}
+
+.category-overlay h3 {
+font-family: var(--serif);
+color: var(--gold-light);
+font-size: 32px;
+font-weight: 500;
+line-height: 1.05;
+}
+
+.category-overlay p {
+color: #d2cec6;
+font-size: 12px;
+margin-top: 12px;
+}
+
+.category-accent {
+width: 38px;
+height: 2px;
+background: var(--blue);
+margin-top: 17px;
+}
+
+/* EDITORIAL VALUES */
+
+.perspective {
+background: #eeece7;
+padding: 80px 7%;
+}
+
+.perspective-inner {
+max-width: 900px;
+margin: auto;
+text-align: center;
+}
+
+.perspective h2 {
+font-family: var(--serif);
+font-size: clamp(36px, 5vw, 54px);
+font-weight: 500;
+margin-bottom: 22px;
+}
+
+.perspective p {
+color: #55514b;
+font-size: 15px;
+margin-bottom: 15px;
+}
+
+.perspective .signature {
+color: #96712e;
+font-family: var(--serif);
+font-size: 25px;
+font-weight: 600;
+margin-top: 28px;
+}
+
+/* FOOTER */
+
+footer {
+background: var(--black);
+color: #aaa49a;
+text-align: center;
+padding: 42px 20px;
+border-top: 1px solid var(--line);
+}
+
+.footer-brand {
+font-family: var(--serif);
+color: var(--gold-light);
+font-size: 34px;
+letter-spacing: 3px;
+}
+
+.footer-sub {
+color: var(--blue);
+font-size: 10px;
+letter-spacing: 3px;
+margin: 8px 0 18px;
+}
+
+footer p {
+font-size: 11px;
+margin-top: 8px;
+}
+
+.footer-slogan {
+color: var(--gold);
+letter-spacing: 2px;
+font-size: 10px;
+margin-top: 22px;
+text-transform: uppercase;
+}
+
+@media (max-width: 800px) {
+.featured-card {
+grid-template-columns: 1fr;
+}
+
+.featured-image,
+.featured-image img {
+min-height: 380px;
+max-height: 520px;
+}
+
+.category-grid {
+grid-template-columns: 1fr;
+max-width: 520px;
+margin: auto;
+}
+
+.category-card,
+.category-card img {
+min-height: 350px;
+height: 350px;
+}
+}
+
+@media (max-width: 520px) {
+header {
+padding: 22px 15px 17px;
+}
+
+.brand-name {
+font-size: 53px;
+letter-spacing: 3px;
+}
+
+.brand-subtitle {
+font-size: 9px;
+letter-spacing: 3px;
+}
+
+nav {
+gap: 19px;
+}
+
+nav a {
+font-size: 9px;
+letter-spacing: 1.4px;
+}
+
+.hero {
+padding: 82px 7%;
+}
+
+.hero h1 {
+font-size: 58px;
+letter-spacing: 2px;
+}
+
+.hero h2 {
+font-size: 18px;
+letter-spacing: 3px;
+}
+
+.intro {
+padding: 65px 7%;
+}
+
+.featured,
+.categories,
+.perspective {
+padding: 62px 6%;
+}
+
+.featured-image,
+.featured-image img {
+min-height: 330px;
+}
+
+.featured-copy {
+padding: 30px 25px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+An Independent Editorial Series by MERIDIAN
+</div>
+
+<header>
+<div class="brand">
+<div class="brand-name">THE ICON</div>
+<div class="brand-subtitle">People. Influence. Legacy.</div>
+<div class="brand-line"></div>
+</div>
+
+<nav>
+<a href="meridian.html">HOME</a>
+<a href="meridian.html#issues">ISSUES</a>
+<a href="theicon.html" class="active">THE ICON</a>
+</nav>
+</header>
+
+<main>
+
+<!-- LUXURY EDITORIAL HERO -->
+<section class="hero">
+<div class="eyebrow">The People Behind the Influence</div>
+<h1>THE ICON</h1>
+<h2>PEOPLE. INFLUENCE. LEGACY.</h2>
+<div class="hero-rule"></div>
+<p>
+Some people lead nations. Some build empires. Some command the
+attention of millions. Others quietly change lives, challenge
+conventions, and shape the direction of society.
+</p>
+<div class="hero-tagline">Beyond the name. Beyond the image. Beyond the influence.</div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="intro">
+<div class="section-kicker">The Editorial Concept</div>
+<h2>Every Name Has a Story.<br>Every Legacy Leaves a Mark.</h2>
+<div class="blue-line"></div>
+
+<p>
+But beyond the titles, wealth, fame, and influence, there is a person
+— and a story worth understanding.
+</p>
+
+<p>
+THE ICON by MERIDIAN is a special editorial series dedicated to the
+individuals who shape our world: political leaders, business tycoons,
+influencers, entrepreneurs, public servants, and personalities whose
+decisions, ideas, and actions leave an impact on society.
+</p>
+
+<p>
+We look beyond the headlines and the public image. We explore their
+beginnings, their journeys, their achievements, their struggles,
+their influence, and the controversies that form part of their
+public record.
+</p>
+
+<p>
+We recognize accomplishments without overlooking accountability.
+We examine influence without automatically celebrating power.
+And we tell stories without losing sight of facts, context, and
+different perspectives.
+</p>
+
+<p>
+Because being known is not the same as making a difference.
+Being powerful is not the same as being accountable. And being
+influential means having an impact that deserves to be examined.
+</p>
+
+<div class="closing">
+This is THE ICON.
+</div>
+</section>
+
+<!-- FEATURED ICON -->
+<section class="featured">
+<div class="featured-inner">
+
+<div class="featured-heading">
+<div class="section-kicker">The First Feature</div>
+<h2>In the Spotlight</h2>
+</div>
+
+<article class="featured-card">
+<div class="featured-image">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Vice_President_Sara_Duterte_(cropped).jpg"
+alt="Official portrait of Vice President Sara Duterte"
+loading="lazy">
+</div>
+
+<div class="featured-copy">
+<div class="issue-label">Political Leadership · The Icon No. 001</div>
+
+<h3>Sara Duterte:<br>The Woman, The Power, The Political Legacy</h3>
+
+<p>
+From Davao City to the national stage, explore the political
+journey of a woman whose name has become central to the
+country's political conversation.
+</p>
+
+<a class="gold-button" href="sara-duterte.html">
+Read the Profile &nbsp; →
+</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- PROFILE CATEGORIES -->
+<section class="categories">
+<div class="categories-header">
+<div class="section-kicker">The World of Influence</div>
+<h2 class="section-heading">The People We Examine</h2>
+</div>
+
+<div class="category-grid">
+
+<article class="category-card">
+<img
+src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1000&q=85"
+alt="Government building representing political leadership"
+loading="lazy">
+<div class="category-overlay">
+<div class="category-number">01</div>
+<h3>Political<br>Leaders</h3>
+<p>Power, public service, leadership, decisions, and accountability.</p>
+<div class="category-accent"></div>
+</div>
+</article>
+
+<article class="category-card">
+<img
+src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=85"
+alt="Editorial portrait representing influencers and personalities"
+loading="lazy">
+<div class="category-overlay">
+<div class="category-number">02</div>
+<h3>Influencers &amp;<br>Personalities</h3>
+<p>Public image, cultural impact, voice, reach, and responsibility.</p>
+<div class="category-accent"></div>
+</div>
+</article>
+
+<article class="category-card">
+<img
+src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85"
+alt="Modern corporate buildings representing business leadership"
+loading="lazy">
+<div class="category-overlay">
+<div class="category-number">03</div>
+<h3>Business<br>Tycoons</h3>
+<p>Enterprise, wealth, innovation, influence, and economic legacy.</p>
+<div class="category-accent"></div>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- MERIDIAN PERSPECTIVE -->
+<section class="perspective">
+<div class="perspective-inner">
+<div class="section-kicker">Our Editorial Commitment</div>
+<h2>The MERIDIAN Perspective</h2>
+
+<p>
+Every profile is an opportunity to understand—not simply to admire
+or criticize. Our work considers the available public record,
+recognizes achievements, examines influence, and addresses
+controversies when they are relevant and properly sourced.
+</p>
+
+<p>
+We distinguish allegations from established facts, include relevant
+responses and denials, and aim to give readers context rather than
+dictate what they should think.
+</p>
+
+<p>
+Our purpose is not to create icons out of people. It is to examine
+the people who have become influential—and understand what their
+influence means to the world around them.
+</p>
+
+<div class="signature">WHERE PERSPECTIVE MEETS TRUTH.</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="footer-brand">THE ICON</div>
+<div class="footer-sub">A MERIDIAN EDITORIAL SERIES</div>
+<p>People. Influence. Legacy.</p>
+<p>Independent profiles. Public perspective. Editorial accountability.</p>
+<div class="footer-slogan">WHERE PERSPECTIVE MEETS TRUTH.</div>
+<p style="margin-top:25px;">© 2026 MERIDIAN. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
 
