@@ -1016,19 +1016,27 @@ WHERE PERSPECTIVE MEETS TRUTH.
 
 </footer>
 
-function toggleIssues() {
-document.getElementById("issueMenu")
-.classList.toggle("show");
+<script>
+function toggleIssues(event) {
+event.preventDefault();
+event.stopPropagation();
+
+const menu = document.getElementById("issueMenu");
+
+if (menu) {
+menu.classList.toggle("show");
+}
 }
 
 document.addEventListener("click", function(event) {
 const dropdown = document.querySelector(".issue-dropdown");
 const menu = document.getElementById("issueMenu");
 
-if (dropdown && !dropdown.contains(event.target)) {
+if (dropdown && menu && !dropdown.contains(event.target)) {
 menu.classList.remove("show");
 }
 });
+</script>
 
 
 </body>
