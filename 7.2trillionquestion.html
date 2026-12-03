@@ -1,1 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>THE ₱7.2-TRILLION QUESTION | MERIDIAN</title>
+
+<meta name="description" content="Where does the Filipino people's money go? An examination of the proposed Philippine 2027 national budget.">
+
+<meta property="og:title" content="The ₱7.2-Trillion Question | MERIDIAN">
+<meta property="og:description" content="Every peso has a purpose. Every citizen has a right to know.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://images.gmanews.tv/webpics/2025/09/house_plenary_2025_09_04_10_55_44.jpg">
+
+<meta name="theme-color" content="#ffffff">
+
+<style>
+:root {
+--blue: #1677d2;
+--black: #111;
+--gray: #666;
+--line: #e8e8e8;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+margin: 0;
+background: #fff;
+color: var(--black);
+font-family: Arial, Helvetica, sans-serif;
+line-height: 1.8;
+}
+
+header {
+padding: 17px 6%;
+border-bottom: 1px solid var(--line);
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 14px;
+}
+
+.brand {
+font-size: 23px;
+font-weight: 900;
+letter-spacing: 3px;
+}
+
+.brand span { color: var(--blue); }
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+nav a {
+text-decoration: none;
+color: #111;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 1px;
+}
+
+nav a:hover { color: var(--blue); }
+
+.container {
+max-width: 900px;
+padding: 35px 22px 65px;
+margin: auto;
+}
+
+.kicker {
+color: var(--blue);
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 3px;
+}
+
+h1 {
+font-size: clamp(38px, 7vw, 68px);
+line-height: 1.05;
+letter-spacing: -2px;
+margin: 15px 0;
+}
+
+.subtitle {
+font-size: clamp(19px, 3vw, 24px);
+color: #555;
+line-height: 1.5;
+}
+
+.meta {
+color: #777;
+font-size: 11px;
+margin: 20px 0;
+letter-spacing: 1px;
+}
+
+figure { margin: 28px 0; }
+
+figure img {
+display: block;
+width: 100%;
+max-height: 430px;
+object-fit: cover;
+border-radius: 4px;
+}
+
+.hero img { max-height: 470px; }
+
+figcaption {
+color: #777;
+font-size: 11px;
+line-height: 1.5;
+margin-top: 8px;
+}
+
+h2 {
+font-size: 28px;
+line-height: 1.3;
+margin-top: 48px;
+}
+
+h3 { font-size: 19px; }
+
+p { font-size: 16px; }
+
+.highlight {
+border-left: 4px solid var(--blue);
+background: #f4f8fd;
+padding: 20px;
+margin: 30px 0;
+font-size: 19px;
+font-weight: bold;
+line-height: 1.5;
+}
+
+.budget-card {
+background: #f4f8fd;
+text-align: center;
+padding: 30px 15px;
+margin: 30px 0;
+}
+
+.budget-number {
+color: var(--blue);
+font-size: clamp(42px, 9vw, 68px);
+font-weight: 900;
+line-height: 1.2;
+}
+
+.budget-label {
+font-size: 12px;
+letter-spacing: 2px;
+font-weight: bold;
+}
+
+table {
+border-collapse: collapse;
+width: 100%;
+margin: 25px 0;
+font-size: 14px;
+}
+
+th {
+background: #111;
+color: #fff;
+text-align: left;
+}
+
+th, td {
+padding: 13px 10px;
+border-bottom: 1px solid #ddd;
+}
+
+td:last-child, th:last-child {
+text-align: right;
+}
+
+tr:nth-child(even) { background: #f6f8fb; }
+
+.small-note {
+color: #777;
+font-size: 12px;
+}
+
+.question {
+background: #111;
+color: white;
+padding: 28px;
+margin: 35px 0;
+}
+
+.question h2 {
+color: #66b0ff;
+margin-top: 0;
+}
+
+.question p { font-size: 18px; }
+
+.sources {
+background: #f6f6f6;
+padding: 22px;
+margin-top: 35px;
+}
+
+.sources a {
+display: block;
+margin: 12px 0;
+color: #126bc0;
+font-size: 13px;
+overflow-wrap: anywhere;
+}
+
+.share {
+display: block;
+background: #1877f2;
+color: white;
+padding: 17px;
+text-align: center;
+text-decoration: none;
+font-weight: bold;
+letter-spacing: 1px;
+border-radius: 4px;
+margin: 35px 0;
+transition: .2s;
+}
+
+.share:hover {
+background: #075fc9;
+transform: translateY(-2px);
+}
+
+.disclaimer {
+border-top: 1px solid #ddd;
+padding-top: 20px;
+margin-top: 35px;
+font-size: 12px;
+color: #666;
+}
+
+footer {
+background: #111;
+color: white;
+text-align: center;
+padding: 32px 15px;
+}
+
+footer strong {
+font-size: 21px;
+letter-spacing: 3px;
+}
+
+footer span { color: #66b0ff; }
+
+footer p {
+font-size: 11px;
+color: #aaa;
+}
+
+@media(max-width:600px) {
+header { padding: 15px 18px; }
+nav { gap: 13px; }
+nav a { font-size: 10px; }
+.container { padding: 28px 18px 50px; }
+h2 { font-size: 24px; }
+figure img { max-height: 280px; }
+table { font-size: 12px; }
+th, td { padding: 10px 7px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="brand">FWORLD <span>MERIDIAN</span></div>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="meridian.html">MERIDIAN</a>
+<a href="meridian.html#issues">ISSUES</a>
+<a href="meridian.html#editorial">EDITORIAL</a>
+</nav>
+</header>
+
+<main class="container">
+
+<div class="kicker">MERIDIAN | ISSUE 006</div>
+
+<h1>THE ₱7.2-TRILLION QUESTION</h1>
+
+<div class="subtitle">
+Where Does the Filipino People's Money Go?
+</div>
+
+<div class="meta">
+PHILIPPINES | GOVERNMENT | PUBLIC FINANCE
+<br>
+DECEMBER 2026
+</div>
+
+<!-- CONGRESS HERO IMAGE -->
+<figure class="hero">
+<img
+src="https://images.gmanews.tv/webpics/2025/09/house_plenary_2025_09_04_10_55_44.jpg"
+alt="Philippine House of Representatives plenary hall">
+<figcaption>
+The plenary hall of the Philippine House of Representatives.
+File photo: GMA News.
+<br>
+<a href="https://www.congress.gov.ph/media/photojournal/6063"
+target="_blank" rel="noopener">
+View the official 2027 budget deliberations photo journal
+— Public Communications Bureau.
+</a>
+</figcaption>
+</figure>
+
+<p>
+Let's talk about money. Not just our money, but the money
+the government collects, manages, and spends in our name.
+</p>
+
+<p>
+The proposed Philippine national budget for 2027 is
+approximately ₱7.2 trillion.
+</p>
+
+<p>
+That's a number so enormous that most of us cannot even
+imagine what it looks like. But this is not just a figure
+on a government document.
+</p>
+
+<p>
+It represents public resources intended to fund schools,
+hospitals, roads, infrastructure, social assistance,
+national defense, and essential government services.
+</p>
+
+<div class="highlight">
+The question is not simply how much the government
+plans to spend. The question is whether ordinary
+Filipinos will actually feel the difference.
+</div>
+
+<div class="budget-card">
+<div class="budget-number">₱7.2T</div>
+<div class="budget-label">PROPOSED FY 2027 NATIONAL BUDGET</div>
+<p>Approximately 6% higher than the FY 2026 budget.</p>
+</div>
+
+<h2>WHERE IS THE MONEY SUPPOSED TO GO?</h2>
+
+<p>
+According to the Department of Budget and Management's
+proposed FY 2027 National Expenditure Program, the
+spending plan covers several major sectors.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>SECTOR</th>
+<th>PROPOSED ALLOCATION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Social Services</td>
+<td>₱2.456 trillion</td>
+</tr>
+<tr>
+<td>Economic Services</td>
+<td>₱1.833 trillion</td>
+</tr>
+<tr>
+<td>General Public Services</td>
+<td>₱1.317 trillion</td>
+</tr>
+<tr>
+<td>Debt Interest Payments</td>
+<td>₱1.114 trillion</td>
+</tr>
+<tr>
+<td>Defense</td>
+<td>₱452.4 billion</td>
+</tr>
+<tr>
+<td>Net Lending</td>
+<td>₱28.7 billion</td>
+</tr>
+</tbody>
+</table>
+
+<p class="small-note">
+Figures rounded, based on the proposed FY 2027 National
+Expenditure Program. These are proposed sector allocations,
+not a statement of final disbursements.
+</p>
+
+<!-- EDUCATION -->
+<figure>
+<img
+src="https://dgikh81ssvyrj.cloudfront.net/media/images/LMD-Education-0225-20241023-02172-1_ZgLtmsb.width-800.jpg"
+alt="Students learning inside a Philippine classroom">
+<figcaption>
+Education should translate into better learning conditions
+and opportunities for Filipino children. Photo: BRAC.
+</figcaption>
+</figure>
+
+<h2>EDUCATION: ARE WE INVESTING ENOUGH?</h2>
+
+<p>
+The proposed Department of Education allocation is
+approximately ₱976 billion, making it the largest
+allocation among government departments.
+</p>
+
+<p>
+But let's look beyond the numbers.
+</p>
+
+<p>
+Are our classrooms sufficient? Do students have access
+to books, computers, learning materials, and qualified
+teachers? Are public schools equipped to prepare children
+for a rapidly changing world?
+</p>
+
+<p>
+A large education budget should translate into better
+learning conditions, not just bigger numbers in a report.
+</p>
+
+<!-- HEALTHCARE -->
+<figure>
+<img
+src="https://www.german-doctors.de/files/german-doctors/projekte-entdecken/mindoro/Daten-und-Fakten/Calapan_Provincial_Hospital.jpg"
+alt="Hospital ward in Calapan Provincial Hospital">
+<figcaption>
+Access to public healthcare remains an important measure
+of government performance. Photo: German Doctors.
+</figcaption>
+</figure>
+
+<h2>HEALTHCARE: WHAT DOES IT MEAN FOR ORDINARY FAMILIES?</h2>
+
+<p>
+The proposed budget for the Department of Health,
+specialty hospitals, and PhilHealth totals approximately
+₱353.8 billion. The broader consolidated health sector
+allocation is estimated at ₱1.06 trillion.
+</p>
+
+<p>
+But for many families, the real test is much simpler:
+Can they afford medicine? Can they find a hospital bed?
+Can they receive treatment without being pushed deeper
+into debt?
+</p>
+
+<p>
+A healthcare budget should be measured not only by
+the amount allocated, but by the quality and accessibility
+of the services people actually receive.
+</p>
+
+<!-- INFRASTRUCTURE -->
+<figure>
+<img
+src="https://www.dpwh.gov.ph/dpwh/sites/default/files/promising_future_awaits_davao_city_as_civil_works_of_bucana_bridge_projects_on_the_roll.jpg"
+alt="Bucana Bridge infrastructure project in Davao City">
+<figcaption>
+Bucana Bridge construction in Davao City.
+Infrastructure investment should create lasting public value.
+Photo: DPWH.
+</figcaption>
+</figure>
+
+<h2>INFRASTRUCTURE: DEVELOPMENT OR JUST CONSTRUCTION?</h2>
+
+<p>
+Infrastructure investment under the Build Better More
+Program is proposed at approximately ₱1.467 trillion.
+This covers roads, bridges, railways, transportation,
+water infrastructure, and other major projects.
+</p>
+
+<p>
+But construction alone is not proof of development.
+</p>
+
+<p>
+Are projects completed on time? Are they built to last?
+Do they serve communities that genuinely need them?
+Are procurement processes transparent? Can the public
+examine how contracts are awarded and implemented?
+</p>
+
+<p>
+Every project should have a clear public purpose,
+transparent costs, and measurable results.
+</p>
+
+<h2>THE PART WE CANNOT IGNORE: GOVERNMENT DEBT</h2>
+
+<p>
+Approximately ₱1.114 trillion of the proposed budget
+is allocated to interest payments on government debt.
+</p>
+
+<p>
+That is money needed to meet financial obligations.
+It is also a reminder that today's borrowing creates
+financial responsibilities for the country.
+</p>
+
+<p>
+How can the Philippines balance its debt obligations
+while protecting essential services and investing
+in its future?
+</p>
+
+<h2>THE BUDGET IS NOT THE END OF THE STORY</h2>
+
+<p>
+A national budget passes through several stages.
+The government prepares its proposal. Congress examines
+and deliberates on it. Lawmakers may propose amendments.
+The final appropriations must go through the constitutional
+legislative process.
+</p>
+
+<p>
+The House of Representatives approved its version of
+the proposed FY 2027 General Appropriations Bill
+on third and final reading on October 12, 2026.
+That House approval is an important legislative milestone,
+but it must not be confused with the original executive
+proposal or the final enacted appropriations law.
+</p>
+
+<p>
+The Senate's deliberations and the reconciliation
+of differing versions are also part of the legislative
+process. Readers should consult the final General
+Appropriations Act for the enacted figures.
+</p>
+
+<h2>WHAT SHOULD FILIPINO TAXPAYERS ASK?</h2>
+
+<div class="question">
+<h2>THE QUESTIONS THAT MATTER</h2>
+
+<p>Where exactly is public money going?</p>
+
+<p>How are government projects evaluated?</p>
+
+<p>Who monitors the implementation of funded programs?</p>
+
+<p>What happens when projects fail, costs increase,
+or public funds are misused?</p>
+
+<p>Can citizens examine the contracts, allocations,
+and actual results?</p>
+
+<p>And most importantly, how can ordinary Filipinos
+hold public officials accountable?</p>
+</div>
+
+<h2>EVERY PESO HAS A PURPOSE. EVERY CITIZEN HAS A RIGHT TO KNOW.</h2>
+
+<p>
+We do not need to be economists, accountants,
+or government officials to ask questions about
+public spending.
+</p>
+
+<p>
+We are taxpayers. We are citizens. We are the people
+whose lives are affected by government decisions.
+</p>
+
+<p>
+A national budget should not be understood only
+by those inside government offices or congressional
+chambers. The public deserves to know what is proposed,
+what is approved, and what is actually delivered.
+</p>
+
+<p>
+The success of a ₱7.2-trillion budget should not be
+measured by how impressive it looks on paper.
+</p>
+
+<p>
+It should be measured by whether Filipino families
+have better schools, accessible healthcare, reliable
+infrastructure, more opportunities, and a government
+they can trust.
+</p>
+
+<div class="highlight">
+A bigger budget does not automatically mean a better life.
+Public money must produce public results.
+</div>
+
+<div class="question">
+<h2>SO, WHERE DOES OUR ₱7.2 TRILLION GO?</h2>
+<p>
+More importantly, where will it make a difference
+in the lives of ordinary Filipinos?
+</p>
+<p>
+The public deserves answers.
+</p>
+</div>
+
+<!-- FACEBOOK SHARE -->
+<a class="share"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2F7.2trillionquestion.html"
+target="_blank"
+rel="noopener noreferrer">
+SHARE ON FACEBOOK
+</a>
+
+<!-- REFERENCES -->
+<section class="sources">
+
+<h3>REFERENCES & FURTHER READING</h3>
+
+<p>
+Official documents and published reports consulted
+for this article:
+</p>
+
+<a href="https://www.dbm.gov.ph/index.php/management-2/4143-dbm-submits-7-2-t-2027-people-centered-budget-to-congress"
+target="_blank" rel="noopener noreferrer">
+1. Department of Budget and Management —
+2027 Proposed National Budget
+</a>
+
+<a href="https://www.dbm.gov.ph/"
+target="_blank" rel="noopener noreferrer">
+2. Department of Budget and Management —
+Official Website
+</a>
+
+<a href="https://www.congress.gov.ph/media/photojournal/6063"
+target="_blank" rel="noopener noreferrer">
+3. House of Representatives —
+Official 2027 Budget Plenary Photo Journal
+</a>
+
+<a href="https://congress.gov.ph/media/press-releases/10320"
+target="_blank" rel="noopener noreferrer">
+4. House of Representatives —
+House Approval of the Proposed FY 2027 Budget
+</a>
+
+<a href="https://www.abs-cbn.com/news/nation/2026/10/12/house-approves-2027-national-budget-on-third-reading-2130"
+target="_blank" rel="noopener noreferrer">
+5. ABS-CBN News —
+House Approves Proposed 2027 National Budget
+</a>
+
+</section>
+
+<!-- DISCLAIMER -->
+<div class="disclaimer">
+
+<strong>PUBLIC INFORMATION & COMMENTARY DISCLAIMER</strong>
+
+<p>
+This article is intended for public information
+and commentary. It is based on publicly available
+documents and sources available at the time of publication.
+Budget figures refer to proposed appropriations unless
+otherwise specified and may change during the legislative
+process.
+</p>
+
+<p>
+Interpretations, questions, and observations are presented
+for public discussion. Allegations, if any, should not
+be treated as established facts without independent
+verification. This publication does not intend to defame
+or prejudge any person or institution.
+</p>
+
+</div>
+
+</main>
+
+<footer>
+<strong>FWORLD <span>MERIDIAN</span></strong>
+<p>WHERE PERSPECTIVE MEETS TRUTH</p>
+<p>© 2026 FWORLD ONLINE. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>
 
