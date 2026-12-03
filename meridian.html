@@ -86,6 +86,90 @@ transition:.2s;
 
 .navlinks a:hover { color:var(--blue); }
 
+.meridian-nav {
+display: flex;
+align-items: center;
+gap: 25px;
+font-family: Arial, sans-serif;
+}
+
+.meridian-nav a {
+color: #111;
+text-decoration: none;
+font-size: 13px;
+font-weight: 700;
+}
+
+.meridian-nav a:hover {
+color: #2584D8;
+}
+
+.issue-dropdown {
+position: relative;
+}
+
+.issue-dropbtn {
+background: none;
+border: none;
+color: #111;
+font-size: 13px;
+font-weight: 700;
+cursor: pointer;
+padding: 10px 0;
+}
+
+.issue-dropbtn:hover {
+color: #2584D8;
+}
+
+.issue-menu {
+display: none;
+position: absolute;
+top: 100%;
+right: 0;
+min-width: 245px;
+background: white;
+border: 1px solid #ddd;
+box-shadow: 0 8px 20px rgba(0,0,0,.12);
+z-index: 9999;
+}
+
+.issue-menu.show {
+display: block;
+}
+
+.issue-menu a {
+display: block;
+padding: 14px 16px;
+color: #111;
+border-bottom: 1px solid #eee;
+line-height: 1.5;
+}
+
+.issue-menu a:hover {
+background: #f5f9fd;
+color: #2584D8;
+}
+
+.issue-menu small {
+display: block;
+color: #2584D8;
+font-size: 10px;
+margin-bottom: 3px;
+}
+
+@media (max-width: 600px) {
+.meridian-nav {
+gap: 16px;
+}
+
+.issue-menu {
+right: 0;
+min-width: 220px;
+}
+}
+
+
 /* MAIN PAGE */
 
 .container {
@@ -501,6 +585,37 @@ padding:18px;
 </div>
 </nav>
 
+<nav class="meridian-nav">
+<a href="meridian.html">MERIDIAN</a>
+
+<div class="issue-dropdown">
+<button class="issue-dropbtn" onclick="toggleIssues()">
+ISSUE <span>⌄</span>
+</button>
+
+<div class="issue-menu" id="issueMenu">
+<a href="duterte-icc-trial.html">
+<small>VOL. 01 | ISSUE 001</small>
+RODRIGO DUTERTE ICC TRIAL
+</a>
+
+<a href="sara-impeachment.html">
+<small>VOL. 01 | ISSUE 002</small>
+SARA DUTERTE IMPEACHMENT
+</a>
+
+<a href="marcoses.html">
+<small>VOL. 01 | ISSUE 003</small>
+THE MARCOSES
+</a>
+</div>
+
+
+</div>
+</nav>
+
+
+
 <main class="container">
 
 <header class="masthead">
@@ -865,6 +980,21 @@ WHERE PERSPECTIVE MEETS TRUTH.
 <p>© 2026 FWORLD JOURNAL. ALL RIGHTS RESERVED.</p>
 
 </footer>
+
+function toggleIssues() {
+document.getElementById("issueMenu")
+.classList.toggle("show");
+}
+
+document.addEventListener("click", function(event) {
+const dropdown = document.querySelector(".issue-dropdown");
+const menu = document.getElementById("issueMenu");
+
+if (dropdown && !dropdown.contains(event.target)) {
+menu.classList.remove("show");
+}
+});
+
 
 </body>
 </html>
