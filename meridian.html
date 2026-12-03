@@ -1,1 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MERIDIAN | FWORLD JOURNAL</title>
+<meta name="description" content="MERIDIAN by FWORLD JOURNAL. Politics, governance, society and world affairs.">
+<meta name="keywords" content="MERIDIAN, Philippine Politics, Duterte, Political News, Governance, World Affairs">
+<meta name="author" content="FWORLD JOURNAL">
+
+<meta property="og:title" content="MERIDIAN | FWORLD JOURNAL">
+<meta property="og:description" content="Where Perspective Meets Truth.">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+--navy:#071B33;
+--blue:#168BFF;
+--ice:#DCEBFA;
+--light:#EDF3F9;
+--white:#FFFFFF;
+--gray:#718096;
+--line:#DCE5EF;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+background:var(--light);
+color:var(--navy);
+font-family:Georgia,'Times New Roman',serif;
+line-height:1.6;
+}
+
+a { color:inherit; text-decoration:none; }
+
+img { max-width:100%; display:block; }
+
+/* TOP BAR */
+
+.topbar {
+background:var(--navy);
+color:white;
+padding:10px 5%;
+display:flex;
+justify-content:space-between;
+font:10px Arial,sans-serif;
+letter-spacing:2px;
+}
+
+/* NAVIGATION */
+
+nav {
+background:white;
+border-bottom:1px solid var(--line);
+padding:16px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+
+.logo {
+font:bold 15px Arial,sans-serif;
+letter-spacing:2px;
+}
+
+.navlinks {
+display:flex;
+gap:22px;
+flex-wrap:wrap;
+}
+
+.navlinks a {
+font:bold 11px Arial,sans-serif;
+letter-spacing:1px;
+transition:.2s;
+}
+
+.navlinks a:hover { color:var(--blue); }
+
+/* MAIN PAGE */
+
+.container {
+max-width:1200px;
+margin:25px auto;
+background:white;
+padding:30px;
+box-shadow:0 5px 25px rgba(7,27,51,.05);
+}
+
+/* MASTHEAD */
+
+.masthead {
+text-align:center;
+padding:25px 0;
+border-bottom:5px double var(--navy);
+}
+
+.masthead .small {
+font:11px Arial,sans-serif;
+letter-spacing:4px;
+}
+
+.masthead h1 {
+font-size:clamp(55px,10vw,112px);
+line-height:1;
+letter-spacing:-5px;
+margin:15px 0;
+font-weight:900;
+}
+
+.masthead h1 span { color:var(--blue); }
+
+.masthead .tagline {
+font:bold 12px Arial,sans-serif;
+letter-spacing:3px;
+}
+
+.masthead .subline {
+font:11px Arial,sans-serif;
+margin-top:12px;
+letter-spacing:2px;
+color:var(--gray);
+}
+
+/* EDITION */
+
+.edition {
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:10px;
+padding:12px 0;
+border-bottom:1px solid var(--navy);
+font:10px Arial,sans-serif;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+display:flex;
+align-items:center;
+gap:15px;
+margin:35px 0 22px;
+font:bold 13px Arial,sans-serif;
+letter-spacing:2px;
+}
+
+.section-heading:after {
+content:"";
+flex:1;
+height:2px;
+background:var(--navy);
+}
+
+.blue-label {
+display:inline-block;
+background:var(--blue);
+color:white;
+padding:5px 10px;
+font:bold 10px Arial,sans-serif;
+letter-spacing:1px;
+}
+
+/* FEATURE STORY */
+
+.feature {
+display:grid;
+grid-template-columns:1.4fr 1fr;
+gap:28px;
+padding-bottom:28px;
+border-bottom:1px solid var(--line);
+}
+
+.feature-image {
+min-height:350px;
+background:var(--navy);
+overflow:hidden;
+}
+
+.feature-image img {
+width:100%;
+height:100%;
+min-height:350px;
+object-fit:cover;
+}
+
+.feature-content h2 {
+font-size:clamp(30px,4vw,48px);
+line-height:1.1;
+margin:15px 0;
+}
+
+.feature-content p {
+font-size:15px;
+color:#526174;
+margin-bottom:13px;
+}
+
+.meta {
+font:10px Arial,sans-serif;
+color:var(--gray);
+letter-spacing:1px;
+margin:12px 0;
+}
+
+.button {
+display:inline-block;
+padding:12px 20px;
+background:var(--navy);
+color:white;
+font:bold 11px Arial,sans-serif;
+letter-spacing:1px;
+margin-top:10px;
+transition:.2s;
+}
+
+.button:hover { background:var(--blue); }
+
+/* NEWS GRID */
+
+.news-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+}
+
+.news-card {
+border-bottom:2px solid var(--navy);
+padding-bottom:20px;
+}
+
+.news-image {
+height:180px;
+background:var(--ice);
+margin-bottom:15px;
+overflow:hidden;
+}
+
+.news-image img {
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.news-card h3 {
+font-size:21px;
+line-height:1.2;
+margin:10px 0;
+}
+
+.news-card p {
+font-size:14px;
+color:#526174;
+}
+
+.news-date {
+color:var(--blue);
+font:bold 10px Arial,sans-serif;
+letter-spacing:1px;
+margin:10px 0;
+}
+
+/* EDITORIAL GRID */
+
+.editorial-grid {
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:30px;
+margin-top:35px;
+}
+
+.main-editorial {
+border-top:3px solid var(--navy);
+padding-top:18px;
+}
+
+.main-editorial h2 {
+font-size:30px;
+margin:10px 0;
+}
+
+.main-editorial p {
+font-size:15px;
+color:#526174;
+margin-bottom:15px;
+}
+
+.sidebar {
+background:var(--light);
+padding:22px;
+border-top:3px solid var(--blue);
+}
+
+.sidebar h3 {
+font:bold 13px Arial,sans-serif;
+letter-spacing:2px;
+margin-bottom:15px;
+}
+
+.sidebar a {
+display:block;
+padding:13px 0;
+border-bottom:1px solid var(--line);
+font-size:15px;
+}
+
+.sidebar a:hover { color:var(--blue); }
+
+/* TIMELINE */
+
+.timeline {
+border-left:3px solid var(--blue);
+padding-left:20px;
+margin:20px 0;
+}
+
+.timeline-item { margin-bottom:22px; }
+
+.timeline-item h3 { font-size:19px; }
+
+.timeline-item p {
+color:#526174;
+font-size:14px;
+}
+
+/* EDITORIAL NOTE */
+
+.opinion {
+background:var(--navy);
+color:white;
+padding:32px;
+margin-top:35px;
+}
+
+.opinion h2 {
+font-size:30px;
+margin:12px 0;
+}
+
+.opinion p {
+color:#DCEBFA;
+font-size:15px;
+}
+
+/* SOURCES */
+
+.sources {
+background:var(--light);
+padding:25px;
+margin-top:30px;
+border-top:3px solid var(--blue);
+}
+
+.sources h3 {
+font:bold 13px Arial,sans-serif;
+letter-spacing:2px;
+margin-bottom:12px;
+}
+
+.sources a {
+display:block;
+padding:10px 0;
+border-bottom:1px solid var(--line);
+font:12px Arial,sans-serif;
+text-decoration:underline;
+}
+
+.sources a:hover { color:var(--blue); }
+
+.disclaimer {
+font:11px Arial,sans-serif;
+color:var(--gray);
+margin-top:18px;
+line-height:1.7;
+}
+
+/* FOOTER */
+
+footer {
+background:var(--navy);
+color:white;
+text-align:center;
+padding:35px 15px;
+font:11px Arial,sans-serif;
+letter-spacing:2px;
+}
+
+footer strong {
+display:block;
+font:bold 30px Georgia,serif;
+margin-bottom:10px;
+}
+
+footer p {
+margin-top:12px;
+color:#B9D3ED;
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+nav {
+flex-direction:column;
+align-items:flex-start;
+}
+
+.navlinks { gap:15px; }
+
+.container {
+margin:0;
+padding:18px;
+}
+
+.feature { grid-template-columns:1fr; }
+
+.feature-image,
+.feature-image img { min-height:240px; }
+
+.news-grid { grid-template-columns:1fr; }
+
+.news-image { height:230px; }
+
+.editorial-grid { grid-template-columns:1fr; }
+
+.masthead h1 { letter-spacing:-3px; }
+
+.edition { font-size:9px; }
+
+.opinion { padding:22px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<span>FWORLD JOURNAL</span>
+<span>INDEPENDENT EDITORIAL PUBLICATION</span>
+</div>
+
+<nav>
+<a href="journal.html" class="logo">FWORLD JOURNAL</a>
+
+<div class="navlinks">
+<a href="journal.html">HOME</a>
+<a href="journal.html">MAGAZINE</a>
+<a href="meridian.html">MERIDIAN</a>
+<a href="realtalk.html">REAL TALK</a>
+<a href="fatimabiston.html">THE FOUNDER</a>
+</div>
+</nav>
+
+<main class="container">
+
+<header class="masthead">
+<div class="small">A PUBLICATION OF FWORLD JOURNAL</div>
+
+<h1>MERI<span>DIAN</span></h1>
+
+<div class="tagline">WHERE PERSPECTIVE MEETS TRUTH.</div>
+
+<div class="subline">
+POLITICS • GOVERNANCE • SOCIETY • WORLD AFFAIRS
+</div>
+</header>
+
+<div class="edition">
+<span>PHILIPPINE EDITION</span>
+<span>DECEMBER 03, 2026</span>
+<span>VOL. 01 | ISSUE 001</span>
+</div>
+
+<div class="section-heading">COVER STORY</div>
+
+<section class="feature">
+
+<div class="feature-image">
+<img
+src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200"
+alt="Government and public affairs"
+loading="lazy">
+</div>
+
+<div class="feature-content">
+
+<span class="blue-label">SPECIAL REPORT</span>
+
+<h2>THE DUTERTE POLITICAL FAMILY</h2>
+
+<div class="meta">
+DECEMBER 03, 2026 | MERIDIAN POLITICAL DESK
+</div>
+
+<p>
+From Davao City to the national stage, the Duterte
+family has occupied a prominent place in Philippine
+politics.
+</p>
+
+<p>
+This special report examines the family's political
+roots, public leadership, influence, controversies,
+legal proceedings, and its role in Philippine democracy.
+</p>
+
+<a href="#detailed-coverage" class="button">
+READ SPECIAL COVERAGE →
+</a>
+
+</div>
+</section>
+
+<div class="section-heading" id="latest">
+LATEST POLITICAL DEVELOPMENTS
+</div>
+
+<section class="news-grid">
+
+<article class="news-card">
+
+<div class="news-image">
+<img
+src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800"
+alt="Legal proceedings"
+loading="lazy">
+</div>
+
+<span class="blue-label">ICC PROCEEDINGS</span>
+
+<h3>Rodrigo Duterte's Trial Opens at the ICC</h3>
+
+<div class="news-date">NOVEMBER 30 – DECEMBER 2026</div>
+
+<p>
+Proceedings against former President Rodrigo Duterte
+open before the International Criminal Court in
+The Hague. He pleads not guilty to three counts
+of crimes against humanity.
+</p>
+
+<a class="button"
+href="https://www.icc-cpi.int/"
+target="_blank" rel="noopener">
+ICC CASE INFORMATION →
+</a>
+
+</article>
+
+<article class="news-card">
+
+<div class="news-image">
+<img
+src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800"
+alt="Government proceedings"
+loading="lazy">
+</div>
+
+<span class="blue-label">IMPEACHMENT WATCH</span>
+
+<h3>Sara Duterte Impeachment Proceedings</h3>
+
+<div class="news-date">DECEMBER 2026</div>
+
+<p>
+The Philippine Senate impeachment proceedings
+involving Vice President Sara Duterte remain
+a major subject of national political discussion.
+</p>
+
+<a class="button"
+href="https://www.gmanetwork.com/news/"
+target="_blank" rel="noopener">
+READ NEWS UPDATES →
+</a>
+
+</article>
+
+<article class="news-card">
+
+<div class="news-image">
+<img
+src="https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=800"
+alt="Legal documents"
+loading="lazy">
+</div>
+
+<span class="blue-label">SUPREME COURT</span>
+
+<h3>Legal Questions Surrounding Duterte's Arrest</h3>
+
+<div class="news-date">NOVEMBER 2026</div>
+
+<p>
+Legal proceedings and court decisions concerning
+the former president's transfer to ICC custody
+remain part of the country's political and
+constitutional debate.
+</p>
+
+<a class="button"
+href="https://sc.judiciary.gov.ph/"
+target="_blank" rel="noopener">
+SUPREME COURT →
+</a>
+
+</article>
+
+</section>
+
+<div class="section-heading" id="detailed-coverage">
+THE DUTERTE FILES
+</div>
+
+<section class="editorial-grid">
+
+<div class="main-editorial">
+
+<span class="blue-label">POLITICAL BACKGROUND</span>
+
+<h2>From Davao to the National Stage</h2>
+
+<p>
+The Duterte family's political history is closely
+associated with Davao City, where several family
+members have held public office.
+</p>
+
+<p>
+Rodrigo Duterte served as Davao City mayor before
+becoming president of the Philippines in 2016.
+His daughter Sara Duterte later became mayor of
+Davao City and was elected vice president in 2022.
+</p>
+
+<p>
+Their political careers, policies, public statements,
+and legal developments have continued to shape
+national political discussions.
+</p>
+
+<h2 style="margin-top:30px">
+Two Proceedings. Different Institutions.
+</h2>
+
+<p>
+Rodrigo Duterte faces proceedings before the
+International Criminal Court concerning alleged
+crimes against humanity connected to the
+anti-drug campaign.
+</p>
+
+<p>
+Meanwhile, Vice President Sara Duterte has faced
+impeachment proceedings before the Philippine
+Senate. These are separate matters governed by
+different legal processes.
+</p>
+
+</div>
+
+<aside class="sidebar">
+
+<h3>INSIDE MERIDIAN</h3>
+
+<a href="#timeline">The Duterte Political Timeline</a>
+<a href="#latest">Latest Political Developments</a>
+<a href="#sources">Documents and References</a>
+<a href="#editorial">Editorial Perspective</a>
+<a href="journal.html">Return to FWORLD JOURNAL</a>
+
+</aside>
+
+</section>
+
+<div class="section-heading" id="timeline">
+POLITICAL TIMELINE
+</div>
+
+<section class="timeline">
+
+<div class="timeline-item">
+<h3>2016 — The Presidency</h3>
+<p>
+Rodrigo Duterte assumes the presidency after
+winning the 2016 Philippine national election.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>2022 — The Vice Presidency</h3>
+<p>
+Sara Duterte wins the vice presidency in the
+2022 national elections.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>March 2025 — ICC Custody</h3>
+<p>
+Rodrigo Duterte is arrested in the Philippines
+under an ICC warrant and transferred to The Hague.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>November 2026 — ICC Trial</h3>
+<p>
+Proceedings against Rodrigo Duterte open at
+the International Criminal Court.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>December 2026 — Political Developments</h3>
+<p>
+ICC proceedings and Philippine political
+developments remain major public issues.
+</p>
+</div>
+
+</section>
+
+<section class="opinion" id="editorial">
+
+<span class="blue-label">MERIDIAN EDITORIAL</span>
+
+<h2>Understanding Power. Examining Accountability.</h2>
+
+<p>
+Political leadership is a matter of public interest.
+Its history, decisions, policies, and consequences
+deserve careful examination.
+</p>
+
+<p style="margin-top:15px">
+MERIDIAN seeks to present documented information,
+diverse perspectives, and meaningful analysis.
+Readers deserve the opportunity to examine evidence
+and reach their own conclusions.
+</p>
+
+</section>
+
+<section class="sources" id="sources">
+
+<h3>DOCUMENTS & NEWS REFERENCES</h3>
+
+<a href="https://www.icc-cpi.int/"
+target="_blank" rel="noopener">
+International Criminal Court
+</a>
+
+<a href="https://www.gmanetwork.com/news/"
+target="_blank" rel="noopener">
+GMA News — Philippine Political News
+</a>
+
+<a href="https://www.abs-cbn.com/"
+target="_blank" rel="noopener">
+ABS-CBN News
+</a>
+
+<a href="https://sc.judiciary.gov.ph/"
+target="_blank" rel="noopener">
+Supreme Court of the Philippines
+</a>
+
+<a href="https://www.reuters.com/world/asia-pacific/"
+target="_blank" rel="noopener">
+Reuters — Asia Pacific
+</a>
+
+<p class="disclaimer">
+Editorial disclaimer: MERIDIAN distinguishes
+verified facts, allegations, legal arguments,
+court findings, and opinion. An accusation or
+charge is not a finding of guilt. Readers are
+encouraged to examine original documents and
+credible news references.
+</p>
+
+</section>
+
+</main>
+
+<footer>
+
+<strong>MERIDIAN</strong>
+
+WHERE PERSPECTIVE MEETS TRUTH.
+
+<p>A PUBLICATION OF FWORLD JOURNAL</p>
+
+<p>© 2026 FWORLD JOURNAL. ALL RIGHTS RESERVED.</p>
+
+</footer>
+
+</body>
+</html>
 
