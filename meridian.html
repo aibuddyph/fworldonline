@@ -1096,7 +1096,264 @@ menu.classList.remove("show");
 });
 </script>
 
+<!-- MERIDIAN WELCOME & DISCLAIMER POPUP -->
 
+<style>
+#meridianWelcome {
+position: fixed;
+inset: 0;
+z-index: 99999;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 18px;
+background: #168BD2;
+overflow-y: auto;
+}
+
+.meridian-popup {
+width: 100%;
+max-width: 650px;
+margin: auto;
+padding: 32px;
+background: #168BD2;
+border: 1px solid rgba(255,255,255,.65);
+box-shadow: 0 15px 50px rgba(0,0,0,.2);
+animation: meridianFade .6s ease;
+}
+
+@keyframes meridianFade {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.meridian-brand {
+color: #fff;
+font-family: Georgia, serif;
+font-size: clamp(38px, 9vw, 58px);
+font-weight: bold;
+text-align: center;
+letter-spacing: 5px;
+margin: 0;
+}
+
+.meridian-slogan {
+color: #fff;
+text-align: center;
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 2px;
+margin: 10px 0 25px;
+}
+
+.meridian-popup-inner {
+background: #fff;
+padding: 27px;
+}
+
+.meridian-popup-label {
+color: #168BD2;
+font-family: Arial, sans-serif;
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 2px;
+margin-bottom: 10px;
+}
+
+.meridian-popup h2 {
+color: #168BD2;
+font-family: Georgia, serif;
+font-size: 25px;
+margin: 0 0 15px;
+}
+
+.meridian-popup h3 {
+color: #168BD2;
+font-family: Arial, sans-serif;
+font-size: 14px;
+letter-spacing: 1px;
+margin: 25px 0 10px;
+}
+
+.meridian-popup p {
+color: #171717;
+font-family: Georgia, serif;
+font-size: 15px;
+line-height: 1.75;
+margin: 0 0 13px;
+}
+
+.meridian-enter {
+display: block;
+width: 100%;
+margin-top: 25px;
+padding: 17px 12px;
+border: none;
+background: #168BD2;
+color: #fff;
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 1.5px;
+cursor: pointer;
+transition: .25s;
+}
+
+.meridian-enter:hover {
+background: #0872b5;
+}
+
+.meridian-popup-footer {
+color: #fff;
+font-family: Arial, sans-serif;
+font-size: 10px;
+text-align: center;
+letter-spacing: 1.5px;
+margin-top: 20px;
+}
+
+@media(max-width: 500px) {
+.meridian-popup {
+padding: 15px;
+}
+
+.meridian-popup-inner {
+padding: 20px;
+}
+
+.meridian-popup p {
+font-size: 14px;
+}
+}
+</style>
+
+<div id="meridianWelcome" role="dialog"
+aria-modal="true"
+aria-labelledby="meridianWelcomeTitle">
+
+<div class="meridian-popup">
+
+<div class="meridian-brand"
+id="meridianWelcomeTitle">
+MERIDIAN
+</div>
+
+<div class="meridian-slogan">
+WHERE PERSPECTIVE MEETS TRUTH.
+</div>
+
+<div class="meridian-popup-inner">
+
+<div class="meridian-popup-label">
+FWORLD JOURNAL PRESENTS
+</div>
+
+<h2>WELCOME TO MERIDIAN</h2>
+
+<h3>ABOUT THE PUBLICATION</h3>
+
+<p>
+MERIDIAN is the independent political and current
+affairs publication of FWORLD JOURNAL.
+</p>
+
+<p>
+We examine the people, institutions, decisions,
+and events that shape our society — from Philippine
+politics and governance to international affairs
+and issues affecting the public.
+</p>
+
+<p>
+Through reporting, analysis, and editorial
+commentary, MERIDIAN encourages informed
+conversations, critical thinking, transparency,
+and public accountability.
+</p>
+
+<p>
+We believe that truth deserves examination,
+perspectives deserve consideration, and
+public issues deserve responsible discussion.
+</p>
+
+<h3>EDITORIAL DISCLAIMER</h3>
+
+<p>
+MERIDIAN publishes information, reporting,
+analysis, and commentary based on sources
+available at the time of publication.
+</p>
+
+<p>
+Allegations and claims are attributed to their
+respective sources and remain subject to
+verification. They must not be treated as
+established facts unless independently
+confirmed or legally determined.
+</p>
+
+<p>
+MERIDIAN does not intend to defame, malign,
+or prejudge any person, organization, or
+institution. Corrections and clarifications
+may be issued when warranted.
+</p>
+
+<p>
+Readers are encouraged to consult original
+sources and exercise independent judgment.
+</p>
+
+<button class="meridian-enter"
+onclick="enterMeridian()">
+I UNDERSTAND — ENTER MERIDIAN
+</button>
+
+</div>
+
+<div class="meridian-popup-footer">
+FWORLD JOURNAL | INDEPENDENT EDITORIAL PUBLICATION
+</div>
+
+</div>
+</div>
+
+<script>
+function enterMeridian() {
+const popup = document.getElementById("meridianWelcome");
+
+if (popup) {
+popup.style.display = "none";
+}
+
+try {
+sessionStorage.setItem("meridianWelcomeAccepted", "yes");
+} catch (error) {
+// Continue even if browser storage is unavailable.
+}
+}
+
+(function() {
+try {
+if (sessionStorage.getItem("meridianWelcomeAccepted") === "yes") {
+document.getElementById("meridianWelcome").style.display = "none";
+}
+} catch (error) {
+// Popup remains visible if browser storage is unavailable.
+}
+})();
+</script>
+
+<!-- END MERIDIAN WELCOME POPUP -->
+  
 </body>
 </html>
 
