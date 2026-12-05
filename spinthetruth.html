@@ -525,6 +525,11 @@ rel="noopener"
 BUY THE CONVERSATION COLLECTION
 </a>
 
+<button class="action-button facebook-button"
+onclick="shareGame()">
+SHARE SPIN THE TRUTH ON FACEBOOK
+</button>
+
 <p class="buy-note">
 Your next meaningful conversation starts here.
 </p>
@@ -768,5 +773,21 @@ alert(
 
 </script>
 
+<script>
+function shareGame() {
+const url = window.location.href;
+
+const facebookUrl =
+"https://www.facebook.com/sharer/sharer.php?u=" +
+encodeURIComponent(url);
+
+window.open(
+facebookUrl,
+"_blank",
+"width=650,height=500"
+);
+}
+</script>
+  
 </body>
 </html>
