@@ -4,23 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>FWORLD JOURNAL | Diary • Blog • Content</title>
-<meta name="description" content="FWORLD JOURNAL by Fatima Biston — personal diary, stories, books, life and love, business, culture, travel, and meaningful insights.">
-<meta name="keywords" content="FWORLD Journal, Fatima Biston, Diary, Blog, Books, Life and Love, Business, Culture, Travel">
-<meta name="author" content="Fatima Biston">
-<meta property="og:title" content="FWORLD JOURNAL | Diary • Blog • Content">
-<meta property="og:description" content="Stories, reflections, books, and ideas from Fatima Biston.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.fworld.online/journal.html">
-<meta property="og:image" content="https://www.fworld.online/author-fatima.jpg">
+<title>ISSUE 011 | THE DEFENSE NOW RESTS — MERIDIAN</title>
+
+<meta name="description" content="MERIDIAN Issue 011: Vice President Sara Duterte takes the witness stand as her defense rests its case before the Senate impeachment court.">
+<meta name="keywords" content="Sara Duterte, impeachment trial, Senate, unexplained wealth, Philippine politics">
+<meta name="author" content="MERIDIAN">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="THE DEFENSE NOW RESTS | MERIDIAN ISSUE 011">
+<meta property="og:description" content="The defense has rested. The Senate moves closer to a decision in the impeachment case against Vice President Sara Duterte.">
+<meta property="og:url" content="https://www.fworld.online/defensenowrests.html">
+<meta property="og:image" content="https://img.youtube.com/vi/jq6NxFB4mRk/maxresdefault.jpg">
 
 <style>
 :root {
+--blue: #168bd2;
 --black: #111;
---white: #fff;
---gray: #777;
---light: #f5f5f5;
---line: #e5e5e5;
+--gray: #666;
+--light: #eee;
 }
 
 * {
@@ -32,519 +33,254 @@ padding: 0;
 html { scroll-behavior: smooth; }
 
 body {
-background: var(--white);
+background: #fff;
 color: var(--black);
 font-family: Arial, Helvetica, sans-serif;
-line-height: 1.7;
+line-height: 1.75;
 }
 
 a {
-color: inherit;
+color: var(--blue);
 text-decoration: none;
 }
 
-img {
-max-width: 100%;
-display: block;
+a:hover { text-decoration: underline; }
+
+header {
+border-bottom: 1px solid #e5e5e5;
+padding: 22px 6%;
 }
 
-.container {
-width: min(1120px, 90%);
+.header-inner {
+max-width: 1050px;
 margin: auto;
-}
-
-/* MAIN NAVIGATION */
-
-.topbar {
-border-bottom: 1px solid var(--line);
-background: #fff;
-}
-
-.topbar-inner {
-min-height: 66px;
 display: flex;
-align-items: center;
 justify-content: space-between;
-gap: 20px;
+align-items: center;
+gap: 15px;
 }
 
 .brand {
-font-size: 20px;
-font-weight: 900;
+font-family: Georgia, serif;
+font-size: 27px;
+font-weight: bold;
 letter-spacing: 3px;
 }
 
-.main-nav {
-display: flex;
-align-items: center;
-gap: 30px;
-}
+.brand span { color: var(--blue); }
 
-.main-nav a {
-font-size: 11px;
-font-weight: 800;
-letter-spacing: 1.5px;
-transition: .2s;
-}
-
-.main-nav a:hover {
-opacity: .5;
-}
-
-.menu-toggle {
-display: none;
-border: 1px solid #111;
-background: #111;
-color: white;
-padding: 9px 13px;
-cursor: pointer;
-}
-
-/* JOURNAL HEADER */
-
-.journal-heading {
-text-align: center;
-padding: 65px 15px 48px;
-}
-
-.journal-heading .eyebrow {
+.header-label {
 font-size: 10px;
-letter-spacing: 4px;
-font-weight: bold;
-margin-bottom: 12px;
-}
-
-.journal-heading h1 {
-font-family: Georgia, serif;
-font-size: clamp(42px, 7vw, 76px);
 letter-spacing: 2px;
-line-height: 1.1;
-}
-
-.journal-heading p {
-color: var(--gray);
-font-size: 12px;
-letter-spacing: 3px;
-margin-top: 15px;
-}
-
-.heading-line {
-width: 55px;
-height: 2px;
-background: #111;
-margin: 25px auto 0;
-}
-
-/* CATEGORY NAV */
-
-.category-nav {
-border-top: 1px solid var(--line);
-border-bottom: 1px solid var(--line);
-}
-
-.category-inner {
-display: flex;
-justify-content: center;
-flex-wrap: wrap;
-gap: 28px;
-padding: 17px 0;
-}
-
-.category-inner a {
-font-size: 10px;
-font-weight: bold;
-letter-spacing: 1.3px;
-}
-
-.category-inner a:hover {
-text-decoration: underline;
-}
-
-/* SECTION STYLES */
-
-section {
-padding: 65px 0;
-scroll-margin-top: 25px;
-}
-
-.section-label {
-font-size: 10px;
-font-weight: bold;
-letter-spacing: 3px;
-color: var(--gray);
-margin-bottom: 10px;
-}
-
-.section-title {
-font-family: Georgia, serif;
-font-size: clamp(27px, 4vw, 40px);
-line-height: 1.2;
-margin-bottom: 25px;
-}
-
-.section-intro {
-color: var(--gray);
-max-width: 650px;
-font-size: 14px;
-margin-bottom: 28px;
-}
-
-/* FEATURED STORY */
-
-.featured {
-padding-top: 45px;
-}
-
-.featured-box {
-display: grid;
-grid-template-columns: 1.1fr .9fr;
-min-height: 420px;
-background: #f2f2f2;
-}
-
-.featured-image {
-min-height: 380px;
-background:
-linear-gradient(#0002,#0002),
-url("https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=85")
-center/cover;
-filter: grayscale(100%);
-}
-
-.featured-copy {
-padding: 50px;
-display: flex;
-flex-direction: column;
-justify-content: center;
-}
-
-.tag {
-font-size: 10px;
-font-weight: bold;
-letter-spacing: 2px;
-color: var(--gray);
-margin-bottom: 16px;
-}
-
-.featured-copy h2 {
-font-family: Georgia, serif;
-font-size: clamp(30px, 4vw, 44px);
-line-height: 1.15;
-margin-bottom: 20px;
-}
-
-.featured-copy p {
-font-size: 14px;
-color: #555;
-margin-bottom: 25px;
-}
-
-.read-link {
-display: inline-block;
-width: fit-content;
-border-bottom: 1px solid #111;
-padding-bottom: 5px;
-font-size: 11px;
-font-weight: bold;
-letter-spacing: 1.5px;
-}
-
-/* STORY CARDS */
-
-.story-grid {
-display: grid;
-grid-template-columns: repeat(3, 1fr);
-gap: 25px;
-}
-
-.story-card {
-border: 1px solid var(--line);
-background: white;
-transition: .25s;
-}
-
-.story-card:hover {
-transform: translateY(-4px);
-box-shadow: 0 10px 25px #0000;
-}
-
-.card-image {
-height: 210px;
-background: #e8e8e8 center/cover;
-filter: grayscale(100%);
-}
-
-.card-body {
-padding: 24px;
-}
-
-.card-body h3 {
-font-family: Georgia, serif;
-font-size: 23px;
-line-height: 1.25;
-margin-bottom: 12px;
-}
-
-.card-body p {
-font-size: 13px;
 color: #666;
-margin-bottom: 20px;
+text-align: right;
 }
 
-.card-meta {
-font-size: 9px;
-color: #888;
-letter-spacing: 1.5px;
-margin-bottom: 10px;
-font-weight: bold;
+main {
+max-width: 900px;
+margin: 55px auto;
+padding: 0 24px;
 }
 
-/* NOVEMBER STORY */
-
-.diary-story {
-background: #f5f5f5;
-}
-
-.diary-content {
-max-width: 790px;
-margin: auto;
-}
-
-.diary-content h3 {
-font-family: Georgia, serif;
-font-size: 24px;
-margin: 30px 0 12px;
-}
-
-.diary-content p,
-.diary-content li {
-font-size: 14px;
-color: #444;
-}
-
-.diary-content ol {
-padding-left: 22px;
-margin: 15px 0 25px;
-}
-
-.diary-content li {
-padding: 5px 0;
-}
-
-/* BOOKS */
-
-.book-card {
-display: grid;
-grid-template-columns: .8fr 1.2fr;
-border: 1px solid var(--line);
-margin-bottom: 25px;
-}
-
-.book-cover {
-min-height: 300px;
-background: #111;
-color: white;
-display: flex;
-align-items: center;
-justify-content: center;
-text-align: center;
-padding: 30px;
-}
-
-.book-cover h3 {
-font-family: Georgia, serif;
-font-size: 36px;
-letter-spacing: 2px;
-}
-
-.book-cover span {
-display: block;
+.issue-label {
+color: var(--blue);
 font-size: 12px;
-letter-spacing: 5px;
-margin-top: 18px;
-}
-
-.book-description {
-padding: 40px;
-align-self: center;
-}
-
-.book-description h3 {
-font-family: Georgia, serif;
-font-size: 30px;
-margin-bottom: 12px;
-}
-
-.book-description p {
-color: #666;
-font-size: 14px;
-margin-bottom: 22px;
-}
-
-/* ABOUT AUTHOR */
-
-.author-section {
-background: #111;
-color: white;
-}
-
-.author-box {
-display: flex;
-align-items: center;
-gap: 35px;
-max-width: 850px;
-margin: auto;
-}
-
-.author-box img {
-width: 130px;
-height: 130px;
-object-fit: cover;
-filter: grayscale(100%);
-border: 1px solid #555;
-}
-
-.author-box h2 {
-font-family: Georgia, serif;
-font-size: 32px;
-margin-bottom: 8px;
-}
-
-.author-box p {
-color: #ccc;
-font-size: 14px;
+font-weight: bold;
+letter-spacing: 3px;
 margin-bottom: 15px;
 }
 
-/* SHARE */
+h1 {
+font-family: Georgia, "Times New Roman", serif;
+font-size: clamp(38px, 7vw, 66px);
+line-height: 1.08;
+letter-spacing: -1.5px;
+margin-bottom: 18px;
+}
 
-.share-wrap {
+.subtitle {
+font-family: Georgia, serif;
+font-size: clamp(19px, 3vw, 25px);
+color: #555;
+line-height: 1.45;
+margin-bottom: 24px;
+}
+
+.meta {
+font-size: 11px;
+letter-spacing: 1.5px;
+color: #777;
+margin-bottom: 28px;
+}
+
+.hero {
+width: 100%;
+height: auto;
+max-height: 490px;
+object-fit: cover;
+display: block;
+margin-bottom: 10px;
+}
+
+.image-caption {
+font-size: 11px;
+color: #777;
+margin-bottom: 32px;
+}
+
+.article { font-size: 17px; }
+
+.article p { margin-bottom: 23px; }
+
+.article h2 {
+font-family: Georgia, serif;
+font-size: 27px;
+line-height: 1.3;
+margin: 42px 0 18px;
+padding-left: 15px;
+border-left: 4px solid var(--blue);
+}
+
+.article strong { color: #111; }
+
+.pullquote {
+border-left: 4px solid var(--blue);
+margin: 35px 0;
+padding: 18px 24px;
+background: #f6f9fb;
+font-family: Georgia, serif;
+font-size: 22px;
+line-height: 1.5;
+}
+
+.key-points {
+background: #f7f7f7;
+padding: 24px;
+margin: 30px 0;
+border-top: 3px solid var(--blue);
+}
+
+.key-points h3 { margin-bottom: 12px; }
+
+.key-points ul { padding-left: 22px; }
+
+.key-points li { margin: 10px 0; }
+
+.editorial-note {
+background: #f4f8fb;
+padding: 22px;
+border-left: 4px solid var(--blue);
+margin: 35px 0;
+}
+
+.editorial-note p { margin: 10px 0 0; }
+
+.sources {
+border-top: 1px solid #ddd;
+margin-top: 55px;
+padding-top: 25px;
+}
+
+.sources h2 {
+font-family: Georgia, serif;
+font-size: 23px;
+margin-bottom: 15px;
+}
+
+.sources ol { padding-left: 22px; }
+
+.sources li {
+margin-bottom: 12px;
+font-size: 14px;
+}
+
+.disclaimer {
+background: #f5f5f5;
+padding: 22px;
+margin-top: 30px;
+font-size: 12px;
+color: #555;
+border: 1px solid #e7e7e7;
+}
+
+.share-area {
 text-align: center;
-padding: 35px 0;
-border-top: 1px solid var(--line);
+padding: 38px 0 15px;
 }
 
 .share-button {
-background: #111;
-color: white;
-padding: 15px 25px;
 display: inline-block;
-font-size: 11px;
+background: #1877f2;
+color: #fff;
+padding: 15px 28px;
+border-radius: 3px;
+font-size: 13px;
 font-weight: bold;
-letter-spacing: 1.5px;
-border: 1px solid #111;
-cursor: pointer;
+letter-spacing: 1px;
+transition: .2s ease;
 }
 
 .share-button:hover {
-background: white;
-color: #111;
+background: #105fc4;
+color: #fff;
+text-decoration: none;
+transform: translateY(-2px);
 }
-
-/* FOOTER */
 
 footer {
-background: #111;
-color: white;
-padding: 35px 0;
+border-top: 1px solid #e5e5e5;
 text-align: center;
+padding: 30px 20px;
+margin-top: 45px;
 }
 
-footer .footer-brand {
-font-weight: 900;
+.footer-brand {
+font-family: Georgia, serif;
+font-size: 21px;
 letter-spacing: 3px;
-font-size: 17px;
+font-weight: bold;
 }
 
-footer p {
-color: #aaa;
-font-size: 11px;
+.footer-slogan {
+color: var(--blue);
+font-size: 10px;
+letter-spacing: 3px;
 margin-top: 8px;
 }
 
-footer .footer-links {
-display: flex;
-justify-content: center;
-gap: 20px;
-flex-wrap: wrap;
-margin: 20px 0;
+.footer-copy {
+color: #888;
+font-size: 11px;
+margin-top: 15px;
 }
 
-footer a {
-font-size: 10px;
+@media(max-width:600px) {
+header { padding: 17px 20px; }
+
+.brand { font-size: 22px; }
+
+.header-label {
+font-size: 8px;
 letter-spacing: 1px;
 }
 
-/* RESPONSIVE */
-
-@media(max-width: 760px) {
-.topbar-inner {
-min-height: 60px;
+main {
+margin: 35px auto;
+padding: 0 19px;
 }
 
-.menu-toggle {
-display: block;
+.article { font-size: 16px; }
+
+.article h2 { font-size: 24px; }
+
+.pullquote {
+font-size: 19px;
+padding: 15px;
 }
 
-.main-nav {
-display: none;
-position: absolute;
-top: 60px;
-left: 0;
+.share-button {
 width: 100%;
-background: white;
-border-bottom: 1px solid #ddd;
-padding: 20px 5%;
-flex-direction: column;
-align-items: flex-start;
-gap: 18px;
-z-index: 20;
-}
-
-.main-nav.open {
-display: flex;
-}
-
-.category-inner {
-gap: 14px 20px;
-}
-
-.featured-box,
-.book-card {
-grid-template-columns: 1fr;
-}
-
-.featured-image {
-min-height: 260px;
-}
-
-.featured-copy {
-padding: 30px 25px;
-}
-
-.story-grid {
-grid-template-columns: 1fr;
-}
-
-.card-image {
-height: 230px;
-}
-
-.book-cover {
-min-height: 240px;
-}
-
-.book-description {
-padding: 28px;
-}
-
-.author-box {
-flex-direction: column;
-text-align: center;
-}
-
-section {
-padding: 48px 0;
+max-width: 330px;
 }
 }
 </style>
@@ -552,461 +288,309 @@ padding: 48px 0;
 
 <body>
 
-<!-- MAIN NAVIGATION -->
-<header class="topbar">
-<div class="container topbar-inner">
-<a class="brand" href="index.html">FWORLD</a>
-
-<button class="menu-toggle" onclick="toggleMenu()" aria-label="Open navigation">
-MENU
-</button>
-
-<nav class="main-nav" id="mainNav">
-<a href="index.html">FWORLD</a>
-<a href="meridian.html">MERIDIAN</a>
-<a href="fatimabiston.html">THE FOUNDER</a>
-</nav>
+<header>
+<div class="header-inner">
+<div class="brand">MERI<span>DIAN</span></div>
+<div class="header-label">
+INDEPENDENT EDITORIAL PUBLICATION
+</div>
 </div>
 </header>
 
-<!-- JOURNAL IDENTITY -->
-<div class="journal-heading">
-<div class="eyebrow">A PERSONAL EDITORIAL JOURNAL</div>
-<h1>FWORLD JOURNAL</h1>
-<p>DIARY · BLOG · CONTENT</p>
-<div class="heading-line"></div>
-</div>
-
-<!-- JOURNAL CATEGORIES -->
-<nav class="category-nav">
-<div class="container category-inner">
-<a href="#featured">FEATURED</a>
-<a href="#diary">MY DIARY</a>
-<a href="#life-love">LIFE & LOVE</a>
-<a href="#books">MY BOOKS</a>
-<a href="#insights">INSIGHTS</a>
-<a href="#business">BUSINESS</a>
-<a href="#culture-travel">CULTURE & TRAVEL</a>
-<a href="#content">CONTENT</a>
-</div>
-</nav>
-
 <main>
 
-<!-- FEATURED STORY -->
-<section class="featured" id="featured">
-<div class="container">
-<div class="section-label">THE JOURNAL · FEATURED STORY</div>
+<div class="issue-label">ISSUE 011 · PHILIPPINE POLITICS</div>
 
-<div class="featured-box">
-<div class="featured-image"></div>
+<h1>THE DEFENSE NOW RESTS</h1>
 
-<div class="featured-copy">
-<div class="tag">FEATURED · DIARY · TECHNOLOGY</div>
+<div class="subtitle">
+The Sara Duterte Impeachment Trial Enters Its Final Stretch
+</div>
 
-<h2>I Wasn't a Tech Person — Until I Started Learning AI.</h2>
+<div class="meta">
+DECEMBER 5, 2026 &nbsp; | &nbsp; NATIONAL AFFAIRS &nbsp; | &nbsp; MERIDIAN
+</div>
+
+<img
+class="hero"
+src="https://img.youtube.com/vi/jq6NxFB4mRk/maxresdefault.jpg"
+alt="ABS-CBN News coverage of Vice President Sara Duterte's impeachment trial on December 4, 2026"
+>
+
+<div class="image-caption">
+Screenshot thumbnail from ABS-CBN News' live coverage of Day 49 of the impeachment trial, December 4, 2026.
+<a href="https://www.youtube.com/watch?v=jq6NxFB4mRk" target="_blank" rel="noopener">View original coverage.</a>
+</div>
+
+<article class="article">
 
 <p>
-Sometimes the things we think are not for us become
-the very things that open a new door.
+After months of hearings, witness presentations, legal arguments and political controversy, the impeachment trial of Vice President Sara Duterte has reached another critical turning point.
 </p>
 
-<a class="read-link" href="ai-story.html">READ THE STORY →</a>
-</div>
-</div>
-</div>
-</section>
-
-<!-- LATEST STORIES -->
-<section id="diary">
-<div class="container">
-<div class="section-label">01 / PERSONAL JOURNAL</div>
-<h2 class="section-title">My Diary</h2>
-<p class="section-intro">
-Stories from the journey. Personal experiences, realizations,
-lessons, and moments that shape who we become.
-</p>
-
-<div class="story-grid">
-<article class="story-card">
-<div class="card-image"
-style="background-image:url('https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=85')">
-</div>
-<div class="card-body">
-<div class="card-meta">NOVEMBER 2026 · DIARY</div>
-<h3>A Month of Purpose & Progress</h3>
 <p>
-Things we need to do this November — a personal reminder
-to set goals, build better habits, reconnect, and finish strong.
+On December 4, 2026, Duterte personally took the witness stand before the Senate impeachment court. After an extended day of testimony and questioning, her defense team formally announced that it was resting its case.
 </p>
-<a class="read-link" href="#november-story">READ STORY →</a>
+
+<p>
+Lead defense counsel Sheila Sison informed the senator-judges that the Vice President was their final witness.
+</p>
+
+<div class="pullquote">
+“With the testimony of the Vice President, the defense now rests.”
 </div>
+
+<p>
+The announcement marked the end of the defense's witness presentation. It did not, however, mean that the impeachment case had already been decided.
+</p>
+
+<h2>THE VICE PRESIDENT TAKES THE STAND</h2>
+
+<p>
+Duterte's appearance was significant because she personally answered questions concerning her financial declarations, bank accounts, business interests and transactions involving her husband.
+</p>
+
+<p>
+The prosecution has alleged that she accumulated at least <strong>₱817.87 million in unexplained wealth</strong>. The allegation involves financial records, assets, business interests and discrepancies that prosecutors say require explanation.
+</p>
+
+<p>
+Duterte denied having that amount in undeclared assets and income. She disputed the prosecution's financial computations and argued that certain accounts under her name were intended for the benefit of family members.
+</p>
+
+<p>
+She also maintained that she did not need to divest from GenCorp because, according to her, the company had no contracts with the Office of the Vice President.
+</p>
+
+<p>
+These are competing claims presented during the proceedings. The allegations must still be evaluated by the impeachment court.
+</p>
+
+<h2>WHAT IS THE CASE REALLY ABOUT?</h2>
+
+<p>
+The impeachment proceedings initially involved four articles of accusation. The House prosecution panel later withdrew three of them, leaving the case focused on Article II, which concerns alleged unexplained wealth, questions about asset declarations and business interests.
+</p>
+
+<p>
+The prosecution presented witnesses and financial information to support its allegations. Its case raises questions about the accuracy and completeness of the Vice President's Statements of Assets, Liabilities and Net Worth, commonly known as SALNs.
+</p>
+
+<p>
+The defense disputes the prosecution's interpretation of the records. Duterte has offered explanations concerning the origin, ownership and treatment of certain assets and accounts.
+</p>
+
+<p>
+The central issue is whether the evidence establishes the constitutional grounds for impeachment—not simply whether the parties agree on the figures.
+</p>
+
+<h2>THE DEFENSE HAS RESTED. WHAT HAPPENS NEXT?</h2>
+
+<p>
+Both the prosecution and defense have now rested their respective presentations. The remaining process involves the formal submission and evaluation of evidence before the parties deliver their final arguments.
+</p>
+
+<div class="key-points">
+<h3>THE SENATE COURT'S TENTATIVE TIMETABLE</h3>
+<ul>
+<li><strong>December 7:</strong> Additional marking of defense exhibits.</li>
+<li><strong>December 14:</strong> Deadline for the defense to submit its formal offer of evidence.</li>
+<li><strong>After submission:</strong> The prosecution has up to five days to comment on the defense's offer.</li>
+<li><strong>December 16:</strong> Tentative closing arguments and summations at 3 p.m.</li>
+<li><strong>December 17:</strong> Tentative voting by the senator-judges at 10 a.m.</li>
+</ul>
+<p>
+The dates are not final. The presiding officer has said the schedule may change depending on the completion of the remaining evidentiary procedures.
+</p>
+</div>
+
+<p>
+The formal offer of evidence is important because it identifies the documents and other materials each side wants the court to consider. The impeachment court must address their admissibility before the final arguments.
+</p>
+
+<h2>THE ₱817.87-MILLION QUESTION</h2>
+
+<p>
+One of the most closely watched aspects of the hearing concerns the prosecution's allegation of unexplained wealth.
+</p>
+
+<p>
+During her testimony, Duterte denied the prosecution's computation. She questioned the treatment of certain bank accounts and assets, including funds she said belonged to or were intended for family members.
+</p>
+
+<p>
+She also discussed dollar accounts, the origin of certain savings and questions involving her financial declarations.
+</p>
+
+<p>
+The prosecution, on the other hand, questioned discrepancies between certain financial records, tax declarations and SALN entries.
+</p>
+
+<p>
+The public should understand the distinction: a financial discrepancy is a matter to be examined, but it is not automatically proof of wrongdoing. The court must assess the evidence, explanations and applicable legal standards.
+</p>
+
+<h2>HOW MANY VOTES ARE NEEDED TO CONVICT?</h2>
+
+<p>
+Another major issue is the required number of votes for conviction.
+</p>
+
+<p>
+The Senate impeachment court previously ruled that the two-thirds requirement would be based on the senators legally and factually capable of participating in the proceedings. With 20 senator-judges currently counted as capable of participating, the threshold is 14 votes under that ruling.
+</p>
+
+<p>
+Duterte has challenged this interpretation before the Supreme Court, arguing that the Constitution requires two-thirds of all 24 senators, or 16 votes.
+</p>
+
+<p>
+On December 3, the Supreme Court withheld due course on her petition and directed congressional leaders to comment. As of December 5, no restraining order had stopped the Senate court from applying its existing rule.
+</p>
+
+<p>
+The voting threshold remains a significant legal question as the trial approaches its final stage.
+</p>
+
+<h2>CONVICTION OR ACQUITTAL?</h2>
+
+<p>
+The final decision belongs to the senator-judges acting as the impeachment court.
+</p>
+
+<p>
+A conviction would result in Duterte's removal from the Office of the Vice President and permanent disqualification from holding elected public office, subject to the constitutional consequences of impeachment.
+</p>
+
+<p>
+An acquittal would mean that the required votes for conviction were not obtained. It would not automatically resolve any separate legal matters that may exist outside the impeachment proceedings.
+</p>
+
+<p>
+Neither outcome should be assumed before the court actually votes.
+</p>
+
+<h2>MORE THAN A POLITICAL CONTEST</h2>
+
+<p>
+It is easy to view this trial through the lens of political alliances, rivalries and the approaching 2028 elections. Duterte has described the proceedings as politically motivated and an attempt to eliminate her presidential ambitions.
+</p>
+
+<p>
+The prosecution maintains that its case is about accountability and the evidence concerning the Vice President's financial declarations and business interests.
+</p>
+
+<p>
+But impeachment should not become a contest of political popularity. Nor should allegations be treated as established facts simply because they are repeated in public debate.
+</p>
+
+<p>
+Public officials are expected to comply with the Constitution, financial disclosure requirements and laws governing conflicts of interest. At the same time, every respondent is entitled to due process and a fair evaluation of the evidence.
+</p>
+
+<div class="pullquote">
+The question is not who has the stronger political camp. The question is what the evidence actually establishes.
+</div>
+
+<h2>WHAT SHOULD FILIPINOS EXPECT?</h2>
+
+<p>
+The coming days will test the credibility of the impeachment process. The public will be watching not only the final vote, but also how the senator-judges explain their decisions.
+</p>
+
+<p>
+The case carries consequences beyond one political figure. It concerns the standards expected of public officials, the independence of constitutional institutions and the public's confidence in accountability mechanisms.
+</p>
+
+<p>
+Whether the final decision is conviction or acquittal, Filipinos deserve a transparent explanation grounded in the evidence and the law.
+</p>
+
+<p>
+The defense has rested. The court still has work to do.
+</p>
+
+<p>
+<strong>Now the country waits for the judgment of the Senate.</strong>
+</p>
+
+<div class="editorial-note">
+<strong>MERIDIAN PERSPECTIVE</strong>
+<p>
+Accountability must be grounded in evidence, not political convenience. Due process must be respected regardless of a person's position, influence or political affiliation. The credibility of the final decision will depend not only on the result, but on the fairness and transparency of the process that produces it.
+</p>
+</div>
+
 </article>
 
-<article class="story-card">
-<div class="card-image"
-style="background-image:url('https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85')">
-</div>
-<div class="card-body">
-<div class="card-meta">FEATURED · PERSONAL STORY</div>
-<h3>Learning Something New</h3>
-<p>
-A journey of curiosity, learning, and discovering possibilities
-beyond what we once thought possible.
-</p>
-<a class="read-link" href="ai-story.html">READ STORY →</a>
-</div>
-</article>
-
-<article class="story-card">
-<div class="card-image"
-style="background-image:url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=85')">
-</div>
-<div class="card-body">
-<div class="card-meta">BOOK PROJECT · 2027</div>
-<h3>The Hidden Key</h3>
-<p>
-43 laws, life lessons, reflections, and a journey
-of self-discovery.
-</p>
-<a class="read-link" href="hidden-key.html">DISCOVER THE STORY →</a>
-</div>
-</article>
-</div>
-</div>
-</section>
-
-<!-- EXISTING NOVEMBER STORY -->
-<section class="diary-story" id="november-story">
-<div class="container diary-content">
-<div class="section-label">FEATURED JOURNAL · NOVEMBER 2026</div>
-<h2 class="section-title">Things We Need to Do This November</h2>
-
-<p>
-Another month has arrived, and I want to make this one meaningful.
-Before the year ends, let's make sure that we are not just busy
-living, but actually moving closer to the life we dream of.
-</p>
-
-<h3>Our November To-Do List</h3>
-
+<section class="sources">
+<h2>SOURCES & REFERENCES</h2>
 <ol>
-<li><strong>Set New Goals.</strong> Identify what we want to accomplish before the year ends.</li>
-<li><strong>Prioritize Health.</strong> Take care of our body, mind, and well-being.</li>
-<li><strong>Fix What Needs Fixing.</strong> Organize unfinished tasks and settle pending matters.</li>
-<li><strong>Grow Financially.</strong> Find opportunities, save, and manage money wisely.</li>
-<li><strong>Build Better Habits.</strong> Be consistent, disciplined, and productive.</li>
-<li><strong>Reconnect.</strong> Spend time with people who matter.</li>
-<li><strong>Create More Memories.</strong> Travel, explore, take pictures, and enjoy life.</li>
-<li><strong>Learn Something New.</strong> Invest in personal and professional growth.</li>
-<li><strong>Let Go.</strong> Release unnecessary worries and distractions.</li>
-<li><strong>Finish Strong.</strong> Make November count and prepare for a better December.</li>
+<li>
+<a href="https://www.abs-cbn.com/news/nation/2026/12/4/defense-rests-case-in-impeachment-trial-2114" target="_blank" rel="noopener">
+ABS-CBN News — Defense rests case in impeachment trial; Sara Duterte is last witness
+</a>, December 4, 2026.
+</li>
+<li>
+<a href="https://www.gmanetwork.com/news/topstories/nation/1011713/sara-duterte-defense-rests-after-vp-testimony-in-impeachment-trial/story/" target="_blank" rel="noopener">
+GMA News — Sara Duterte defense rests after VP testimony in impeachment trial
+</a>, December 4, 2026.
+</li>
+<li>
+<a href="https://www.abs-cbn.com/news/nation/2026/12/4/vp-sara-denies-having-p817-million-in-undeclared-wealth-1455" target="_blank" rel="noopener">
+ABS-CBN News — VP Sara denies having P817.87M in undeclared wealth
+</a>, December 4, 2026.
+</li>
+<li>
+<a href="https://www.abs-cbn.com/news/nation/2026/12/4/senate-impeachment-court-to-vote-on-sara-duterte-s-case-december-17-2149" target="_blank" rel="noopener">
+ABS-CBN News — Senate impeachment court eyes December 17 vote on Sara Duterte's case
+</a>, December 4–5, 2026.
+</li>
+<li>
+<a href="https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment" target="_blank" rel="noopener">
+Philippine News Agency — Senate court sets tentative Dec. 17 vote on VP Sara impeachment
+</a>, December 4, 2026.
+</li>
+<li>
+<a href="https://philstarlife.com/news-and-views/809296-sara-duterte-impeachment-trial-what-happens-next" target="_blank" rel="noopener">
+PhilSTAR Life — What happens next in Sara Duterte's impeachment trial?
+</a>, December 5, 2026.
+</li>
+<li>
+<a href="https://www.reuters.com/world/asia-pacific/philippine-senate-lowers-number-votes-needed-convict-vp-sara-duterte-2026-09-23/" target="_blank" rel="noopener">
+Reuters — Philippine Senate lowers threshold for conviction in VP Duterte's impeachment trial
+</a>, September 23, 2026.
+</li>
 </ol>
-
-<h3>My November Promise</h3>
-<p>
-I promise to give myself more patience, discipline, and courage.
-I will stop postponing things that matter. I will take action
-even when things are not perfect.
-</p>
-
-<h3>A Little Reminder to Myself</h3>
-<p>
-I don't need to have everything figured out. I just need to keep
-showing up, keep believing, and keep doing my best.
-</p>
-
-<p>
-November is not just another month. It's another chance to become
-a better version of myself.
-</p>
-
-<p><strong>With love,<br>Me.</strong></p>
-</div>
 </section>
 
-<!-- LIFE AND LOVE -->
-<section id="life-love">
-<div class="container">
-<div class="section-label">02 / HUMAN EXPERIENCES</div>
-<h2 class="section-title">Life & Love</h2>
-<p class="section-intro">
-Thoughts about relationships, love, choices, letting go,
-self-discovery, and the experiences that teach us about ourselves.
-</p>
-
-<div class="story-grid">
-<article class="story-card">
-<div class="card-image"
-style="background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85')">
-</div>
-<div class="card-body">
-<div class="card-meta">BOOK · LOVE & SELF-DISCOVERY</div>
-<h3>Equilibrium</h3>
+<div class="disclaimer">
+<strong>EDITORIAL DISCLAIMER</strong>
 <p>
-A guide to love, wandering, detachment, healing,
-and becoming whole.
-</p>
-<a class="read-link" href="equilibrium.html">EXPLORE THE BOOK →</a>
-</div>
-</article>
-
-<article class="story-card">
-<div class="card-image"
-style="background-image:url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=85')">
-</div>
-<div class="card-body">
-<div class="card-meta">REFLECTIONS · LIFE</div>
-<h3>Lessons From Life</h3>
-<p>
-Reflections on the choices, experiences, and turning points
-that shape our journey.
-</p>
-<a class="read-link" href="#content">EXPLORE INSIGHTS →</a>
-</div>
-</article>
-</div>
-</div>
-</section>
-
-<!-- BOOKS -->
-<section id="books">
-<div class="container">
-<div class="section-label">03 / BOOKS & WRITING</div>
-<h2 class="section-title">My Books</h2>
-<p class="section-intro">
-Books, stories, and written reflections inspired by real
-experiences and lessons from life.
-</p>
-
-<div class="book-card">
-<div class="book-cover">
-<div>
-<h3>THE<br>HIDDEN KEY</h3>
-<span>2027</span>
-</div>
-</div>
-
-<div class="book-description">
-<div class="tag">BY FATIMA BISTON · 2027</div>
-<h3>The Hidden Key</h3>
-<p>
-A collection of 43 laws, life principles, reflections,
-a 2027 calendar, and guided diary pages.
-</p>
-<p>
-More than a book, it is an invitation to pause, think,
-write, learn, and create a more intentional life.
-</p>
-<a class="read-link" href="hidden-key.html">READ ABOUT THE BOOK →</a>
-</div>
-</div>
-
-<div class="book-card">
-<div class="book-cover"
-style="background:#e9e9e9;color:#111">
-<div>
-<h3>EQUILIBRIUM</h3>
-<span>AMITAFLEE</span>
-</div>
-</div>
-
-<div class="book-description">
-<div class="tag">DIGITAL BOOK · AMITAFLEE</div>
-<h3>Equilibrium</h3>
-<p>
-A Guide to Love, Wandering, and Becoming Whole.
-A book about love, self-discovery, detachment,
-healing, and boundaries.
-</p>
-<a class="read-link" href="equilibrium.html">READ ABOUT THE BOOK →</a>
-</div>
-</div>
-</div>
-</section>
-
-<!-- INSIGHTS -->
-<section id="insights">
-<div class="container">
-<div class="section-label">04 / THOUGHTS & REFLECTIONS</div>
-<h2 class="section-title">Daily Insights</h2>
-<p class="section-intro">
-Lessons, realizations, meaningful thoughts, and reminders
-worth carrying into everyday life.
-</p>
-
-<div class="story-grid">
-<article class="story-card">
-<div class="card-body">
-<div class="card-meta">LIFE LESSONS</div>
-<h3>Lessons From the Pages</h3>
-<p>
-Reflections and meaningful lessons inspired by books,
-experiences, and everyday life.
-</p>
-<a class="read-link" href="#book-notes">EXPLORE BOOK NOTES →</a>
-</div>
-</article>
-
-<article class="story-card">
-<div class="card-body">
-<div class="card-meta">PERSONAL GROWTH</div>
-<h3>The Power of Becoming</h3>
-<p>
-Learning, changing, and becoming more intentional
-with every chapter of life.
-</p>
-<a class="read-link" href="hidden-key.html">READ MORE →</a>
-</div>
-</article>
-</div>
-
-<div id="book-notes" style="margin-top:45px;max-width:750px">
-<div class="section-label">BOOK NOTES</div>
-<h3 style="font-family:Georgia,serif;font-size:26px;margin-bottom:12px">
-Lessons From the Pages
-</h3>
-<p style="color:#666;font-size:14px">
-Reflections, thoughts, and meaningful lessons inspired by
-the books created through FWORLD.
+This material is published for public information and commentary, based on sources available at the time of publication. Allegations, statements and claims are distinguished from established facts and remain subject to verification and the determination of the proper authorities. This publication does not intend to defame, malign or prejudge any person or entity. Readers are encouraged to consult the original sources and official records for additional context.
 </p>
 </div>
-</div>
-</section>
 
-<!-- BUSINESS -->
-<section id="business" style="background:#f5f5f5">
-<div class="container">
-<div class="section-label">05 / WORK & ENTREPRENEURSHIP</div>
-<h2 class="section-title">Business & Leadership</h2>
-<p class="section-intro">
-Ideas and experiences about entrepreneurship, leadership,
-mentoring, creativity, technology, and building with purpose.
-</p>
-
-<div class="story-grid">
-<article class="story-card">
-<div class="card-body">
-<div class="card-meta">TECHNOLOGY & BUSINESS</div>
-<h3>Learning AI</h3>
-<p>
-How curiosity and learning can open new possibilities
-for business and everyday life.
-</p>
-<a class="read-link" href="ai-story.html">READ STORY →</a>
-</div>
-</article>
-
-<article class="story-card">
-<div class="card-body">
-<div class="card-meta">LEADERSHIP</div>
-<h3>Building With Purpose</h3>
-<p>
-Reflections on people, leadership, opportunities,
-and the lessons of building a business.
-</p>
-<a class="read-link" href="fatimabiston.html">ABOUT THE FOUNDER →</a>
-</div>
-</article>
-</div>
-</div>
-</section>
-
-<!-- CULTURE AND TRAVEL -->
-<section id="culture-travel">
-<div class="container">
-<div class="section-label">06 / PLACES & EXPERIENCES</div>
-<h2 class="section-title">Culture & Travel</h2>
-<p class="section-intro">
-Places, people, culture, journeys, discoveries, and experiences
-that make life richer.
-</p>
-</div>
-</section>
-
-<!-- CONTENT -->
-<section id="content" style="background:#f5f5f5">
-<div class="container">
-<div class="section-label">07 / CREATIVE EXPRESSION</div>
-<h2 class="section-title">Content</h2>
-<p class="section-intro">
-Short insights, quotes, tips, reflections, and creative ideas
-created for the FWORLD community.
-</p>
-</div>
-</section>
-
-<!-- AUTHOR -->
-<section class="author-section">
-<div class="container">
-<div class="author-box">
-<img src="author-fatima.jpg" alt="Fatima Biston">
-
-<div>
-<div class="tag" style="color:#aaa">FROM THE AUTHOR</div>
-<h2>Fatima Biston</h2>
-<p>
-Author · Founder · Entrepreneur · Mentor
-</p>
-<p>
-Stories from life, love, business, and the experiences
-that become lessons worth sharing.
-</p>
-<a class="read-link" href="fatimabiston.html"
-style="color:white;border-color:white">
-ABOUT THE FOUNDER →
+<div class="share-area">
+<a
+class="share-button"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fdefensenowrests.html"
+target="_blank"
+rel="noopener"
+>
+SHARE ON FACEBOOK
 </a>
-</div>
-</div>
-</div>
-</section>
-
-<!-- FACEBOOK SHARE -->
-<div class="share-wrap">
-<button class="share-button" onclick="shareJournal()">
-SHARE FWORLD JOURNAL ON FACEBOOK
-</button>
 </div>
 
 </main>
 
 <footer>
-<div class="container">
-<div class="footer-brand">FWORLD JOURNAL</div>
-<p>DIARY · BLOG · CONTENT</p>
-
-<div class="footer-links">
-<a href="index.html">FWORLD</a>
-<a href="meridian.html">MERIDIAN</a>
-<a href="fatimabiston.html">THE FOUNDER</a>
-<a href="#featured">BACK TO TOP ↑</a>
-</div>
-
-<p>© 2026 FWORLD JOURNAL. ALL RIGHTS RESERVED.</p>
+<div class="footer-brand">MERIDIAN</div>
+<div class="footer-slogan">WHERE PERSPECTIVE MEETS TRUTH.</div>
+<div class="footer-copy">
+© 2026 MERIDIAN · INDEPENDENT EDITORIAL PUBLICATION
 </div>
 </footer>
 
-<script>
-function toggleMenu() {
-document.getElementById("mainNav").classList.toggle("open");
-}
-
-document.querySelectorAll(".main-nav a").forEach(function(link) {
-link.addEventListener("click", function() {
-document.getElementById("mainNav").classList.remove("open");
-});
-});
-
-function shareJournal() {
-const url = "https://www.fworld.online/journal.html";
-const shareUrl =
-"https://www.facebook.com/sharer/sharer.php?u=" +
-encodeURIComponent(url);
-
-window.open(shareUrl, "_blank", "width=650,height=500");
-}
-</script>
-
 </body>
 </html>
-
