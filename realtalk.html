@@ -1128,92 +1128,52 @@ prompt("Copy your episode link:", url);
 </script>
 
 <script>
-const rtQuestions = [
-"Would you rather hear the painful truth or live with a beautiful lie?",
-"Can you forgive someone who never apologized?",
-"Is silence sometimes the loudest answer?",
-"When does loving someone become losing yourself?",
-"Can a relationship survive without trust?",
-"Is walking away a sign of weakness or strength?"
-];
+// ======================================
+// REAL TALK - DAILY QUESTION & QUOTE
+// Automatically changes every new day
+// ======================================
 
-const rtQuotes = [
-"Sometimes, losing someone is how you find yourself again.",
-"Not every goodbye is a loss. Some are protection.",
-"You deserve honesty, not confusion.",
-"Never make yourself smaller just to keep someone.",
-"Peace is also a form of happiness.",
-"Some chapters end so a better story can begin."
-];
+function rtGetTodayKey() {
+const now = new Date();
+return now.getFullYear() + "-" +
+String(now.getMonth() + 1).padStart(2, "0") + "-" +
+String(now.getDate()).padStart(2, "0");
+}
 
+function rtDailyIndex(type, total) {
+const key = "realtalk_" + type + "_" + rtGetTodayKey();
+let index = localStorage.getItem(key);
+
+if (index === null) {
+index = Math.floor(Math.random() * total);
+localStorage.setItem(key, index);
+}
+
+return Number(index);
+}
+
+function rtShowDailyContent() {
+const question = rtQuestions[rtDailyIndex("question", rtQuestions.length)];
+const quote = rtQuotes[rtDailyIndex("quote", rtQuotes.length)];
+
+document.getElementById("rtQuestion").textContent = question;
+document.getElementById("rtQuote").textContent = quote;
+}
+
+// Optional: visitor can request another random question
 function rtNewQuestion() {
-const item = rtQuestions[
-Math.floor(Math.random() * rtQuestions.length)
-];
-document.getElementById("rtQuestion").textContent = item;
+const index = Math.floor(Math.random() * rtQuestions.length);
+document.getElementById("rtQuestion").textContent = rtQuestions[index];
 }
 
+// Optional: visitor can request another random quote
 function rtNewQuote() {
-const item = rtQuotes[
-Math.floor(Math.random() * rtQuotes.length)
-];
-document.getElementById("rtQuote").textContent = item;
+const index = Math.floor(Math.random() * rtQuotes.length);
+document.getElementById("rtQuote").textContent = rtQuotes[index];
 }
 
-function rtVote() {
-const selected = document.querySelector(
-'input[name="rtPoll"]:checked'
-);
-
-if (!selected) {
-alert("Please choose your answer first.");
-return;
-}
-
-const key = "rtPoll_" + location.pathname;
-const votes = JSON.parse(localStorage.getItem(key) || "{}");
-
-votes[selected.value] = (votes[selected.value] || 0) + 1;
-localStorage.setItem(key, JSON.stringify(votes));
-
-const total = Object.values(votes).reduce((a, b) => a + b, 0);
-
-document.getElementById("rtPollResult").textContent =
-"Your answer: " + selected.value +
-". Local browser votes: " + total + ".";
-}
-
-function rtSaveReflection() {
-const reflection = document.getElementById("rtReflection").value.trim();
-
-if (!reflection) {
-alert("Write your reflection first.");
-return;
-}
-
-localStorage.setItem("rtReflection", reflection);
-
-document.getElementById("rtReflectionMessage").textContent =
-"Your reflection has been saved on this device.";
-}
-
-function rtSendTopic() {
-const topic = document.getElementById("rtTopic").value.trim();
-
-if (!topic) {
-alert("Please enter a topic.");
-return;
-}
-
-const subject = encodeURIComponent("REAL TALK Topic Suggestion");
-const body = encodeURIComponent(
-"Hello REAL TALK with FATIMA,\n\nMy suggested topic is:\n" + topic
-);
-
-window.location.href =
-"mailto:fworldphilippines@gmail.com?subject=" +
-subject + "&body=" + body;
-}
+// Show today's question and quote on page load
+document.addEventListener("DOMContentLoaded", rtShowDailyContent);
 
 </script>
 
