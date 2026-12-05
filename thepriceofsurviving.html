@@ -1,1 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ISSUE 013 | THE PRICE OF SURVIVING — MERIDIAN</title>
+
+<meta name="description" content="MERIDIAN Issue 013 examines the Philippines' November 2026 inflation figures and the continuing pressure on Filipino households.">
+<meta name="keywords" content="Philippines inflation November 2026, cost of living, food prices, rice inflation, Filipino households, PSA">
+<meta name="author" content="MERIDIAN">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="THE PRICE OF SURVIVING | MERIDIAN ISSUE 013">
+<meta property="og:description" content="Inflation slows, but are Filipinos actually feeling the relief?">
+<meta property="og:url" content="https://www.fworld.online/priceofsurviving.html">
+<meta property="og:image" content="https://media.philstar.com/photos/2026/10/06/2_2026-10-06_19-05-37.jpg">
+
+<style>
+:root {
+--blue: #168bd2;
+--black: #111;
+--gray: #666;
+--light: #eee;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+background: #fff;
+color: var(--black);
+font-family: Arial, Helvetica, sans-serif;
+line-height: 1.75;
+}
+
+a {
+color: var(--blue);
+text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+header {
+border-bottom: 1px solid #e5e5e5;
+padding: 22px 6%;
+}
+
+.header-inner {
+max-width: 1050px;
+margin: auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+}
+
+.brand {
+font-family: Georgia, serif;
+font-size: 27px;
+font-weight: bold;
+letter-spacing: 3px;
+}
+
+.brand span { color: var(--blue); }
+
+.header-label {
+font-size: 10px;
+letter-spacing: 2px;
+color: #666;
+text-align: right;
+}
+
+main {
+max-width: 900px;
+margin: 55px auto;
+padding: 0 24px;
+}
+
+.issue-label {
+color: var(--blue);
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 3px;
+margin-bottom: 15px;
+}
+
+h1 {
+font-family: Georgia, "Times New Roman", serif;
+font-size: clamp(38px, 7vw, 66px);
+line-height: 1.08;
+letter-spacing: -1.5px;
+margin-bottom: 18px;
+}
+
+.subtitle {
+font-family: Georgia, serif;
+font-size: clamp(19px, 3vw, 25px);
+color: #555;
+line-height: 1.45;
+margin-bottom: 24px;
+}
+
+.meta {
+font-size: 11px;
+letter-spacing: 1.5px;
+color: #777;
+margin-bottom: 28px;
+}
+
+.hero {
+width: 100%;
+height: auto;
+max-height: 490px;
+object-fit: cover;
+display: block;
+margin-bottom: 10px;
+}
+
+.image-caption {
+font-size: 11px;
+color: #777;
+margin-bottom: 32px;
+}
+
+.article { font-size: 17px; }
+
+.article p { margin-bottom: 23px; }
+
+.article h2 {
+font-family: Georgia, serif;
+font-size: 27px;
+line-height: 1.3;
+margin: 42px 0 18px;
+padding-left: 15px;
+border-left: 4px solid var(--blue);
+}
+
+.article strong { color: #111; }
+
+.article-image {
+width: 100%;
+height: auto;
+max-height: 420px;
+object-fit: cover;
+display: block;
+margin: 32px 0 8px;
+}
+
+.pullquote {
+border-left: 4px solid var(--blue);
+margin: 35px 0;
+padding: 18px 24px;
+background: #f6f9fb;
+font-family: Georgia, serif;
+font-size: 22px;
+line-height: 1.5;
+}
+
+.key-points {
+background: #f7f7f7;
+padding: 24px;
+margin: 30px 0;
+border-top: 3px solid var(--blue);
+}
+
+.key-points h3 { margin-bottom: 12px; }
+
+.key-points ul { padding-left: 22px; }
+
+.key-points li { margin: 10px 0; }
+
+.editorial-note {
+background: #f4f8fb;
+padding: 22px;
+border-left: 4px solid var(--blue);
+margin: 35px 0;
+}
+
+.editorial-note p { margin: 10px 0 0; }
+
+.sources {
+border-top: 1px solid #ddd;
+margin-top: 55px;
+padding-top: 25px;
+}
+
+.sources h2 {
+font-family: Georgia, serif;
+font-size: 23px;
+margin-bottom: 15px;
+}
+
+.sources ol { padding-left: 22px; }
+
+.sources li {
+margin-bottom: 12px;
+font-size: 14px;
+}
+
+.disclaimer {
+background: #f5f5f5;
+padding: 22px;
+margin-top: 30px;
+font-size: 12px;
+color: #555;
+border: 1px solid #e7e7e7;
+}
+
+.share-area {
+text-align: center;
+padding: 38px 0 15px;
+}
+
+.share-button {
+display: inline-block;
+background: #1877f2;
+color: #fff;
+padding: 15px 28px;
+border-radius: 3px;
+font-size: 13px;
+font-weight: bold;
+letter-spacing: 1px;
+transition: .2s ease;
+}
+
+.share-button:hover {
+background: #105fc4;
+color: #fff;
+text-decoration: none;
+transform: translateY(-2px);
+}
+
+footer {
+border-top: 1px solid #e5e5e5;
+text-align: center;
+padding: 30px 20px;
+margin-top: 45px;
+}
+
+.footer-brand {
+font-family: Georgia, serif;
+font-size: 21px;
+letter-spacing: 3px;
+font-weight: bold;
+}
+
+.footer-slogan {
+color: var(--blue);
+font-size: 10px;
+letter-spacing: 3px;
+margin-top: 8px;
+}
+
+.footer-copy {
+color: #888;
+font-size: 11px;
+margin-top: 15px;
+}
+
+@media(max-width:600px) {
+header { padding: 17px 20px; }
+
+.brand { font-size: 22px; }
+
+.header-label {
+font-size: 8px;
+letter-spacing: 1px;
+}
+
+main {
+margin: 35px auto;
+padding: 0 19px;
+}
+
+.article { font-size: 16px; }
+
+.article h2 { font-size: 24px; }
+
+.pullquote {
+font-size: 19px;
+padding: 15px;
+}
+
+.share-button {
+width: 100%;
+max-width: 330px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-inner">
+<div class="brand">MERI<span>DIAN</span></div>
+<div class="header-label">
+INDEPENDENT EDITORIAL PUBLICATION
+</div>
+</div>
+</header>
+
+<main>
+
+<div class="issue-label">ISSUE 013 · ECONOMY & SOCIETY</div>
+
+<h1>THE PRICE OF SURVIVING</h1>
+
+<div class="subtitle">
+Inflation Slows, But Are Filipinos Feeling the Relief?
+</div>
+
+<div class="meta">
+DECEMBER 5, 2026 &nbsp; | &nbsp; ECONOMY &nbsp; | &nbsp; MERIDIAN
+</div>
+
+<img
+class="hero"
+src="https://media.philstar.com/photos/2026/10/06/2_2026-10-06_19-05-37.jpg"
+alt="A shopper buying vegetables at a Philippine public market"
+>
+
+<div class="image-caption">
+Consumers shop for fresh produce at a Philippine public market.
+Photo: The Philippine Star, October 2026.
+<a href="https://www.philstar.com/business/2026/10/07/2561366/september-inflation-sizzles-over-3-year-high" target="_blank" rel="noopener">View original report.</a>
+</div>
+
+<article class="article">
+
+<p>
+The government has released another inflation report, and there is one number that immediately stands out: inflation went down.
+</p>
+
+<p>
+From 7.8 percent in October, the country's headline inflation eased to 7.4 percent in November 2026.
+</p>
+
+<p>
+At first glance, that sounds like good news. A lower inflation rate can mean that prices are increasing more slowly than before.
+</p>
+
+<p>
+But ask an ordinary Filipino family whether groceries, electricity, transportation and everyday expenses have become affordable again.
+</p>
+
+<p>
+The answer may be very different from what the headline suggests.
+</p>
+
+<div class="pullquote">
+Inflation may be slowing down. But that does not automatically mean life is becoming cheaper.
+</div>
+
+<h2>THE NUMBERS: WHAT THE LATEST REPORT SAYS</h2>
+
+<p>
+According to the Philippine Statistics Authority, headline inflation eased to <strong>7.4 percent in November 2026</strong>, compared with 7.8 percent in October.
+</p>
+
+<p>
+However, the November 2025 inflation rate was only 1.5 percent. The average inflation rate from January to November 2026 reached 5.8 percent.
+</p>
+
+<div class="key-points">
+<h3>PHILIPPINES INFLATION — NOVEMBER 2026</h3>
+<ul>
+<li><strong>7.4%</strong> — Headline inflation in November 2026.</li>
+<li><strong>7.8%</strong> — Headline inflation in October 2026.</li>
+<li><strong>1.5%</strong> — Headline inflation in November 2025.</li>
+<li><strong>5.8%</strong> — Average inflation from January to November 2026.</li>
+<li><strong>5.4%</strong> — Core inflation in November 2026.</li>
+</ul>
+<p>
+Source: Philippine Statistics Authority, November 2026 Inflation Report, released December 4, 2026.
+</p>
+</div>
+
+<p>
+The important point is that the rate has eased from October, but prices are still significantly higher than they were a year earlier.
+</p>
+
+<h2>WHY DOES A LOWER INFLATION RATE NOT MEAN LOWER PRICES?</h2>
+
+<p>
+This is one of the most misunderstood parts of economic reporting.
+</p>
+
+<p>
+Inflation measures how quickly prices change over time. When inflation decreases, it generally means prices are increasing at a slower rate.
+</p>
+
+<p>
+It does not necessarily mean that the prices of goods have returned to their previous levels.
+</p>
+
+<p>
+Imagine a product that used to cost ₱100. Its price rises to ₱120. If inflation slows, the product does not automatically return to ₱100.
+</p>
+
+<p>
+It may simply become more expensive at a slower pace.
+</p>
+
+<p>
+This is why consumers can continue feeling financial pressure even when the inflation rate goes down.
+</p>
+
+<h2>FOOD IS STILL A MAJOR PRESSURE ON HOUSEHOLDS</h2>
+
+<p>
+Food and non-alcoholic beverages remained among the biggest contributors to overall inflation in November.
+</p>
+
+<p>
+The PSA reported that food and non-alcoholic beverage inflation slowed to 5.6 percent from 6.1 percent in October. National food inflation also eased to 5.8 percent from 6.4 percent.
+</p>
+
+<p>
+But there is an important detail that deserves attention: rice inflation remained at <strong>19.8 percent</strong>, although this was slower than October's 20.7 percent.
+</p>
+
+<p>
+For Filipino households that buy rice regularly, even a slower increase can still mean a substantial difference in the monthly grocery budget.
+</p>
+
+<p>
+Rice is not an occasional purchase. It is part of everyday life.
+</p>
+
+<img
+class="article-image"
+src="https://media.philstar.com/photos/2026/09/04/market-quezon-city-2_2026-09-04_10-51-19.jpg"
+alt="Customers choosing onions and garlic at a public market"
+>
+
+<div class="image-caption">
+Shoppers inspect onions and garlic at a public market.
+Photo: The Philippine Star, September 2026.
+<a href="https://qa.philstar.com/business/2026/09/04/2554005/august-inflation-eases-61" target="_blank" rel="noopener">View original report.</a>
+</div>
+
+<h2>THE COST OF KEEPING A HOME</h2>
+
+<p>
+Food is not the only concern.
+</p>
+
+<p>
+The PSA recorded inflation of <strong>10.0 percent</strong> for housing, water, electricity, gas and other fuels in November, up from 9.3 percent in October.
+</p>
+
+<p>
+Think about what that means for a household.
+</p>
+
+<p>
+Electricity bills, water expenses, cooking fuel and other housing-related costs are not optional purchases for most families.
+</p>
+
+<p>
+A family can reduce restaurant visits or postpone buying new clothes. But it cannot simply stop paying its electricity bill or avoid using water.
+</p>
+
+<p>
+When these essential expenses increase, there is less money available for everything else.
+</p>
+
+<h2>TRANSPORTATION: SOME RELIEF, BUT STILL EXPENSIVE</h2>
+
+<p>
+Transport inflation slowed to 16.1 percent in November from 20.1 percent in October.
+</p>
+
+<p>
+This helped pull the overall inflation rate down.
+</p>
+
+<p>
+However, a slower rate of increase does not automatically reverse previous fare, fuel and transportation cost increases.
+</p>
+
+<p>
+Workers still need to commute. Students still need to travel to school. Small businesses still need to move their products.
+</p>
+
+<p>
+When transportation remains expensive, the effect can spread to other parts of the economy because moving goods and services also costs money.
+</p>
+
+<h2>WHAT ABOUT LOW-INCOME FAMILIES?</h2>
+
+<p>
+Inflation does not affect every household equally.
+</p>
+
+<p>
+A family with a higher income may be able to absorb increases in food, electricity and transportation. A family earning just enough to cover basic expenses has much less room to adjust.
+</p>
+
+<p>
+When a large part of household income is already spent on food and essential needs, even a small increase can create difficult choices.
+</p>
+
+<p>
+Should the family buy more rice or pay another bill? Should a parent reduce transportation expenses or cut back on groceries? Should a child receive additional school allowance or should the family save the money for electricity?
+</p>
+
+<p>
+These are not abstract economic questions. They are decisions that many families face every month.
+</p>
+
+<p>
+The PSA's separate inflation report for the bottom 30 percent of income households also shows that inflation remains a serious concern for the most vulnerable groups.
+</p>
+
+<h2>THE DIFFERENCE BETWEEN NCR AND THE REST OF THE COUNTRY</h2>
+
+<p>
+Inflation also varies across locations.
+</p>
+
+<p>
+In November 2026, inflation in the National Capital Region eased to 5.5 percent from 6.0 percent in October.
+</p>
+
+<p>
+Outside the NCR, inflation was still at 8.0 percent, compared with 8.2 percent in October.
+</p>
+
+<p>
+This difference matters because families in different regions experience different market conditions, transport costs, supply arrangements and local prices.
+</p>
+
+<p>
+A national average cannot fully describe what every household experiences in its own community.
+</p>
+
+<p>
+For people in Mindanao, for example, local market prices and distribution costs deserve attention in their own right. National figures are important, but regional realities should not be overlooked.
+</p>
+
+<h2>WHY ARE PRICES STILL HIGH?</h2>
+
+<p>
+Inflation is influenced by several factors, including supply and demand, production costs, transportation, fuel, imported goods, weather conditions and distribution.
+</p>
+
+<p>
+The latest PSA report shows that slower transport and food price increases helped ease headline inflation. However, faster increases in housing-related expenses and other categories continued to place pressure on consumers.
+</p>
+
+<p>
+This means that one improving category does not necessarily cancel out the pressure from another.
+</p>
+
+<p>
+The government and private sector need to look beyond the headline number and examine the reasons behind the price movements.
+</p>
+
+<h2>WHAT SHOULD THE GOVERNMENT PRIORITIZE?</h2>
+
+<p>
+If the objective is to make everyday life more affordable, the response must go beyond celebrating a lower inflation rate.
+</p>
+
+<p>
+Food supply, agricultural productivity, efficient transport and distribution, reliable energy, fair market competition and stronger household purchasing power all deserve attention.
+</p>
+
+<p>
+Consumers also need transparent price information and effective monitoring of basic necessities.
+</p>
+
+<p>
+Most importantly, economic improvements must eventually be felt by ordinary households.
+</p>
+
+<p>
+A good economic report should not only look positive on paper. It should translate into a more manageable grocery bill, more predictable household expenses and greater financial breathing room.
+</p>
+
+<h2>THE BIGGER QUESTION: ARE WE REALLY BETTER OFF?</h2>
+
+<p>
+The latest inflation report contains a positive development. The rate eased in November, and that is worth acknowledging.
+</p>
+
+<p>
+But it would be misleading to conclude that the cost-of-living problem has already been solved.
+</p>
+
+<p>
+Prices remain higher than a year ago. Rice inflation remains elevated. Housing-related costs accelerated. And the burden is not distributed equally among households.
+</p>
+
+<p>
+For ordinary Filipinos, the measure of economic relief is not simply whether inflation moves from 7.8 percent to 7.4 percent.
+</p>
+
+<p>
+It is whether their salaries can cover their needs, whether their grocery money lasts longer, and whether they can pay their bills without sacrificing something important.
+</p>
+
+<div class="pullquote">
+The economy may be showing signs of slowing inflation. But families are still asking how to make their money last.
+</div>
+
+<h2>MERIDIAN PERSPECTIVE</h2>
+
+<p>
+A lower inflation rate is welcome news, but it should not be confused with an immediate improvement in the cost of living.
+</p>
+
+<p>
+The real test of economic progress is whether ordinary households experience meaningful relief.
+</p>
+
+<p>
+The government should continue monitoring prices, strengthening food supply and addressing the cost of essential services. Economic policies must be measured not only through national statistics but also through their impact on the daily lives of citizens.
+</p>
+
+<p>
+Because behind every percentage point is a family trying to make ends meet.
+</p>
+
+<p>
+And behind every grocery receipt is a household making decisions about what it can afford and what it must live without.
+</p>
+
+<p>
+<strong>Inflation may be slowing. But for many Filipinos, the price of surviving remains high.</strong>
+</p>
+
+<div class="editorial-note">
+<strong>MERIDIAN'S EDITORIAL POSITION</strong>
+<p>
+We recognize the improvement reflected in the latest inflation figures. However, economic progress must also be evaluated through household purchasing power, regional price differences and the affordability of essential goods and services. The public deserves clear explanations of economic data and policies that translate into meaningful relief.
+</p>
+</div>
+
+</article>
+
+<section class="sources">
+<h2>SOURCES & REFERENCES</h2>
+<ol>
+<li>
+<a href="https://psa.gov.ph/content/summary-inflation-report-consumer-price-index-2018100-november-2026" target="_blank" rel="noopener">
+Philippine Statistics Authority — Summary Inflation Report, November 2026
+</a>, released December 4, 2026.
+</li>
+
+<li>
+<a href="https://psa.gov.ph/system/files/psd/Press-Release-on-CPI-for-All-Income-Households-for-November-2026_o6g2t.pdf" target="_blank" rel="noopener">
+Philippine Statistics Authority — November 2026 Consumer Price Index Press Release
+</a>.
+</li>
+
+<li>
+<a href="https://www.da.gov.ph/slower-food-prices-temper-inflation-ease-burden-on-poor/" target="_blank" rel="noopener">
+Department of Agriculture — Slower food prices temper inflation, ease burden on poor
+</a>, December 4, 2026.
+</li>
+
+<li>
+<a href="https://www.da.gov.ph/da-warns-against-price-increases-aims-to-keep-food-prices-stable-during-christmas-new-year/" target="_blank" rel="noopener">
+Department of Agriculture — DA warns against price increases, aims to keep food prices stable during Christmas and New Year
+</a>, December 2, 2026.
+</li>
+
+<li>
+<a href="https://www.gmanetwork.com/news/money/economy/1011273/meat-veggie-prices-may-rise-20-fruits-up-to-100-ahead-of-holidays-da/story/" target="_blank" rel="noopener">
+GMA News — Meat, veggie prices may rise 20%, fruits up to 100% ahead of holidays
+</a>, December 1, 2026.
+</li>
+
+<li>
+<a href="https://www.philstar.com/business/2026/10/07/2561366/september-inflation-sizzles-over-3-year-high" target="_blank" rel="noopener">
+The Philippine Star — September inflation sizzles to over 3-year high
+</a>, October 7, 2026.
+</li>
+
+<li>
+<a href="https://eagri.e.gov.ph/prices" target="_blank" rel="noopener">
+Department of Agriculture — eAgri Retail Price Monitoring
+</a>, December 2026.
+</li>
+</ol>
+</section>
+
+<div class="disclaimer">
+<strong>EDITORIAL DISCLAIMER</strong>
+<p>
+This material is published for public information and commentary, based on sources available at the time of publication. Economic figures are attributed to their respective sources and may be revised. Inflation rates are statistical measures and do not represent the exact price experience of every household or location. This publication does not intend to defame, malign or prejudge any person or entity. Readers are encouraged to consult the original reports and official data for additional context.
+</p>
+</div>
+
+<div class="share-area">
+<a
+class="share-button"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fpriceofsurviving.html"
+target="_blank"
+rel="noopener"
+>
+SHARE ON FACEBOOK
+</a>
+</div>
+
+</main>
+
+<footer>
+<div class="footer-brand">MERIDIAN</div>
+<div class="footer-slogan">WHERE PERSPECTIVE MEETS TRUTH.</div>
+<div class="footer-copy">
+© 2026 MERIDIAN · INDEPENDENT EDITORIAL PUBLICATION
+</div>
+</footer>
+
+</body>
+</html>
 
