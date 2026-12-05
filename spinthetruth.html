@@ -1,1 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REAL TALK | SPIN THE TRUTH</title>
 
+<style>
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+padding: 25px 15px;
+background: #080808;
+color: white;
+font-family: Arial, sans-serif;
+text-align: center;
+}
+
+.game-container {
+max-width: 650px;
+margin: auto;
+}
+
+.brand {
+color: #fff;
+font-size: 34px;
+font-weight: 900;
+letter-spacing: 3px;
+}
+
+.brand span {
+color: #e50920;
+}
+
+.subtitle {
+color: #bbb;
+letter-spacing: 3px;
+font-size: 13px;
+margin: 10px 0 30px;
+}
+
+.wheel-wrap {
+position: relative;
+width: min(88vw, 480px);
+aspect-ratio: 1;
+margin: auto;
+}
+
+.pointer {
+position: absolute;
+top: -10px;
+left: 50%;
+transform: translateX(-50%);
+z-index: 5;
+width: 0;
+height: 0;
+border-left: 18px solid transparent;
+border-right: 18px solid transparent;
+border-top: 0;
+border-bottom: 35px solid #ff1735;
+filter: drop-shadow(0 2px 5px #000);
+}
+
+#wheel {
+width: 100%;
+height: 100%;
+border-radius: 50%;
+border: 8px solid #d2a64c;
+box-shadow: 0 0 25px rgba(229,9,32,.45);
+transition: transform 6s cubic-bezier(.12,.75,.12,1);
+}
+
+.center-logo {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 27%;
+aspect-ratio: 1;
+border-radius: 50%;
+background: #080808;
+border: 5px solid #d2a64c;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+z-index: 3;
+box-shadow: 0 0 15px #000;
+}
+
+.center-logo strong {
+color: white;
+font-size: clamp(10px, 3vw, 17px);
+letter-spacing: 1px;
+}
+
+.center-logo span {
+color: #e50920;
+font-size: clamp(7px, 2vw, 10px);
+margin-top: 4px;
+font-weight: bold;
+}
+
+.spin-btn {
+margin-top: 30px;
+background: #e50920;
+color: white;
+border: none;
+padding: 16px 40px;
+border-radius: 6px;
+font-size: 17px;
+font-weight: bold;
+letter-spacing: 2px;
+cursor: pointer;
+box-shadow: 0 5px 18px rgba(229,9,32,.3);
+}
+
+.spin-btn:hover {
+background: #ff253d;
+transform: scale(1.04);
+}
+
+.spin-btn:disabled {
+opacity: .5;
+cursor: wait;
+}
+
+.result {
+margin-top: 25px;
+padding: 22px;
+border: 1px solid #e50920;
+border-radius: 10px;
+background: #151515;
+}
+
+.result h2 {
+color: #e50920;
+margin: 0 0 10px;
+font-size: 15px;
+letter-spacing: 2px;
+}
+
+#numberResult {
+font-size: 48px;
+font-weight: 900;
+color: #fff;
+}
+
+.card-message {
+margin-top: 12px;
+color: #bbb;
+font-size: 14px;
+}
+
+.share-btn {
+margin-top: 18px;
+width: 45px;
+height: 45px;
+border-radius: 50%;
+border: none;
+background: #1877F2;
+color: white;
+font-size: 25px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.footer {
+margin-top: 35px;
+color: #777;
+font-size: 11px;
+letter-spacing: 2px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="game-container">
+
+<div class="brand">REAL <span>TALK</span></div>
+<div class="subtitle">SPIN THE TRUTH</div>
+
+<div class="wheel-wrap">
+<div class="pointer"></div>
+<canvas id="wheel" width="800" height="800"></canvas>
+
+<div class="center-logo">
+<strong>REAL TALK</strong>
+<span>WITH FATIMA</span>
+</div>
+</div>
+
+<button class="spin-btn" id="spinBtn" onclick="spinWheel()">
+SPIN THE TRUTH
+</button>
+
+<div class="result">
+<h2>YOUR CARD NUMBER</h2>
+<div id="numberResult">?</div>
+<div class="card-message" id="cardMessage">
+Let the wheel decide your conversation.
+</div>
+
+<button class="share-btn"
+onclick="shareGame()"
+aria-label="Share on Facebook">
+f
+</button>
+</div>
+
+<div class="footer">
+REAL TALK WITH FATIMA<br>
+TALK • REFLECT • CONNECT
+</div>
+
+</div>
+
+<script>
+const canvas = document.getElementById("wheel");
+const ctx = canvas.getContext("2d");
+
+const total = 60;
+const slice = (Math.PI * 2) / total;
+let rotation = 0;
+let spinning = false;
+
+function drawWheel() {
+ctx.clearRect(0, 0, 800, 800);
+
+for (let i = 0; i < total; i++) {
+const start = -Math.PI / 2 + i * slice;
+const end = start + slice;
+
+ctx.beginPath();
+ctx.moveTo(400, 400);
+ctx.arc(400, 400, 390, start, end);
+ctx.closePath();
+
+ctx.fillStyle = i % 2 === 0 ? "#b90820" : "#171717";
+ctx.fill();
+
+ctx.strokeStyle = "#d2a64c";
+ctx.lineWidth = 2;
+ctx.stroke();
+
+ctx.save();
+ctx.translate(400, 400);
+ctx.rotate(start + slice / 2);
+
+ctx.textAlign = "right";
+ctx.fillStyle = "#fff";
+ctx.font = "bold 19px Arial";
+ctx.fillText(i + 1, 375, 7);
+
+ctx.restore();
+}
+}
+
+drawWheel();
+
+function spinWheel() {
+if (spinning) return;
+
+spinning = true;
+document.getElementById("spinBtn").disabled = true;
+
+const selected = Math.floor(Math.random() * total) + 1;
+
+const selectedCenter =
+(selected - 0.5) * slice;
+
+const desiredRotation =
+-selectedCenter;
+
+const current = rotation % (Math.PI * 2);
+const adjustment =
+(desiredRotation - current + Math.PI * 2) %
+(Math.PI * 2);
+
+rotation += Math.PI * 2 * 8 + adjustment;
+
+canvas.style.transform =
+`rotate(${rotation}rad)`;
+
+setTimeout(() => {
+document.getElementById("numberResult").textContent =
+selected;
+
+document.getElementById("cardMessage").textContent =
+"Card #" + selected + " selected! Your conversation awaits.";
+
+spinning = false;
+document.getElementById("spinBtn").disabled = false;
+}, 6100);
+}
+
+function shareGame() {
+const url = window.location.href;
+
+const facebookURL =
+"https://www.facebook.com/sharer/sharer.php?u=" +
+encodeURIComponent(url);
+
+window.open(
+facebookURL,
+"_blank",
+"width=650,height=500"
+);
+}
+</script>
+
+</body>
+</html>
