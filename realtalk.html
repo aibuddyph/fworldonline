@@ -154,6 +154,77 @@ background: white;
 color: var(--red);
 }
 
+/* REAL TALK - ADDITIONAL INTERACTIVE FEATURES */
+.rt-extra {
+max-width: 1000px;
+margin: 45px auto;
+padding: 25px;
+color: inherit;
+}
+
+.rt-extra-card {
+border: 1px solid rgba(220, 30, 45, .5);
+padding: 24px;
+margin: 22px 0;
+border-radius: 12px;
+background: rgba(0,0,0,.04);
+}
+
+.rt-extra h2,
+.rt-extra h3 {
+color: #d71930;
+letter-spacing: 1px;
+}
+
+.rt-extra button {
+background: #c8102e;
+color: white;
+border: none;
+padding: 12px 20px;
+margin-top: 12px;
+border-radius: 5px;
+cursor: pointer;
+font-weight: bold;
+}
+
+.rt-extra button:hover {
+background: #990019;
+}
+
+.rt-extra textarea,
+.rt-extra input {
+box-sizing: border-box;
+width: 100%;
+padding: 13px;
+margin: 10px 0;
+border: 1px solid #999;
+border-radius: 5px;
+font: inherit;
+}
+
+.rt-extra .rt-answer {
+font-size: 18px;
+line-height: 1.6;
+margin-top: 15px;
+}
+
+.rt-extra .rt-option {
+display: block;
+padding: 12px;
+margin: 8px 0;
+border: 1px solid #c8102e;
+border-radius: 5px;
+cursor: pointer;
+}
+
+.rt-extra .rt-option:hover {
+background: rgba(200,16,46,.08);
+}
+
+.rt-extra small {
+opacity: .75;
+}
+
 /* EPISODES */
 
 .section {
@@ -584,6 +655,76 @@ EXPLORE EPISODES →
 </div>
 </section>
 
+
+<!-- REAL TALK EXTRA FEATURES -->
+<section class="rt-extra">
+
+<!-- QUESTION OF THE DAY -->
+<div class="rt-extra-card">
+<h2>QUESTION OF THE DAY</h2>
+<p>Some questions make us stop and think.</p>
+<h3 id="rtQuestion">Would you rather hear the painful truth or live with a beautiful lie?</h3>
+<button onclick="rtNewQuestion()">NEXT QUESTION</button>
+</div>
+
+<!-- DAILY QUOTE -->
+<div class="rt-extra-card">
+<h2>DAILY REAL TALK</h2>
+<p class="rt-answer" id="rtQuote">
+Sometimes, losing someone is how you find yourself again.
+</p>
+<button onclick="rtNewQuote()">ANOTHER QUOTE</button>
+</div>
+
+<!-- WHAT'S YOUR TAKE -->
+<div class="rt-extra-card">
+<h2>WHAT'S YOUR TAKE?</h2>
+<h3>Can someone love you and still hurt you repeatedly?</h3>
+
+<label class="rt-option">
+<input type="radio" name="rtPoll" value="Yes">
+Yes
+</label>
+
+<label class="rt-option">
+<input type="radio" name="rtPoll" value="No">
+No
+</label>
+
+<label class="rt-option">
+<input type="radio" name="rtPoll" value="It depends">
+It depends
+</label>
+
+<button onclick="rtVote()">SUBMIT MY ANSWER</button>
+<p id="rtPollResult"></p>
+<small>Demo poll: votes are stored only in this browser.</small>
+</div>
+
+<!-- REFLECTION CORNER -->
+<div class="rt-extra-card">
+<h2>THINK ABOUT IT</h2>
+<p>Take a moment. Be honest with yourself.</p>
+<h3>Are you holding on because you love them, or because you're afraid to let go?</h3>
+<textarea id="rtReflection" rows="4"
+placeholder="Write your thoughts here..."></textarea>
+<button onclick="rtSaveReflection()">SAVE MY REFLECTION</button>
+<p id="rtReflectionMessage"></p>
+</div>
+
+<!-- SUGGEST A TOPIC -->
+<div class="rt-extra-card">
+<h2>LET'S TALK ABOUT IT</h2>
+<p>What topic do you want REAL TALK with FATIMA to discuss next?</p>
+
+<input id="rtTopic" type="text"
+placeholder="Suggest your topic...">
+
+<button onclick="rtSendTopic()">SUGGEST A TOPIC</button>
+</div>
+
+</section>
+
 <!-- EPISODES -->
 
 <section class="section" id="episodes">
@@ -944,6 +1085,93 @@ prompt("Copy your episode link:", url);
 }
 
 </script>
+
+const rtQuestions = [
+"Would you rather hear the painful truth or live with a beautiful lie?",
+"Can you forgive someone who never apologized?",
+"Is silence sometimes the loudest answer?",
+"When does loving someone become losing yourself?",
+"Can a relationship survive without trust?",
+"Is walking away a sign of weakness or strength?"
+];
+
+const rtQuotes = [
+"Sometimes, losing someone is how you find yourself again.",
+"Not every goodbye is a loss. Some are protection.",
+"You deserve honesty, not confusion.",
+"Never make yourself smaller just to keep someone.",
+"Peace is also a form of happiness.",
+"Some chapters end so a better story can begin."
+];
+
+function rtNewQuestion() {
+const item = rtQuestions[
+Math.floor(Math.random() * rtQuestions.length)
+];
+document.getElementById("rtQuestion").textContent = item;
+}
+
+function rtNewQuote() {
+const item = rtQuotes[
+Math.floor(Math.random() * rtQuotes.length)
+];
+document.getElementById("rtQuote").textContent = item;
+}
+
+function rtVote() {
+const selected = document.querySelector(
+'input[name="rtPoll"]:checked'
+);
+
+if (!selected) {
+alert("Please choose your answer first.");
+return;
+}
+
+const key = "rtPoll_" + location.pathname;
+const votes = JSON.parse(localStorage.getItem(key) || "{}");
+
+votes[selected.value] = (votes[selected.value] || 0) + 1;
+localStorage.setItem(key, JSON.stringify(votes));
+
+const total = Object.values(votes).reduce((a, b) => a + b, 0);
+
+document.getElementById("rtPollResult").textContent =
+"Your answer: " + selected.value +
+". Local browser votes: " + total + ".";
+}
+
+function rtSaveReflection() {
+const reflection = document.getElementById("rtReflection").value.trim();
+
+if (!reflection) {
+alert("Write your reflection first.");
+return;
+}
+
+localStorage.setItem("rtReflection", reflection);
+
+document.getElementById("rtReflectionMessage").textContent =
+"Your reflection has been saved on this device.";
+}
+
+function rtSendTopic() {
+const topic = document.getElementById("rtTopic").value.trim();
+
+if (!topic) {
+alert("Please enter a topic.");
+return;
+}
+
+const subject = encodeURIComponent("REAL TALK Topic Suggestion");
+const body = encodeURIComponent(
+"Hello REAL TALK with FATIMA,\n\nMy suggested topic is:\n" + topic
+);
+
+window.location.href =
+"mailto:fworldphilippines@gmail.com?subject=" +
+subject + "&body=" + body;
+}
 
 </body>
 </html>
