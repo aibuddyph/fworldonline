@@ -1,1 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>REAL TALK | Episode 03 – The Word Keeps Spinning</title>
+<meta name="description" content="A REAL TALK reflection on how words get twisted, stories change, assumptions spread, and the truth can get lost.">
+
+<link rel="canonical" href="https://www.fworld.online/RTepisode3.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="REAL TALK">
+<meta property="og:title" content="The Word Keeps Spinning | REAL TALK Episode 03">
+<meta property="og:description" content="One statement becomes another story. One interpretation becomes an assumption. And somewhere along the way, the truth gets lost.">
+<meta property="og:url" content="https://www.fworld.online/RTepisode3.html">
+<meta property="og:image" content="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&h=630&q=85">
+<meta property="og:image:secure_url" content="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&h=630&q=85">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="REAL TALK Episode 03 – The Word Keeps Spinning">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Word Keeps Spinning | REAL TALK">
+<meta name="twitter:description" content="Words, assumptions, perspectives, and the importance of protecting the truth.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&h=630&q=85">
+
+<style>
+:root {
+--red:#e32636;
+--black:#101010;
+--dark:#191919;
+--white:#fff;
+--light:#f4f4f4;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html {
+scroll-behavior:smooth;
+}
+
+body {
+background:var(--black);
+color:var(--white);
+font-family:Arial,Helvetica,sans-serif;
+line-height:1.7;
+}
+
+a {
+text-decoration:none;
+}
+
+/* NAVIGATION */
+
+.navbar {
+width:100%;
+min-height:68px;
+padding:15px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#080808;
+border-bottom:1px solid #292929;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo {
+color:#fff;
+font-weight:900;
+font-size:21px;
+letter-spacing:1px;
+}
+
+.logo span,
+.footer span {
+color:var(--red);
+}
+
+.nav-links {
+display:flex;
+gap:25px;
+}
+
+.nav-links a {
+color:#fff;
+font-size:12px;
+font-weight:700;
+letter-spacing:1px;
+transition:.2s;
+}
+
+.nav-links a:hover {
+color:var(--red);
+}
+
+/* HERO */
+
+.hero {
+min-height:490px;
+padding:85px 8%;
+display:flex;
+align-items:center;
+background:
+linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.62),rgba(0,0,0,.25)),
+url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1800&q=85")
+center/cover no-repeat;
+}
+
+.hero-content {
+max-width:760px;
+}
+
+.episode-label,
+.section-kicker {
+color:var(--red);
+font-size:12px;
+font-weight:800;
+letter-spacing:3px;
+margin-bottom:17px;
+}
+
+.hero h1 {
+font-size:clamp(42px,6vw,72px);
+line-height:1.04;
+font-weight:900;
+margin-bottom:22px;
+text-transform:uppercase;
+}
+
+.hero h1 span {
+color:var(--red);
+}
+
+.hero-description {
+max-width:620px;
+color:#ddd;
+font-size:16px;
+margin-bottom:25px;
+}
+
+.hero-meta {
+color:#bbb;
+font-size:12px;
+letter-spacing:2px;
+}
+
+/* VIDEO */
+
+.video-section {
+max-width:1050px;
+margin:55px auto 30px;
+padding:0 22px;
+}
+
+.video-box {
+background:#000;
+border:1px solid #333;
+border-radius:10px;
+overflow:hidden;
+}
+
+.video-box video {
+width:100%;
+display:block;
+max-height:590px;
+background:#000;
+}
+
+.read-story-wrap {
+text-align:center;
+padding:25px 0 15px;
+}
+
+.read-story-btn {
+display:inline-block;
+padding:14px 28px;
+background:var(--red);
+color:#fff;
+font-size:13px;
+font-weight:800;
+letter-spacing:1px;
+border-radius:5px;
+transition:.25s;
+}
+
+.read-story-btn:hover {
+background:#fff;
+color:#111;
+transform:translateY(-2px);
+}
+
+/* ARTICLE */
+
+.article-wrap {
+background:var(--light);
+color:#202020;
+margin-top:45px;
+padding:75px 22px;
+}
+
+.article {
+max-width:850px;
+margin:auto;
+}
+
+.article-top {
+text-align:center;
+margin-bottom:48px;
+}
+
+.red-line {
+width:55px;
+height:4px;
+background:var(--red);
+margin:0 auto 20px;
+}
+
+.small-label {
+color:var(--red);
+font-size:12px;
+font-weight:900;
+letter-spacing:3px;
+margin-bottom:15px;
+}
+
+.article-top h2 {
+font-size:clamp(30px,5vw,48px);
+line-height:1.12;
+color:#111;
+font-weight:900;
+margin-bottom:17px;
+}
+
+.article-top p {
+color:#777;
+font-size:14px;
+}
+
+.article h3 {
+color:#111;
+font-size:24px;
+line-height:1.3;
+margin:42px 0 16px;
+font-weight:900;
+}
+
+.article h3 span {
+color:var(--red);
+}
+
+.article p {
+color:#383838;
+font-size:16px;
+margin-bottom:20px;
+}
+
+.article strong {
+color:#111;
+}
+
+.article-image {
+width:100%;
+display:block;
+margin:32px 0;
+border-radius:7px;
+max-height:470px;
+object-fit:cover;
+}
+
+.article blockquote {
+border-left:5px solid var(--red);
+padding:18px 25px;
+margin:32px 0;
+background:#fff;
+color:#171717;
+font-size:21px;
+font-weight:800;
+line-height:1.5;
+}
+
+.article ul {
+padding-left:22px;
+margin:15px 0 25px;
+}
+
+.article li {
+color:#383838;
+margin-bottom:13px;
+padding-left:5px;
+font-size:16px;
+}
+
+.final-word {
+background:#111;
+color:#fff;
+padding:35px;
+margin-top:45px;
+border-bottom:5px solid var(--red);
+}
+
+.final-word h3 {
+color:var(--red);
+margin-top:0;
+}
+
+.final-word p {
+color:#eee;
+}
+
+/* FACEBOOK */
+
+.share-section {
+text-align:center;
+padding:45px 20px;
+background:#111;
+}
+
+.share-section h3 {
+font-size:22px;
+margin-bottom:8px;
+}
+
+.share-section p {
+color:#aaa;
+font-size:14px;
+margin-bottom:20px;
+}
+
+.facebook-share-btn {
+display:inline-block;
+background:#1877f2;
+color:#fff;
+padding:13px 25px;
+border-radius:5px;
+font-size:13px;
+font-weight:800;
+transition:.2s;
+}
+
+.facebook-share-btn:hover {
+background:#fff;
+color:#1877f2;
+}
+
+/* MORE EPISODES */
+
+.more-episodes {
+padding:65px 7%;
+background:#191919;
+}
+
+.more-episodes h2 {
+font-size:27px;
+margin-bottom:30px;
+}
+
+.episode-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.episode-card {
+background:#101010;
+border:1px solid #333;
+border-radius:8px;
+overflow:hidden;
+transition:.25s;
+}
+
+.episode-card:hover {
+transform:translateY(-5px);
+border-color:var(--red);
+}
+
+.episode-card img {
+width:100%;
+height:185px;
+object-fit:cover;
+display:block;
+}
+
+.episode-card-content {
+padding:20px;
+}
+
+.episode-card small {
+color:var(--red);
+font-weight:800;
+letter-spacing:2px;
+}
+
+.episode-card h3 {
+font-size:17px;
+color:#fff;
+margin-top:8px;
+}
+
+.episode-card p {
+color:#aaa;
+font-size:13px;
+margin-top:8px;
+}
+
+.card-link {
+display:inline-block;
+color:var(--red);
+font-size:12px;
+font-weight:800;
+margin-top:15px;
+}
+
+/* FOOTER */
+
+.footer {
+background:#080808;
+text-align:center;
+padding:30px 20px;
+color:#888;
+font-size:12px;
+}
+
+.footer strong {
+color:#fff;
+letter-spacing:2px;
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+.navbar {
+padding:14px 5%;
+flex-direction:column;
+gap:12px;
+}
+
+.nav-links {
+gap:15px;
+}
+
+.nav-links a {
+font-size:10px;
+}
+
+.hero {
+min-height:420px;
+padding:65px 7%;
+}
+
+.hero-description {
+font-size:14px;
+}
+
+.video-section {
+margin-top:35px;
+}
+
+.article-wrap {
+padding:55px 20px;
+}
+
+.article p,
+.article li {
+font-size:15px;
+}
+
+.article h3 {
+font-size:21px;
+}
+
+.article blockquote {
+font-size:18px;
+padding:16px 18px;
+}
+
+.final-word {
+padding:25px 20px;
+}
+
+.episode-grid {
+grid-template-columns:1fr;
+}
+
+.episode-card img {
+height:210px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<a href="realtalk.html" class="logo">REAL<span>TALK</span></a>
+
+<div class="nav-links">
+<a href="realtalk.html">REALTALK</a>
+<a href="#episode">EPISODE</a>
+<a href="spinthetruth.html">SPIN THE TRUTH</a>
+</div>
+</nav>
+
+<header class="hero" id="episode">
+<div class="hero-content">
+<div class="episode-label">REAL TALK • EPISODE 03</div>
+
+<h1>THE WORD KEEPS <span>SPINNING</span></h1>
+
+<p class="hero-description">
+One statement becomes another story. One interpretation
+becomes an assumption. And somewhere along the way,
+the truth gets lost.
+</p>
+
+<div class="hero-meta">
+WORDS • PERSPECTIVE • ASSUMPTIONS • TRUTH
+</div>
+</div>
+</header>
+
+<section class="video-section">
+<div class="section-kicker">WATCH EPISODE 03</div>
+
+<div class="video-box">
+<video controls playsinline preload="metadata">
+<source src="EP3.mp4" type="video/mp4">
+Your browser does not support the video player.
+</video>
+</div>
+
+<div class="read-story-wrap">
+<a href="#full-story" class="read-story-btn">
+READ THE FULL STORY ↓
+</a>
+</div>
+</section>
+
+<main class="article-wrap" id="full-story">
+<article class="article">
+
+<div class="article-top">
+<div class="red-line"></div>
+<div class="small-label">THE REAL TALK COLLECTION</div>
+<h2>THE WORD KEEPS SPINNING</h2>
+<p>Episode 03 • Words, Perspectives, and the Truth</p>
+</div>
+
+<p>
+Have you ever said something, only to discover that by the
+time it reached another person, it had become something
+completely different?
+</p>
+
+<p>
+You said one thing. Someone interpreted it another way.
+Another person repeated what they heard. Then someone else
+added an opinion, an assumption, or a detail that was never
+part of the original conversation.
+</p>
+
+<p>
+Before you know it, the story is no longer the same.
+The words keep moving, changing, and spinning.
+</p>
+
+<p>
+And the person who originally spoke may no longer recognize
+the story being told in their name.
+</p>
+
+<img class="article-image"
+src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=85"
+alt="Writing and words on a notebook">
+
+<h3>THE CONVERSATION: <span>WHEN WORDS TAKE ON A LIFE OF THEIR OWN</span></h3>
+
+<p>
+Communication is not always as simple as speaking and
+listening. Every person has a different background,
+experience, emotion, and way of understanding things.
+</p>
+
+<p>
+Sometimes, a statement is taken out of context. A sentence
+is repeated without the explanation that came before it.
+A simple comment becomes an accusation. A personal opinion
+becomes a story about someone's character.
+</p>
+
+<p>
+The problem begins when people stop checking what was
+actually said and start believing what they have heard
+from someone else.
+</p>
+
+<h3>1. <span>THE ORIGINAL MESSAGE GETS LOST</span></h3>
+
+<p>
+Every story has an original source. But when it passes
+from one person to another, the meaning can change.
+</p>
+
+<p>
+Sometimes it happens unintentionally. A person remembers
+only part of a conversation. Another misunderstands the
+tone. Someone else fills in the missing details based
+on what they already believe.
+</p>
+
+<p>
+This is why it matters to go back to the source instead
+of immediately accepting a repeated version of events.
+</p>
+
+<img class="article-image"
+src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85"
+alt="People in a conversation">
+
+<h3>2. <span>ASSUMPTIONS BECOME STORIES</span></h3>
+
+<p>
+There is a difference between what we know and what
+we assume. Yet people sometimes treat their assumptions
+as if they were established facts.
+</p>
+
+<p>
+A person may not know the full situation, but they
+already have an explanation. They may not have heard
+the complete conversation, but they already have a
+conclusion.
+</p>
+
+<p>
+When assumptions are repeated often enough, they can
+begin to sound convincing. But repetition does not
+automatically make something true.
+</p>
+
+<h3>3. <span>PEOPLE HEAR WHAT THEY WANT TO HEAR</span></h3>
+
+<p>
+Sometimes, people listen through the filter of their
+own experiences, emotions, and expectations.
+</p>
+
+<p>
+If they already have a negative impression of someone,
+they may interpret even an ordinary statement negatively.
+If they already believe a particular story, they may
+notice only the details that support it.
+</p>
+
+<p>
+This is why listening requires more than hearing words.
+It requires patience, openness, and a willingness to
+understand before making a judgment.
+</p>
+
+<img class="article-image"
+src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+alt="People working and communicating">
+
+<h3>4. <span>SOCIAL MEDIA MAKES THE SPIN FASTER</span></h3>
+
+<p>
+Today, information can travel across communities and
+platforms in seconds. A post can be shared thousands
+of times before anyone checks where it came from.
+</p>
+
+<p>
+A screenshot may be missing its context. A short clip
+may leave out what happened before or after. A headline
+may create an impression that the full story does not
+support.
+</p>
+
+<p>
+We have become accustomed to reacting quickly. But
+speed is not the same as accuracy.
+</p>
+
+<p>
+Before sharing something, we should pause and ask:
+Where did this information come from? Is it complete?
+Has it been verified?
+</p>
+
+<h3>5. <span>THE DAMAGE OF A TWISTED STORY</span></h3>
+
+<p>
+Words can affect relationships, reputations, trust,
+and opportunities. A misunderstanding can create
+unnecessary conflict. A false story can hurt someone
+who has no chance to explain their side.
+</p>
+
+<p>
+And sometimes, even after the truth comes out, the
+original story continues to circulate.
+</p>
+
+<p>
+That is why we should be careful with what we repeat.
+We may not have started the story, but we can choose
+whether to keep spreading it.
+</p>
+
+<blockquote>
+Just because a story keeps being repeated does not
+mean it is becoming the truth.
+</blockquote>
+
+<img class="article-image"
+src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=1200&q=85"
+alt="Sunlight breaking through clouds">
+
+<h3>WHAT SHOULD WE REALIZE?</h3>
+
+<ul>
+<li><strong>Listen before reacting.</strong> Understand the complete message before forming a conclusion.</li>
+<li><strong>Check the source.</strong> Do not rely only on what someone says another person said.</li>
+<li><strong>Separate facts from opinions.</strong> An interpretation is not automatically a fact.</li>
+<li><strong>Ask for clarification.</strong> When something is unclear, ask the person directly when appropriate.</li>
+<li><strong>Be responsible with words.</strong> Repeating unverified information can cause real harm.</li>
+<li><strong>Allow people to explain.</strong> Fairness means giving context and listening to more than one side.</li>
+</ul>
+
+<h3>A QUESTION TO THINK ABOUT</h3>
+
+<p>
+Have you ever believed a story about someone without
+hearing their side? Have you ever been misunderstood
+because your words were repeated differently?
+</p>
+
+<p>
+The next time a story reaches you, will you help it
+keep spinning, or will you take a moment to find out
+what really happened?
+</p>
+
+<blockquote>
+Before you repeat the words, make sure you understand
+the message.
+</blockquote>
+
+<div class="final-word">
+<h3>THE FINAL WORD</h3>
+
+<p>
+Words are powerful. They can connect people, create
+understanding, and build trust. But when words are
+taken out of context, twisted, or repeated without
+care, they can also create confusion and division.
+</p>
+
+<p>
+We cannot always control how other people interpret
+what we say. But we can control how responsibly we
+listen, how carefully we speak, and whether we choose
+to pass along information that we have not verified.
+</p>
+
+<p>
+Do not let assumptions become your facts. Do not let
+repetition replace verification. And do not forget
+that behind every story, there may be a person whose
+side has not yet been heard.
+</p>
+
+<p>
+<strong>When the word keeps spinning, be the person
+who pauses, listens, and searches for the truth.</strong>
+</p>
+</div>
+
+</article>
+</main>
+
+<section class="share-section">
+<h3>SHARE THE CONVERSATION</h3>
+<p>If this story speaks to you, share it with someone who may need it.</p>
+
+<a
+class="facebook-share-btn"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2FRTepisode3.html"
+target="_blank"
+rel="noopener noreferrer">
+SHARE ON FACEBOOK
+</a>
+</section>
+
+<section class="more-episodes">
+<h2>MORE FROM REAL TALK</h2>
+
+<div class="episode-grid">
+
+<a href="RTepisode2.html" class="episode-card">
+<img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=900&q=85" alt="Episode 2">
+<div class="episode-card-content">
+<small>EPISODE 02</small>
+<h3>Red Flags in a Relationship</h3>
+<p>Recognizing unhealthy patterns, respect, and emotional boundaries.</p>
+<span class="card-link">READ EPISODE →</span>
+</div>
+</a>
+
+<a href="RTepisode1.html" class="episode-card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Episode 1">
+<div class="episode-card-content">
+<small>EPISODE 01</small>
+<h3>Some People Are Only Meant to Be a Chapter in Your Life</h3>
+<p>Life, relationships, acceptance, and letting go.</p>
+<span class="card-link">READ EPISODE →</span>
+</div>
+</a>
+
+<a href="RTepisode4.html" class="episode-card">
+<img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85" alt="Episode 4">
+<div class="episode-card-content">
+<small>EPISODE 04</small>
+<h3>Ghosting or Gaslighting?</h3>
+<p>Understanding silence, confusion, and emotional manipulation.</p>
+<span class="card-link">READ EPISODE →</span>
+</div>
+</a>
+
+</div>
+</section>
+
+<footer class="footer">
+<strong>REAL<span>TALK</span></strong>
+<p>Real conversations. Honest reflections. Meaningful stories.</p>
+<p>© 2026 REAL TALK with FATIMA. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
 
