@@ -328,6 +328,23 @@ cursor: pointer;
 
 .share-btn:hover { background: var(--red); }
 
+.read-episode-btn {
+display: inline-block;
+background: #e32636;
+color: #fff;
+padding: 12px 20px;
+border-radius: 6px;
+text-decoration: none;
+font-weight: 700;
+font-size: 13px;
+transition: .25s ease;
+}
+
+.read-episode-btn:hover {
+background: #111;
+color: #fff;
+}
+
 /* SPOTIFY */
 
 .spotify {
@@ -778,6 +795,11 @@ Your browser does not support video.
 <button class="share-btn"
 onclick="shareEpisode(1)">
 SHARE ON FACEBOOK
+
+<a href="episode01.html" class="read-episode-btn">
+READ FULL EPISODE
+</a>
+  
 </button>
 
 <button class="share-btn"
