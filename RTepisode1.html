@@ -906,21 +906,26 @@ alt="Emotional reflection">
 <p>BY REAL TALK WITH FATIMA</p>
 </footer>
 
+<button onclick="shareEpisode()">
+SHARE ON FACEBOOK
+</button>
+
 <script>
 function shareEpisode() {
-const shareURL = window.location.href;
+const episodeURL = "https://www.fworld.online/RTepisode1.html";
 
 const facebookURL =
 "https://www.facebook.com/sharer/sharer.php?u=" +
-encodeURIComponent(shareURL);
+encodeURIComponent(episodeURL);
 
 window.open(
 facebookURL,
-"facebook-share",
-"width=650,height=550,noopener,noreferrer"
+"_blank",
+"width=650,height=500"
 );
 }
 </script>
+
 
 </body>
 </html>
