@@ -1,1 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Episode 01 | REAL TALK with FATIMA</title>
+<meta name="description" content="Some People Are Only Meant to Be a Chapter in Your Life. A REAL TALK episode about relationships, letting go, healing and moving forward.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="REAL TALK | Episode 01">
+<meta property="og:description" content="Some People Are Only Meant to Be a Chapter in Your Life.">
+<meta property="og:url" content="https://www.fworld.online/episode01.html">
+<meta property="og:image" content="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=85">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+:root {
+--red: #e31b23;
+--black: #111111;
+--dark: #181818;
+--white: #ffffff;
+--gray: #b3b3b3;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: var(--black);
+color: var(--white);
+font-family: Arial, Helvetica, sans-serif;
+line-height: 1.6;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+.navbar {
+height: 76px;
+padding: 0 7%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+background: #080808;
+border-bottom: 1px solid #292929;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+.brand {
+font-size: 24px;
+font-weight: 900;
+letter-spacing: -1px;
+}
+
+.brand span {
+color: var(--red);
+}
+
+.nav-links {
+display: flex;
+gap: 28px;
+align-items: center;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 1px;
+}
+
+.nav-links a {
+transition: .2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+color: var(--red);
+}
+
+.hero {
+background:
+linear-gradient(90deg, rgba(0,0,0,.96), rgba(0,0,0,.72), rgba(0,0,0,.25)),
+url("https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1800&q=85");
+background-size: cover;
+background-position: center;
+min-height: 470px;
+display: flex;
+align-items: center;
+padding: 65px 9%;
+}
+
+.hero-content {
+max-width: 760px;
+}
+
+.eyebrow {
+color: var(--red);
+font-weight: 900;
+letter-spacing: 4px;
+font-size: 12px;
+margin-bottom: 17px;
+}
+
+.hero h1 {
+font-size: clamp(38px, 6vw, 70px);
+line-height: 1.04;
+font-weight: 900;
+text-transform: uppercase;
+letter-spacing: -2px;
+margin-bottom: 20px;
+}
+
+.hero-description {
+color: #dddddd;
+font-size: 16px;
+max-width: 570px;
+margin-bottom: 25px;
+}
+
+.episode-meta {
+color: #bbbbbb;
+font-size: 12px;
+letter-spacing: 1px;
+font-weight: bold;
+}
+
+.episode-meta span {
+color: var(--red);
+}
+
+.main {
+max-width: 1250px;
+padding: 45px 6%;
+margin: auto;
+}
+
+.section-label {
+font-size: 12px;
+font-weight: 900;
+letter-spacing: 3px;
+color: var(--red);
+margin-bottom: 20px;
+}
+
+.player-section {
+display: grid;
+grid-template-columns: 1.55fr 1fr;
+gap: 35px;
+align-items: center;
+}
+
+.video-frame {
+background: #000;
+border-radius: 12px;
+overflow: hidden;
+border: 1px solid #333;
+}
+
+.video-frame video {
+width: 100%;
+display: block;
+aspect-ratio: 16 / 9;
+background: #000;
+}
+
+.player-info h2 {
+font-size: 30px;
+line-height: 1.2;
+margin-bottom: 15px;
+}
+
+.player-info p {
+color: var(--gray);
+font-size: 14px;
+margin-bottom: 23px;
+}
+
+.play-button {
+display: inline-flex;
+align-items: center;
+gap: 12px;
+background: var(--red);
+color: white;
+padding: 14px 24px;
+border-radius: 40px;
+font-weight: 900;
+font-size: 12px;
+letter-spacing: 1px;
+transition: .2s;
+}
+
+.play-button:hover {
+background: white;
+color: var(--black);
+transform: scale(1.03);
+}
+
+.read-button {
+display: inline-block;
+background: var(--white);
+color: var(--black);
+padding: 15px 24px;
+border-radius: 5px;
+font-size: 12px;
+font-weight: 900;
+letter-spacing: 1px;
+margin-top: 10px;
+transition: .2s;
+}
+
+.read-button:hover {
+background: var(--red);
+color: white;
+}
+
+.share-row {
+display: flex;
+align-items: center;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 15px;
+margin: 35px 0;
+padding: 20px 0;
+border-top: 1px solid #333;
+border-bottom: 1px solid #333;
+}
+
+.share-row p {
+font-size: 13px;
+color: var(--gray);
+}
+
+.fb-button {
+background: #1877f2;
+color: white;
+padding: 12px 22px;
+border-radius: 5px;
+font-weight: 900;
+font-size: 12px;
+display: inline-flex;
+align-items: center;
+gap: 9px;
+border: none;
+cursor: pointer;
+transition: .2s;
+}
+
+.fb-button:hover {
+background: #0d5ec5;
+transform: translateY(-2px);
+}
+
+.fb-icon {
+font-size: 20px;
+font-weight: 900;
+}
+
+.story {
+background: #f7f7f7;
+color: #171717;
+border-radius: 10px;
+padding: 55px 9%;
+margin-top: 35px;
+}
+
+.story-header {
+text-align: center;
+margin-bottom: 40px;
+}
+
+.story-header .section-label {
+margin-bottom: 10px;
+}
+
+.story-header h2 {
+font-size: clamp(28px, 4vw, 45px);
+font-weight: 900;
+line-height: 1.15;
+text-transform: uppercase;
+}
+
+.story-header p {
+color: #777;
+font-size: 13px;
+margin-top: 15px;
+font-style: italic;
+}
+
+.story-content {
+max-width: 760px;
+margin: auto;
+}
+
+.story-content h3 {
+font-size: 23px;
+margin: 35px 0 14px;
+line-height: 1.3;
+}
+
+.story-content p {
+font-size: 16px;
+color: #383838;
+margin-bottom: 19px;
+}
+
+.story-content ul {
+padding-left: 22px;
+margin: 15px 0 25px;
+}
+
+.story-content li {
+margin-bottom: 16px;
+color: #383838;
+}
+
+.story-image {
+width: 100%;
+height: 340px;
+object-fit: cover;
+border-radius: 8px;
+margin: 20px 0 30px;
+display: block;
+}
+
+.story-quote {
+border-left: 5px solid var(--red);
+padding: 20px 25px;
+background: #eeeeee;
+margin: 30px 0;
+font-size: 22px;
+font-weight: 900;
+line-height: 1.4;
+}
+
+.final-word {
+background: #151515;
+color: white;
+text-align: center;
+padding: 45px 30px;
+margin-top: 45px;
+border-radius: 8px;
+}
+
+.final-word h3 {
+color: var(--red);
+letter-spacing: 3px;
+margin: 0 0 20px;
+font-size: 13px;
+}
+
+.final-word p {
+color: white;
+font-size: 20px;
+font-weight: bold;
+}
+
+.final-word .signature {
+margin-top: 25px;
+color: #bbbbbb;
+font-size: 12px;
+letter-spacing: 2px;
+}
+
+.more-episodes {
+margin-top: 65px;
+}
+
+.episode-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.episode-card {
+background: var(--dark);
+border-radius: 9px;
+overflow: hidden;
+transition: .25s;
+}
+
+.episode-card:hover {
+transform: translateY(-5px);
+background: #292929;
+}
+
+.episode-card img {
+width: 100%;
+aspect-ratio: 16 / 10;
+object-fit: cover;
+display: block;
+}
+
+.card-content {
+padding: 18px;
+}
+
+.card-content small {
+color: var(--red);
+font-weight: 900;
+letter-spacing: 2px;
+}
+
+.card-content h3 {
+font-size: 17px;
+line-height: 1.3;
+margin-top: 8px;
+}
+
+.card-content p {
+color: var(--gray);
+font-size: 12px;
+margin-top: 10px;
+}
+
+.episode-navigation {
+display: flex;
+justify-content: space-between;
+gap: 15px;
+margin-top: 45px;
+border-top: 1px solid #333;
+padding-top: 25px;
+}
+
+.episode-navigation a {
+color: white;
+font-size: 12px;
+font-weight: 900;
+letter-spacing: 1px;
+}
+
+.episode-navigation a:hover {
+color: var(--red);
+}
+
+.footer {
+background: #080808;
+border-top: 1px solid #292929;
+padding: 40px 6%;
+text-align: center;
+}
+
+.footer h2 {
+font-size: 25px;
+font-weight: 900;
+}
+
+.footer h2 span {
+color: var(--red);
+}
+
+.footer p {
+color: #888;
+font-size: 11px;
+letter-spacing: 2px;
+margin-top: 10px;
+}
+
+@media(max-width: 800px) {
+.navbar {
+padding: 0 5%;
+height: 68px;
+}
+
+.brand {
+font-size: 20px;
+}
+
+.nav-links {
+gap: 13px;
+font-size: 9px;
+letter-spacing: .5px;
+}
+
+.hero {
+min-height: 420px;
+padding: 55px 7%;
+}
+
+.player-section {
+grid-template-columns: 1fr;
+}
+
+.player-info h2 {
+font-size: 25px;
+}
+
+.story {
+padding: 38px 7%;
+}
+
+.story-image {
+height: 250px;
+}
+
+.episode-grid {
+grid-template-columns: 1fr 1fr;
+}
+}
+
+@media(max-width: 480px) {
+.navbar {
+padding: 0 13px;
+}
+
+.brand {
+font-size: 17px;
+}
+
+.nav-links {
+gap: 9px;
+font-size: 8px;
+}
+
+.hero h1 {
+font-size: 39px;
+}
+
+.main {
+padding: 35px 5%;
+}
+
+.episode-grid {
+grid-template-columns: 1fr;
+}
+
+.story {
+padding: 32px 20px;
+}
+
+.story-content p {
+font-size: 15px;
+}
+
+.story-quote {
+font-size: 19px;
+}
+
+.episode-navigation {
+font-size: 10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+<a href="realtalk.html" class="brand">REAL<span>TALK</span></a>
+
+<nav class="nav-links">
+<a href="realtalk.html">REALTALK</a>
+<a href="episode01.html" class="active">EPISODE</a>
+<a href="spinthetruth.html">SPIN THE TRUTH</a>
+</nav>
+</header>
+
+<!-- EPISODE HERO -->
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">REAL TALK ORIGINALS · EPISODE 01</div>
+
+<h1>Some People Are Only Meant to Be a Chapter in Your Life</h1>
+
+<p class="hero-description">
+Not everyone who enters your life is meant to stay.
+Some people are there to teach you, change your perspective,
+and help you discover who you really are.
+</p>
+
+<div class="episode-meta">
+REAL TALK WITH FATIMA <span>●</span> EPISODE 01
+</div>
+</div>
+</section>
+
+<main class="main">
+
+<!-- VIDEO PLAYER -->
+<div class="section-label">NOW PLAYING</div>
+
+<section class="player-section">
+<div class="video-frame">
+<video controls playsinline preload="metadata"
+poster="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=85">
+<source src="EP1.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+</div>
+
+<div class="player-info">
+<div class="section-label">THE PODCAST</div>
+
+<h2>Some People Are Only Meant to Be a Chapter in Your Life</h2>
+
+<p>
+A conversation about relationships, attachment,
+acceptance, letting go, and the courage to move forward.
+</p>
+
+<a href="#story" class="read-button">
+READ THE FULL STORY ↓
+</a>
+</div>
+</section>
+
+<!-- FACEBOOK SHARE -->
+<div class="share-row">
+<div>
+<strong>Enjoyed this episode?</strong>
+<p>Share this conversation with someone.</p>
+</div>
+
+<button class="fb-button" onclick="shareEpisode()">
+<span class="fb-icon">f</span>
+SHARE ON FACEBOOK
+</button>
+</div>
+
+<!-- WRITTEN STORY -->
+<article class="story" id="story">
+
+<div class="story-header">
+<div class="section-label">THE WRITTEN EPISODE</div>
+
+<h2>Some People Are Only Meant to Be a Chapter in Your Life</h2>
+
+<p>
+On connections, attachment, heartbreak, acceptance,
+healing, and moving forward.
+</p>
+</div>
+
+<div class="story-content">
+
+<h3>THE CONVERSATION</h3>
+
+<p>
+Have you ever wondered why some people come into your life,
+make you feel something extraordinary, become part of your
+everyday routine, and then suddenly become strangers?
+</p>
+
+<p>
+It's one of life's hardest realities.
+</p>
+
+<p>
+We meet people and naturally build expectations. We imagine
+possibilities, create memories, share secrets, and sometimes
+begin to picture a future with them.
+</p>
+
+<p>
+We get comfortable. We become attached. And without realizing it,
+we start believing that because someone has become important
+in our lives, they are supposed to stay.
+</p>
+
+<p>But life doesn't always work that way.</p>
+
+<img class="story-image"
+src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1200&q=85"
+alt="A quiet moment of personal reflection">
+
+<h3>WHY DO WE STRUGGLE TO LET GO?</h3>
+
+<p>
+Perhaps it's not always the person we miss.
+</p>
+
+<p>
+Sometimes, we miss the version of ourselves we were when
+they were around.
+</p>
+
+<p>
+We miss the conversations, the laughter, the familiar routines,
+the promises, and the possibilities we once imagined.
+</p>
+
+<p>
+We hold on because letting go means accepting that something
+we thought would last has become part of our past.
+</p>
+
+<div class="story-quote">
+You can appreciate what someone once meant to you
+without needing them to remain in your life.
+</div>
+
+<p>
+Not every ending means that everything was meaningless.
+Some experiences were genuine, even if they weren't permanent.
+</p>
+
+<h3>NOT EVERYONE IS MEANT TO GO WITH YOU</h3>
+
+<p>
+One of the most difficult lessons in life is understanding
+that people have different roles in our journey.
+</p>
+
+<p>
+Some will stay for years. Some will stay for a season.
+Some will enter your life to challenge your beliefs,
+expose your weaknesses, or teach you lessons you never
+expected to learn.
+</p>
+
+<p>
+And some will simply show you what you should never
+settle for again.
+</p>
+
+<img class="story-image"
+src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85"
+alt="An open road toward a new beginning">
+
+<p>
+The mistake is believing that every departure is a personal
+failure. Sometimes, people grow in different directions.
+</p>
+
+<p>
+Sometimes, circumstances change. Sometimes, the connection
+that once made sense no longer fits the people you've become.
+</p>
+
+<p>And that's life.</p>
+
+<h3>THE REAL TALK</h3>
+
+<p>Let's be honest.</p>
+
+<p>You cannot force someone to choose you.</p>
+
+<p>You cannot convince someone to value you.</p>
+
+<p>
+You cannot keep a relationship alive by being the only
+person willing to make an effort.
+</p>
+
+<p>
+Love, friendship, and meaningful connections require
+participation from both sides.
+</p>
+
+<p>
+If you constantly have to beg for attention, question your
+worth, or sacrifice your peace just to keep someone around,
+perhaps it's time to examine what you're holding on to.
+</p>
+
+<div class="story-quote">
+Never confuse attachment with genuine connection.
+Never confuse familiarity with happiness.
+</div>
+
+<p>
+And never believe that losing someone automatically means
+losing your value.
+</p>
+
+<h3>WHAT SHOULD WE REALIZE?</h3>
+
+<ul>
+<li>
+<strong>People can be important without being permanent.</strong>
+Their presence may have changed your life, but their absence
+doesn't have to destroy it.
+</li>
+
+<li>
+<strong>Endings are not always failures.</strong>
+Some endings create room for growth, maturity, and
+better understanding of yourself.
+</li>
+
+<li>
+<strong>Stop romanticizing what continuously hurts you.</strong>
+Remember the good, but don't ignore the reasons why
+things didn't work.
+</li>
+
+<li>
+<strong>You are allowed to move forward.</strong>
+Moving forward doesn't mean you never cared.
+It means you have decided not to remain trapped
+in something that has already ended.
+</li>
+
+<li>
+<strong>Your life doesn't stop when someone leaves.</strong>
+There are still dreams to pursue, people to meet,
+and experiences to discover.
+</li>
+</ul>
+
+<h3>QUESTIONS TO THINK ABOUT</h3>
+
+<ul>
+<li>Are you holding on to the person, or the memories?</li>
+<li>Are you afraid of losing them, or afraid of starting over?</li>
+<li>Have you mistaken someone's presence for your happiness?</li>
+<li>What lesson did your last goodbye teach you?</li>
+<li>If you could speak to your past self, what would you say?</li>
+</ul>
+
+<div class="final-word">
+<h3>THE FINAL WORD</h3>
+
+<p>
+Not everyone who walks into your life is meant to walk
+beside you forever.
+</p>
+
+<p style="margin-top:18px">
+Read the lesson. Appreciate the experience.
+Accept the ending.
+</p>
+
+<p style="margin-top:18px">
+Because your story is much bigger than the people
+who came and went.
+</p>
+
+<div class="signature">
+REAL TALK WITH FATIMA<br><br>
+TALK. REFLECT. CONNECT.
+</div>
+</div>
+
+</div>
+</article>
+
+<!-- MORE EPISODES -->
+<section class="more-episodes">
+<div class="section-label">KEEP THE CONVERSATION GOING</div>
+<h2 style="font-size:28px;margin-bottom:25px">
+MORE FROM REAL TALK
+</h2>
+
+<div class="episode-grid">
+
+<a href="episode02.html" class="episode-card">
+<img
+src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=85"
+alt="Relationship connection">
+<div class="card-content">
+<small>EPISODE 02</small>
+<h3>Red Flags in a Relationship</h3>
+<p>Recognizing patterns and understanding relationships.</p>
+</div>
+</a>
+
+<a href="episode03.html" class="episode-card">
+<img
+src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=85"
+alt="Words and communication">
+<div class="card-content">
+<small>EPISODE 03</small>
+<h3>The Word Keeps Spinning</h3>
+<p>Words, communication, and the realities behind them.</p>
+</div>
+</a>
+
+<a href="episode04.html" class="episode-card">
+<img
+src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=85"
+alt="Emotional reflection">
+<div class="card-content">
+<small>EPISODE 04</small>
+<h3>Ghosting or Gaslighting</h3>
+<p>Silence, confusion, and emotional accountability.</p>
+</div>
+</a>
+
+</div>
+
+<div class="episode-navigation">
+<a href="realtalk.html">← BACK TO REAL TALK</a>
+<a href="episode02.html">NEXT EPISODE →</a>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<h2>REAL<span>TALK</span></h2>
+<p>REAL TALK. REAL LIFE. REAL STORIES.</p>
+<p>BY REAL TALK WITH FATIMA</p>
+</footer>
+
+<script>
+function shareEpisode() {
+const shareURL = window.location.href;
+
+const facebookURL =
+"https://www.facebook.com/sharer/sharer.php?u=" +
+encodeURIComponent(shareURL);
+
+window.open(
+facebookURL,
+"facebook-share",
+"width=650,height=550,noopener,noreferrer"
+);
+}
+</script>
+
+</body>
+</html>
 
