@@ -1,1 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FGH - FWORLD Growth Hub. One system. Multiple brands. Unified growth.">
+<meta name="theme-color" content="#080808">
+<title>FGH | FWORLD Growth Hub</title>
+
+<style>
+:root {
+--black:#080808;
+--dark:#111111;
+--panel:#171717;
+--white:#ffffff;
+--muted:#929292;
+--line:#292929;
+--orange:#ed8b43;
+--green:#62c995;
+--blue:#62a8f0;
+--pink:#e879b6;
+--purple:#a78bfa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:var(--black);
+color:var(--white);
+min-height:100vh;
+}
+button{font:inherit;cursor:pointer}
+.app{display:flex;min-height:100vh}
+.sidebar{
+width:250px;
+background:#0d0d0d;
+border-right:1px solid var(--line);
+padding:28px 18px;
+display:flex;
+flex-direction:column;
+flex-shrink:0;
+}
+.brand{padding:0 12px 30px}
+.brand-name{
+font-size:29px;
+font-weight:900;
+letter-spacing:4px;
+}
+.brand-sub{
+font-size:10px;
+letter-spacing:2.5px;
+color:var(--muted);
+margin-top:7px;
+}
+.brand-line{height:1px;background:var(--line);margin-top:22px}
+.nav-label{
+font-size:10px;
+color:#777;
+letter-spacing:2px;
+margin:20px 12px 10px;
+}
+.nav-btn{
+display:flex;
+align-items:center;
+gap:12px;
+width:100%;
+background:transparent;
+color:#aaa;
+border:0;
+border-radius:8px;
+padding:13px 12px;
+margin:2px 0;
+text-align:left;
+font-size:13px;
+transition:.2s;
+}
+.nav-btn:hover,.nav-btn.active{
+color:white;
+background:#242424;
+}
+.nav-btn.active{border-left:3px solid var(--orange)}
+.nav-icon{width:19px;text-align:center;font-size:16px}
+.sidebar-bottom{margin-top:auto;padding:16px 12px 0}
+.sidebar-bottom p{font-size:11px;color:#777;line-height:1.7}
+.sidebar-bottom strong{color:#ddd}
+.main{flex:1;min-width:0}
+.topbar{
+height:76px;
+border-bottom:1px solid var(--line);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 34px;
+position:sticky;
+top:0;
+background:rgba(8,8,8,.95);
+z-index:5;
+}
+.top-left{display:flex;align-items:center;gap:13px}
+.menu-btn{
+display:none;
+background:none;color:white;border:0;font-size:23px;
+}
+.top-title{font-size:12px;letter-spacing:2px;color:#bbb}
+.top-right{display:flex;align-items:center;gap:16px}
+.status{
+font-size:10px;
+color:var(--green);
+border:1px solid #285d43;
+padding:7px 10px;
+border-radius:30px;
+}
+.avatar{
+width:34px;height:34px;border-radius:50%;
+background:#252525;
+border:1px solid #444;
+display:grid;place-items:center;
+font-size:12px;font-weight:bold;
+}
+.content{padding:34px;max-width:1500px;margin:auto}
+.welcome{
+display:flex;
+justify-content:space-between;
+align-items:flex-end;
+gap:20px;
+margin-bottom:30px;
+}
+.eyebrow{
+color:var(--orange);
+font-size:10px;
+letter-spacing:3px;
+font-weight:bold;
+margin-bottom:12px;
+}
+h1{font-size:32px;letter-spacing:-1px}
+.subtitle{font-size:13px;color:var(--muted);margin-top:9px;line-height:1.6}
+.date-label{font-size:11px;color:#888}
+.section{margin-bottom:32px}
+.section-heading{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:16px;
+gap:12px;
+}
+.section-heading h2{font-size:15px;letter-spacing:.5px}
+.section-heading span{font-size:11px;color:#888}
+.brand-select{
+background:#171717;
+border:1px solid #333;
+border-radius:7px;
+color:white;
+padding:11px 14px;
+font-size:12px;
+outline:none;
+}
+.stats{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:15px;
+}
+.stat-card{
+background:var(--panel);
+border:1px solid var(--line);
+border-radius:11px;
+padding:21px;
+min-width:0;
+}
+.stat-top{display:flex;justify-content:space-between;align-items:center}
+.stat-label{font-size:11px;color:#aaa}
+.stat-icon{font-size:17px}
+.stat-value{font-size:27px;font-weight:bold;margin-top:20px}
+.stat-note{font-size:10px;color:#888;margin-top:8px}
+.demo-tag{color:var(--orange);font-size:9px;letter-spacing:1px}
+.platforms{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:15px;
+}
+.platform{
+border:1px solid var(--line);
+background:var(--panel);
+border-radius:11px;
+padding:21px;
+}
+.platform-top{display:flex;align-items:center;gap:12px}
+.platform-logo{
+width:39px;height:39px;
+border-radius:10px;
+display:grid;place-items:center;
+font-weight:bold;font-size:17px;
+background:#252525;
+}
+.instagram{color:#e879b6}
+.facebook{color:#62a8f0}
+.tiktok{color:white}
+.platform-name{font-size:14px;font-weight:bold}
+.platform-state{font-size:10px;color:#888;margin-top:5px}
+.platform-bottom{
+display:flex;justify-content:space-between;
+align-items:center;margin-top:23px;
+}
+.platform-bottom span{font-size:10px;color:#999}
+.connect-btn{
+background:transparent;
+border:1px solid #555;
+color:white;
+border-radius:5px;
+padding:8px 12px;
+font-size:10px;
+}
+.connect-btn:hover{background:white;color:black}
+.grid-two{
+display:grid;
+grid-template-columns:1.35fr 1fr;
+gap:16px;
+}
+.panel{
+background:var(--panel);
+border:1px solid var(--line);
+border-radius:11px;
+padding:22px;
+min-width:0;
+}
+.panel h3{font-size:14px}
+.panel-description{font-size:11px;color:#888;margin-top:7px}
+.chart{
+height:175px;
+display:flex;
+align-items:flex-end;
+justify-content:space-around;
+gap:12px;
+padding:20px 5px 0;
+border-bottom:1px solid #383838;
+margin-top:20px;
+}
+.bar-wrap{
+height:100%;
+display:flex;flex-direction:column;
+align-items:center;justify-content:flex-end;
+gap:9px;flex:1;
+}
+.bar{
+width:100%;max-width:35px;
+background:linear-gradient(to top,#a45b31,var(--orange));
+border-radius:4px 4px 0 0;
+min-height:5px;
+}
+.bar-wrap small{font-size:9px;color:#888}
+.activity-list{margin-top:19px}
+.activity{
+display:flex;gap:12px;
+padding:13px 0;
+border-bottom:1px solid #303030;
+align-items:center;
+}
+.activity:last-child{border-bottom:0}
+.activity-dot{
+width:8px;height:8px;border-radius:50%;
+background:var(--orange);flex-shrink:0;
+}
+.activity strong{font-size:11px}
+.activity p{font-size:10px;color:#888;margin-top:5px;line-height:1.5}
+.activity-time{margin-left:auto;font-size:9px;color:#777}
+.action-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;margin-top:18px;
+}
+.action{
+padding:17px 12px;
+background:#202020;
+border:1px solid #333;
+border-radius:8px;
+color:white;
+text-align:left;
+transition:.2s;
+}
+.action:hover{border-color:var(--orange);transform:translateY(-2px)}
+.action-icon{font-size:20px;margin-bottom:12px}
+.action strong{font-size:11px;display:block}
+.action small{font-size:9px;color:#888;display:block;margin-top:6px}
+.notice{
+padding:15px 17px;
+background:#1c1915;
+border:1px solid #443326;
+border-radius:8px;
+font-size:11px;color:#c7b29e;line-height:1.7;
+}
+.page{display:none}
+.page.active{display:block}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:15px}
+th,td{
+padding:14px 12px;text-align:left;
+border-bottom:1px solid #303030;
+font-size:11px;white-space:nowrap;
+}
+th{color:#888;font-weight:normal}
+td{color:#ddd}
+.empty-state{
+text-align:center;padding:40px 15px;
+color:#888;font-size:12px;line-height:1.8;
+}
+.primary-btn{
+background:white;color:black;
+border:0;border-radius:6px;
+padding:11px 17px;font-weight:bold;font-size:11px;
+}
+.primary-btn:hover{background:var(--orange)}
+.secondary-btn{
+background:#242424;color:white;
+border:1px solid #444;
+border-radius:6px;padding:11px 17px;
+font-size:11px;
+}
+.form-row{display:grid;gap:8px;margin:16px 0}
+.form-row label{font-size:11px;color:#aaa}
+.form-row input,.form-row select,.form-row textarea{
+background:#101010;border:1px solid #444;
+color:white;border-radius:6px;padding:12px;
+width:100%;font-size:12px;
+}
+.form-row textarea{min-height:100px;resize:vertical}
+.brand-list{
+display:grid;grid-template-columns:repeat(2,1fr);
+gap:13px;margin-top:18px;
+}
+.brand-card{
+background:#202020;border:1px solid #333;
+border-radius:9px;padding:20px;
+}
+.brand-card h3{font-size:13px;margin-bottom:7px}
+.brand-card p{font-size:10px;color:#888;line-height:1.6}
+.footer{
+padding:22px 34px;border-top:1px solid var(--line);
+color:#777;font-size:10px;letter-spacing:.5px;
+display:flex;justify-content:space-between;gap:12px;
+}
+.toast{
+position:fixed;bottom:25px;right:25px;
+background:#fff;color:#111;padding:14px 19px;
+border-radius:7px;font-size:12px;
+box-shadow:0 8px 35px #0008;
+display:none;z-index:20;
+}
+.toast.show{display:block}
+@media(max-width:1050px){
+.stats{grid-template-columns:repeat(2,1fr)}
+.grid-two{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+.sidebar{
+position:fixed;top:0;bottom:0;left:-270px;
+z-index:15;width:250px;transition:.25s;
+box-shadow:10px 0 40px #0008;
+}
+.sidebar.open{left:0}
+.menu-btn{display:block}
+.topbar{height:65px;padding:0 17px}
+.top-title{font-size:10px}
+.content{padding:25px 17px}
+.welcome{align-items:flex-start;flex-direction:column}
+h1{font-size:26px}
+.stats{gap:10px}
+.stat-card{padding:15px}
+.stat-value{font-size:22px}
+.platforms{grid-template-columns:1fr}
+.action-grid{grid-template-columns:repeat(2,1fr)}
+.brand-list{grid-template-columns:1fr}
+.footer{padding:20px 17px;flex-direction:column}
+.status{font-size:9px}
+}
+</style>
+</head>
+
+<body>
+<div class="app">
+
+<aside class="sidebar" id="sidebar">
+<div class="brand">
+<div class="brand-name">FGH.</div>
+<div class="brand-sub">FWORLD GROWTH HUB</div>
+<div class="brand-line"></div>
+</div>
+
+<div class="nav-label">WORKSPACE</div>
+<button class="nav-btn active" data-page="dashboard">
+<span class="nav-icon">⌂</span> Dashboard
+</button>
+<button class="nav-btn" data-page="audience">
+<span class="nav-icon">♙</span> Audience Growth
+</button>
+<button class="nav-btn" data-page="platforms">
+<span class="nav-icon">◎</span> Social Platforms
+</button>
+
+<div class="nav-label">MANAGEMENT</div>
+<button class="nav-btn" data-page="content">
+<span class="nav-icon">▤</span> Content Planner
+</button>
+<button class="nav-btn" data-page="campaigns">
+<span class="nav-icon">◈</span> Campaigns
+</button>
+<button class="nav-btn" data-page="analytics">
+<span class="nav-icon">▥</span> Analytics
+</button>
+
+<div class="nav-label">FWORLD NETWORK</div>
+<button class="nav-btn" data-page="brands">
+<span class="nav-icon">◇</span> Brand Management
+</button>
+<button class="nav-btn" data-page="settings">
+<span class="nav-icon">⚙</span> Settings
+</button>
+
+<div class="sidebar-bottom">
+<p><strong>FGH | FWORLD</strong><br>
+ONE SYSTEM. MULTIPLE BRANDS.<br>
+UNIFIED GROWTH.</p>
+<p style="margin-top:15px">Version 1.0 · Foundation</p>
+</div>
+</aside>
+
+<main class="main">
+<header class="topbar">
+<div class="top-left">
+<button class="menu-btn" id="menuBtn">☰</button>
+<span class="top-title">FWORLD / <strong id="breadcrumb">DASHBOARD</strong></span>
+</div>
+<div class="top-right">
+<span class="status">● SYSTEM FOUNDATION</span>
+<div class="avatar">F</div>
+</div>
+</header>
+
+<div class="content">
+
+<!-- DASHBOARD -->
+<section class="page active" id="dashboard">
+<div class="welcome">
+<div>
+<div class="eyebrow">FWORLD DIGITAL ECOSYSTEM</div>
+<h1>Growth Dashboard.</h1>
+<p class="subtitle">One central place to manage your social media presence.</p>
+</div>
+<select class="brand-select" id="brandFilter">
+<option value="REAL TALK">REAL TALK — Pilot Brand</option>
+<option value="FWORLD ONLINE">FWORLD ONLINE</option>
+<option value="FMSI TRAVEL">FMSI TRAVEL & TOURS</option>
+<option value="TYMA">THE YOU MATTER ACADEMY</option>
+<option value="MERIDIAN">MERIDIAN / FWORLD JOURNAL</option>
+</select>
+</div>
+
+<div class="section">
+<div class="section-heading">
+<h2>Audience Overview</h2>
+<span class="demo-tag">SAMPLE DATA · NOT LIVE</span>
+</div>
+<div class="stats">
+<div class="stat-card">
+<div class="stat-top">
+<span class="stat-label">Total Followers</span>
+<span class="stat-icon">♙</span>
+</div>
+<div class="stat-value">—</div>
+<div class="stat-note">Awaiting account connection</div>
+</div>
+<div class="stat-card">
+<div class="stat-top">
+<span class="stat-label">Total Reach</span>
+<span class="stat-icon">◉</span>
+</div>
+<div class="stat-value">—</div>
+<div class="stat-note">Awaiting account connection</div>
+</div>
+<div class="stat-card">
+<div class="stat-top">
+<span class="stat-label">Engagement</span>
+<span class="stat-icon">♡</span>
+</div>
+<div class="stat-value">—</div>
+<div class="stat-note">Awaiting account connection</div>
+</div>
+<div class="stat-card">
+<div class="stat-top">
+<span class="stat-label">Published Content</span>
+<span class="stat-icon">▤</span>
+</div>
+<div class="stat-value">—</div>
+<div class="stat-note">Awaiting account connection</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-heading">
+<h2>Social Media Connections</h2>
+<span>3 platforms planned</span>
+</div>
+<div class="platforms">
+<div class="platform">
+<div class="platform-top">
+<div class="platform-logo instagram">◎</div>
+<div>
+<div class="platform-name">Instagram</div>
+<div class="platform-state">Not connected</div>
+</div>
+</div>
+<div class="platform-bottom">
+<span>Professional account</span>
+<button class="connect-btn" onclick="showPage('platforms')">CONNECT →</button>
+</div>
+</div>
+<div class="platform">
+<div class="platform-top">
+<div class="platform-logo facebook">f</div>
+<div>
+<div class="platform-name">Facebook</div>
+<div class="platform-state">Not connected</div>
+</div>
+</div>
+<div class="platform-bottom">
+<span>Facebook Page</span>
+<button class="connect-btn" onclick="showPage('platforms')">CONNECT →</button>
+</div>
+</div>
+<div class="platform">
+<div class="platform-top">
+<div class="platform-logo tiktok">♪</div>
+<div>
+<div class="platform-name">TikTok</div>
+<div class="platform-state">Coming soon</div>
+</div>
+</div>
+<div class="platform-bottom">
+<span>Future integration</span>
+<button class="connect-btn" onclick="notify('TikTok integration is planned for a later phase.')">SOON</button>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section grid-two">
+<div class="panel">
+<h3>Audience Growth</h3>
+<p class="panel-description">Your follower performance will appear here after integration.</p>
+<div class="chart">
+<div class="bar-wrap"><div class="bar" style="height:15%"></div><small>MON</small></div>
+<div class="bar-wrap"><div class="bar" style="height:24%"></div><small>TUE</small></div>
+<div class="bar-wrap"><div class="bar" style="height:20%"></div><small>WED</small></div>
+<div class="bar-wrap"><div class="bar" style="height:38%"></div><small>THU</small></div>
+<div class="bar-wrap"><div class="bar" style="height:32%"></div><small>FRI</small></div>
+<div class="bar-wrap"><div class="bar" style="height:48%"></div><small>SAT</small></div>
+<div class="bar-wrap"><div class="bar" style="height:55%"></div><small>SUN</small></div>
+</div>
+<p class="panel-description" style="margin-top:12px">Illustrative chart only. No account data is connected.</p>
+</div>
+<div class="panel">
+<h3>System Activity</h3>
+<p class="panel-description">FGH workspace overview</p>
+<div class="activity-list">
+<div class="activity">
+<span class="activity-dot"></span>
+<div><strong>FGH workspace created</strong><p>Foundation dashboard initialized</p></div>
+<span class="activity-time">NOW</span>
+</div>
+<div class="activity">
+<span class="activity-dot" style="background:var(--blue)"></span>
+<div><strong>REAL TALK selected</strong><p>First pilot brand</p></div>
+<span class="activity-time">PILOT</span>
+</div>
+<div class="activity">
+<span class="activity-dot" style="background:var(--purple)"></span>
+<div><strong>Platform integrations</strong><p>Awaiting configuration</p></div>
+<span class="activity-time">NEXT</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-heading">
+<h2>Quick Actions</h2>
+<span>Workspace shortcuts</span>
+</div>
+<div class="action-grid">
+<button class="action" onclick="showPage('content')">
+<div class="action-icon">▤</div>
+<strong>Plan Content</strong>
+<small>Organize upcoming posts</small>
+</button>
+<button class="action" onclick="showPage('campaigns')">
+<div class="action-icon">◈</div>
+<strong>New Campaign</strong>
+<small>Manage promotions</small>
+</button>
+<button class="action" onclick="showPage('analytics')">
+<div class="action-icon">▥</div>
+<strong>View Analytics</strong>
+<small>Review performance</small>
+</button>
+</div>
+</div>
+
+<div class="notice">
+<strong>FGH DEVELOPMENT NOTE</strong><br>
+This is the initial dashboard foundation. Live account connections,
+publishing, analytics and campaign execution will be implemented
+in subsequent development steps.
+</div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="page" id="audience">
+<div class="welcome">
+<div>
+<div class="eyebrow">GROW YOUR COMMUNITY</div>
+<h1>Audience Growth.</h1>
+<p class="subtitle">Monitor real audience development across your brands.</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat-card"><div class="stat-label">Followers</div><div class="stat-value">—</div><div class="stat-note">Awaiting integration</div></div>
+<div class="stat-card"><div class="stat-label">New Followers</div><div class="stat-value">—</div><div class="stat-note">Awaiting integration</div></div>
+<div class="stat-card"><div class="stat-label">Profile Visits</div><div class="stat-value">—</div><div class="stat-note">Awaiting integration</div></div>
+<div class="stat-card"><div class="stat-label">Engagement Rate</div><div class="stat-value">—</div><div class="stat-note">Awaiting integration</div></div>
+</div>
+<div class="panel" style="margin-top:20px">
+<h3>Growth Strategy</h3>
+<p class="panel-description">Our audience development priorities for REAL TALK.</p>
+<div class="activity-list">
+<div class="activity"><span class="activity-dot"></span><div><strong>Consistent Reels publishing</strong><p>Build awareness through educational and relatable episodes.</p></div></div>
+<div class="activity"><span class="activity-dot"></span><div><strong>Community engagement</strong><p>Encourage meaningful conversations and audience participation.</p></div></div>
+<div class="activity"><span class="activity-dot"></span><div><strong>Paid audience campaigns</strong><p>Reach people interested in relationships, personal growth and life lessons.</p></div></div>
+<div class="activity"><span class="activity-dot"></span><div><strong>Performance monitoring</strong><p>Measure genuine audience growth and content quality.</p></div></div>
+</div>
+</div>
+</section>
+
+<!-- PLATFORMS -->
+<section class="page" id="platforms">
+<div class="welcome">
+<div>
+<div class="eyebrow">ACCOUNT INTEGRATIONS</div>
+<h1>Social Platforms.</h1>
+<p class="subtitle">Connect authorized social media accounts to FGH.</p>
+</div>
+</div>
+<div class="platforms">
+<div class="platform">
+<div class="platform-top"><div class="platform-logo instagram">◎</div><div><div class="platform-name">Instagram</div><div class="platform-state">Not connected</div></div></div>
+<p class="panel-description" style="margin-top:18px">Professional account integration for authorized insights and publishing features.</p>
+<div class="platform-bottom"><span>Meta API</span><button class="connect-btn" onclick="notify('Meta integration will be configured in the next development phase.')">SET UP</button></div>
+</div>
+<div class="platform">
+<div class="platform-top"><div class="platform-logo facebook">f</div><div><div class="platform-name">Facebook</div><div class="platform-state">Not connected</div></div></div>
+<p class="panel-description" style="margin-top:18px">Connect your Facebook Page with authorized administrator permissions.</p>
+<div class="platform-bottom"><span>Meta API</span><button class="connect-btn" onclick="notify('Facebook integration will be configured in the next development phase.')">SET UP</button></div>
+</div>
+<div class="platform">
+<div class="platform-top"><div class="platform-logo tiktok">♪</div><div><div class="platform-name">TikTok</div><div class="platform-state">Coming soon</div></div></div>
+<p class="panel-description" style="margin-top:18px">Future connection for authorized video publishing and analytics.</p>
+<div class="platform-bottom"><span>TikTok API</span><button class="connect-btn" onclick="notify('TikTok is planned for a later development phase.')">COMING SOON</button></div>
+</div>
+</div>
+<div class="notice" style="margin-top:20px">
+Security: FGH will use official authorization flows. Never enter your
+Instagram or Facebook password directly into this dashboard.
+</div>
+</section>
+
+<!-- CONTENT -->
+<section class="page" id="content">
+<div class="welcome">
+<div>
+<div class="eyebrow">PUBLISH WITH PURPOSE</div>
+<h1>Content Planner.</h1>
+<p class="subtitle">Organize your upcoming social media content.</p>
+</div>
+<button class="primary-btn" onclick="openContentForm()">+ NEW CONTENT</button>
+</div>
+<div class="panel">
+<h3>Content Calendar</h3>
+<p class="panel-description">Your planned content will be listed here.</p>
+<div id="contentForm" style="display:none;margin-top:20px">
+<div class="form-row"><label>Post title</label><input id="postTitle" placeholder="Enter content title"></div>
+<div class="form-row"><label>Platform</label><select id="postPlatform"><option>Instagram</option><option>Facebook</option><option>TikTok</option></select></div>
+<div class="form-row"><label>Content idea or caption</label><textarea id="postCaption" placeholder="Write your caption or content idea"></textarea></div>
+<button class="primary-btn" onclick="saveContent()">SAVE CONTENT</button>
+<button class="secondary-btn" onclick="closeContentForm()">CANCEL</button>
+</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>CONTENT</th><th>PLATFORM</th><th>STATUS</th></tr></thead>
+<tbody id="contentList"><tr><td colspan="3" class="empty-state">No content added yet.<br>Start organizing your first REAL TALK post.</td></tr></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- CAMPAIGNS -->
+<section class="page" id="campaigns">
+<div class="welcome">
+<div>
+<div class="eyebrow">REACH NEW AUDIENCES</div>
+<h1>Campaign Manager.</h1>
+<p class="subtitle">Organize your promotional campaigns and advertising plans.</p>
+</div>
+<button class="primary-btn" onclick="notify('Campaign creation will be enabled after the advertising integrations are configured.')">+ NEW CAMPAIGN</button>
+</div>
+<div class="panel">
+<h3>Campaign Workspace</h3>
+<p class="panel-description">Campaign tracking will be available after the relevant platform connections.</p>
+<div class="empty-state">No active campaigns yet.<br>REAL TALK will be our first campaign project.</div>
+</div>
+<div class="notice" style="margin-top:18px">
+Advertising budgets and campaign spending will always require your
+approval. FGH will not automatically spend money.
+</div>
+</section>
+
+<!-- ANALYTICS -->
+<section class="page" id="analytics">
+<div class="welcome">
+<div>
+<div class="eyebrow">MEASURE WHAT MATTERS</div>
+<h1>Analytics.</h1>
+<p class="subtitle">Understand what works and improve your content strategy.</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat-card"><div class="stat-label">Reach</div><div class="stat-value">—</div><div class="stat-note">No data yet</div></div>
+<div class="stat-card"><div class="stat-label">Impressions</div><div class="stat-value">—</div><div class="stat-note">No data yet</div></div>
+<div class="stat-card"><div class="stat-label">Video Views</div><div class="stat-value">—</div><div class="stat-note">No data yet</div></div>
+<div class="stat-card"><div class="stat-label">Interactions</div><div class="stat-value">—</div><div class="stat-note">No data yet</div></div>
+</div>
+<div class="panel" style="margin-top:20px">
+<h3>Performance Reports</h3>
+<p class="panel-description">Connected platform reports will appear here.</p>
+<div class="empty-state">Analytics integration pending.<br>We will display actual account metrics here, not invented figures.</div>
+</div>
+</section>
+
+<!-- BRANDS -->
+<section class="page" id="brands">
+<div class="welcome">
+<div>
+<div class="eyebrow">ONE FWORLD ECOSYSTEM</div>
+<h1>Brand Management.</h1>
+<p class="subtitle">A unified workspace for all your brands.</p>
+</div>
+</div>
+<div class="brand-list">
+<div class="brand-card"><h3>01 / REAL TALK</h3><p>Podcast · Life · Relationships · Conversations</p><p style="color:var(--green);margin-top:12px">● FIRST PILOT BRAND</p></div>
+<div class="brand-card"><h3>02 / FWORLD ONLINE</h3><p>Business · Beauty · Digital · Marketplace</p><p style="margin-top:12px">● PLANNED</p></div>
+<div class="brand-card"><h3>03 / FMSI TRAVEL</h3><p>Travel · Tours · Destinations</p><p style="margin-top:12px">● PLANNED</p></div>
+<div class="brand-card"><h3>04 / TYMA</h3><p>The You Matter Academy · Personal Development</p><p style="margin-top:12px">● PLANNED</p></div>
+<div class="brand-card"><h3>05 / FWORLD JOURNAL</h3><p>Editorial · Stories · Culture</p><p style="margin-top:12px">● PLANNED</p></div>
+<div class="brand-card"><h3>06 / MERIDIAN</h3><p>Independent Editorial Publication</p><p style="margin-top:12px">● PLANNED</p></div>
+</div>
+</section>
+
+<!-- SETTINGS -->
+<section class="page" id="settings">
+<div class="welcome">
+<div>
+<div class="eyebrow">WORKSPACE CONFIGURATION</div>
+<h1>Settings.</h1>
+<p class="subtitle">FGH platform information and development status.</p>
+</div>
+</div>
+<div class="panel">
+<h3>Platform Information</h3>
+<div class="activity-list">
+<div class="activity"><div><strong>Platform</strong><p>FWORLD Growth Hub</p></div></div>
+<div class="activity"><div><strong>Version</strong><p>1.0 — Foundation</p></div></div>
+<div class="activity"><div><strong>Primary brand</strong><p>REAL TALK</p></div></div>
+<div class="activity"><div><strong>Hosting</strong><p>GitHub Pages — planned deployment</p></div></div>
+<div class="activity"><div><strong>Integrations</strong><p>Not configured yet</p></div></div>
+</div>
+</div>
+<div class="notice" style="margin-top:18px">
+This initial version is a frontend dashboard. Secure authentication,
+server-side storage, platform integrations and live data will be
+implemented separately.
+</div>
+</section>
+
+</div>
+
+<footer class="footer">
+<span>© 2026 FWORLD GROWTH HUB</span>
+<span>ONE SYSTEM. MULTIPLE BRANDS. UNIFIED GROWTH.</span>
+</footer>
+</main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const pages = document.querySelectorAll('.page');
+const navButtons = document.querySelectorAll('.nav-btn');
+const breadcrumb = document.getElementById('breadcrumb');
+const sidebar = document.getElementById('sidebar');
+
+function showPage(pageName){
+pages.forEach(page => {
+page.classList.toggle('active', page.id === pageName);
+});
+navButtons.forEach(btn => {
+btn.classList.toggle('active', btn.dataset.page === pageName);
+});
+const active = document.querySelector(
+'.nav-btn[data-page="' + pageName + '"]'
+);
+breadcrumb.textContent = active
+? active.textContent.trim().toUpperCase()
+: pageName.toUpperCase();
+sidebar.classList.remove('open');
+window.scrollTo({top:0,behavior:'smooth'});
+}
+
+navButtons.forEach(btn => {
+btn.addEventListener('click', () => showPage(btn.dataset.page));
+});
+
+document.getElementById('menuBtn').addEventListener('click', () => {
+sidebar.classList.toggle('open');
+});
+
+function notify(message){
+const toast = document.getElementById('toast');
+toast.textContent = message;
+toast.classList.add('show');
+clearTimeout(window.toastTimer);
+window.toastTimer = setTimeout(() => {
+toast.classList.remove('show');
+},3500);
+}
+
+function openContentForm(){
+document.getElementById('contentForm').style.display='block';
+}
+function closeContentForm(){
+document.getElementById('contentForm').style.display='none';
+}
+function saveContent(){
+const title = document.getElementById('postTitle').value.trim();
+const platform = document.getElementById('postPlatform').value;
+const caption = document.getElementById('postCaption').value.trim();
+
+if(!title){
+notify('Please enter a content title.');
+return;
+}
+
+const list = document.getElementById('contentList');
+if(list.querySelector('.empty-state')){
+list.innerHTML='';
+}
+
+const row = document.createElement('tr');
+const titleCell = document.createElement('td');
+const platformCell = document.createElement('td');
+const statusCell = document.createElement('td');
+
+titleCell.textContent=title;
+platformCell.textContent=platform;
+statusCell.textContent='DRAFT';
+
+row.append(titleCell,platformCell,statusCell);
+list.appendChild(row);
+
+document.getElementById('postTitle').value='';
+document.getElementById('postCaption').value='';
+closeContentForm();
+notify('Content added to this session.');
+}
+
+document.getElementById('brandFilter').addEventListener('change',e=>{
+notify('Selected workspace: '+e.target.value);
+});
+</script>
+</body>
+</html>
 
