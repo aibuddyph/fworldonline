@@ -595,6 +595,11 @@ transition-duration: .01ms !important;
 }
 </style>
 </head>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#d71920">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="REAL TALK">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 
 <body>
 
@@ -1229,6 +1234,16 @@ document.addEventListener("DOMContentLoaded", rtShowDailyContent);
 
 </script>
 
+<script>
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", () => {
+navigator.serviceWorker.register("/service-worker.js")
+.then(() => console.log("REAL TALK App Ready"))
+.catch(error => console.error("App setup error:", error));
+});
+}
+</script>
+  
 </body>
 </html>
 
