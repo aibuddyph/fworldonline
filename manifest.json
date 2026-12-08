@@ -1,1 +1,27 @@
+{
+"id": "/realtalk.html",
+"name": "REAL TALK WITH FATIMA",
+"short_name": "REAL TALK",
+"description": "Real Conversations. No Filters. Just Reality. A FWORLD Podcast.",
+"start_url": "/realtalk.html",
+"scope": "/",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#111111",
+"theme_color": "#d71920",
+"icons": [
+{
+"src": "/realtalk-icon-192.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "/realtalk-icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any"
+}
+]
+}
 
