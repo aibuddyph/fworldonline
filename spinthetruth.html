@@ -34,7 +34,6 @@ overflow-x: hidden;
 }
 
 /* HEADER */
-
 .rt-header {
 text-align: center;
 padding: 28px 15px 15px;
@@ -64,7 +63,6 @@ margin-top: 10px;
 }
 
 /* MAIN */
-
 .main-section {
 max-width: 1050px;
 margin: auto;
@@ -94,7 +92,6 @@ margin-bottom: 30px;
 }
 
 /* WHEEL */
-
 .wheel-area {
 position: relative;
 width: min(88vw, 590px);
@@ -153,7 +150,6 @@ border-bottom: 23px solid #f6d38b;
 }
 
 /* SPIN BUTTON */
-
 .spin-button {
 display: inline-block;
 min-width: 210px;
@@ -189,7 +185,6 @@ margin-top: 15px;
 }
 
 /* RESULT */
-
 .result-box {
 display: none;
 max-width: 540px;
@@ -282,14 +277,12 @@ background: #0866FF;
 border-color: #0866FF;
 }
 
-  /* SPIN THE TRUTH - 60 CARD DESIGN */
-
+/* SPIN THE TRUTH - 60 CARD DESIGN */
 .truth-cards {
 width: 100%;
 max-width: 650px;
 margin: 30px auto;
 padding: 15px;
-box-sizing: border-box;
 }
 
 .truth-card {
@@ -298,7 +291,7 @@ color: #fff;
 border: 2px solid #d71920;
 border-radius: 16px;
 overflow: hidden;
-box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+box-shadow: 0 12px 35px rgba(0,0,0,.35);
 }
 
 .truth-card-top {
@@ -372,78 +365,9 @@ background: #fff;
 color: #111;
 }
 
-@media (max-width: 480px) {
-.truth-cards {
-padding: 10px;
-}
-
-.truth-card-content {
-padding: 24px 18px;
-}
-
-.truth-card-content p:not(.truth-label) {
-font-size: 15px;
-}
-
-.truth-cards {
-background: #111;
-color: white;
-padding: 35px 15px;
-text-align: center;
-font-family: Arial, sans-serif;
-}
-.truth-cards h2 { color: #fff; }
-.truth-cards > p { color: #e94b50; letter-spacing: 3px; }
-
-.number-board {
-display: grid;
-grid-template-columns: repeat(6, 1fr);
-gap: 9px;
-max-width: 650px;
-margin: 25px auto;
-}
-.number-board button {
-background: #292929;
-color: white;
-border: 1px solid #e94b50;
-padding: 15px 5px;
-border-radius: 8px;
-font-size: 17px;
-font-weight: bold;
-cursor: pointer;
-}
-.number-board button:hover {
-background: #e94b50;
-}
-.truth-card {
-max-width: 650px;
-margin: 25px auto;
-padding: 30px 20px;
-background: #202020;
-border: 1px solid #e94b50;
-border-radius: 14px;
-}
-.truth-card h2 { color: #ff5555; }
-.truth-card h4 { color: #ff5555; margin-top: 25px; }
-.truth-card p { line-height: 1.7; color: #eee; }
-.truth-card button {
-background: #e94b50;
-color: white;
-padding: 13px 25px;
-border: none;
-border-radius: 7px;
-cursor: pointer;
-margin-top: 20px;
-}
-@media(max-width:480px) {
-.number-board { grid-template-columns: repeat(5, 1fr); }
-}
-
 /* PRODUCT PROMOTION */
-
 .conversation-buy {
-background:
-radial-gradient(ellipse at center, #241014 0%, #080808 72%);
+background: radial-gradient(ellipse at center, #241014 0%, #080808 72%);
 color: #fff;
 padding: 65px 18px;
 text-align: center;
@@ -523,7 +447,6 @@ margin-top: 20px;
 }
 
 /* FOOTER */
-
 .rt-footer {
 text-align: center;
 padding: 25px 15px;
@@ -537,6 +460,7 @@ letter-spacing: 2px;
 color: var(--red-light);
 }
 
+/* MOBILE RESPONSIVE */
 @media (max-width: 600px) {
 .main-section {
 padding-top: 22px;
@@ -569,6 +493,23 @@ padding: 45px 15px;
 display: block;
 padding: 17px 12px;
 font-size: 13px;
+}
+
+.truth-cards {
+padding: 10px;
+}
+
+.truth-card-content {
+padding: 24px 18px;
+}
+
+.truth-card-content p:not(.truth-label) {
+font-size: 15px;
+}
+
+.truth-card-top {
+font-size: 10px;
+padding: 14px;
 }
 }
 </style>
@@ -637,10 +578,11 @@ SHARE ON FACEBOOK
 </button>
 </div>
 
-<!-- END OF EXISTING SPIN THE TRUTH SECTION -->
+</div>
+
 </section>
 
-<!-- SPIN THE TRUTH - CARD DISPLAY -->
+<!-- AUTOMATIC CARD DISPLAY -->
 <section id="truthCards" class="truth-cards" style="display:none;">
 
 <div class="truth-card">
@@ -651,6 +593,7 @@ SHARE ON FACEBOOK
 </div>
 
 <div class="truth-card-content">
+
 <p class="truth-label">THE QUESTION</p>
 <h2 id="truthQuestion"></h2>
 
@@ -663,20 +606,23 @@ SHARE ON FACEBOOK
 <p class="truth-label">HOST TALKING POINT</p>
 <p id="truthTalkingPoint"></p>
 </div>
+
 </div>
 
-<button type="button" onclick="backToNumbers()"
+<button
+type="button"
+onclick="backToResult()"
 class="truth-back-button">
-BACK TO NUMBERS
+BACK TO RESULT
 </button>
 
 </div>
+
 </section>
-  
 
-<!-- PRODUCT PROMOTION AT THE BOTTOM -->
-
+<!-- PRODUCT PROMOTION -->
 <section class="conversation-buy">
+
 <div class="conversation-buy-inner">
 
 <p class="buy-eyebrow">
@@ -704,14 +650,12 @@ class="conversation-buy-image"
 Start a conversation that stays with you.
 </p>
 
-<!-- Replace the Messenger username below with your actual page username -->
 <a
 href="https://m.me/YOUR_PAGE_USERNAME"
 class="buy-button"
 id="buyButton"
 target="_blank"
-rel="noopener"
->
+rel="noopener">
 BUY THE CONVERSATION COLLECTION
 </a>
 
@@ -720,6 +664,7 @@ Your next meaningful conversation starts here.
 </p>
 
 </div>
+
 </section>
 
 </main>
@@ -729,6 +674,7 @@ REAL TALK <span>WITH FATIMA</span>
 <br><br>
 LIFE · LOVE · SELF · MONEY · DEEP TALK
 </footer>
+
 
 <script>
 /* =====================================
@@ -746,6 +692,8 @@ const resultNumber = document.getElementById("resultNumber");
 const resultMessage = document.getElementById("resultMessage");
 const shareResult = document.getElementById("shareResult");
 
+const truthCards = document.getElementById("truthCards");
+
 const TOTAL_NUMBERS = 60;
 const TAU = Math.PI * 2;
 const SLICE = TAU / TOTAL_NUMBERS;
@@ -753,6 +701,8 @@ const SLICE = TAU / TOTAL_NUMBERS;
 let currentRotation = 0;
 let selectedNumber = null;
 let spinning = false;
+
+/* DRAW WHEEL */
 
 function drawWheel() {
 
@@ -778,7 +728,6 @@ ctx.strokeStyle = "#c99a4a";
 ctx.lineWidth = 1.5;
 ctx.stroke();
 
-// Number labels
 const middleAngle = startAngle + SLICE / 2;
 const labelRadius = radius * 0.79;
 
@@ -787,7 +736,6 @@ const y = center + Math.sin(middleAngle) * labelRadius;
 
 ctx.save();
 ctx.translate(x, y);
-
 ctx.rotate(middleAngle + Math.PI / 2);
 
 ctx.fillStyle = "#ffffff";
@@ -800,7 +748,8 @@ ctx.fillText(String(i + 1), 0, 0);
 ctx.restore();
 }
 
-// Center hub
+/* CENTER HUB */
+
 const hubRadius = radius * 0.28;
 
 const gradient = ctx.createRadialGradient(
@@ -843,86 +792,13 @@ ctx.fillText("with FATIMA", center, center + 35);
 
 drawWheel();
 
-/* SPIN LOGIC */
 
-function spinWheel() {
-
-if (spinning) return;
-
-spinning = true;
-spinButton.disabled = true;
-spinButton.textContent = "SPINNING...";
-
-resultBox.style.display = "none";
-
-// Random selected number from 1 to 60
-const index = Math.floor(Math.random() * TOTAL_NUMBERS);
-selectedNumber = index + 1;
-
-// Center of selected segment, aligned with top pointer
-const selectedOffset = (index + 0.5) * SLICE;
-const targetRotation = (
-TAU - (selectedOffset % TAU)
-) % TAU;
-
-const currentNormalized =
-((currentRotation % TAU) + TAU) % TAU;
-
-const adjustment = (
-targetRotation - currentNormalized + TAU
-) % TAU;
-
-// Several full rotations before landing
-const extraTurns = 8 + Math.floor(Math.random() * 4);
-
-const finalRotation =
-currentRotation + extraTurns * TAU + adjustment;
-
-currentRotation = finalRotation;
-
-canvas.style.transform =
-`rotate(${finalRotation}rad)`;
-
-canvas.addEventListener("transitionend", finishSpin, {
-once: true
-});
-}
-
-function finishSpin() {
-
-spinning = false;
-
-spinButton.disabled = false;
-spinButton.textContent = "SPIN THE WHEEL";
-
-resultNumber.textContent =
-String(selectedNumber).padStart(2, "0");
-
-<!-- SPIN THE TRUTH: 60 CARDS -->
-<section id="truthCards" class="truth-cards">
-<h2>SPIN THE TRUTH</h2>
-<p>LIFE. LOVE. HUMAN BEHAVIOR.</p>
-
-<div id="numberBoard" class="number-board"></div>
-
-<div id="truthCard" class="truth-card" hidden>
-<span id="cardNumber"></span>
-<h3 id="cardCategory"></h3>
-<h2 id="cardQuestion"></h2>
-
-<h4>THE TRUTH</h4>
-<p id="cardTruth"></p>
-
-<h4>REAL TALK WITH FATIMA</h4>
-<p id="cardTalk"></p>
-
-<button onclick="backToNumbers()">
-BACK TO NUMBERS
-</button>
-</div>
-</section>
+/* =====================================
+ORIGINAL 60 CONVERSATION CARDS
+===================================== */
 
 const truthData = [
+
 {c:"LIFE",q:"Are you genuinely happy, or just pretending?",t:"Happiness is not the absence of problems. Sometimes people hide their struggles behind a smile.",r:"You don't have to pretend to be okay just to make other people comfortable."},
 {c:"LIFE",q:"What lesson did life teach you the hard way?",t:"Some lessons only become clear after difficult experiences.",r:"Your painful experiences can become your greatest source of wisdom."},
 {c:"LIFE",q:"Are you living your dream or someone else's expectations?",t:"Social pressure can make people follow paths they never truly wanted.",r:"Your life should reflect your values, not everyone else's expectations."},
@@ -988,73 +864,149 @@ const truthData = [
 {c:"HEALING",q:"Can you outgrow people you once loved?",t:"People change, and relationships may no longer fit their values or direction.",r:"Growth sometimes means accepting that paths can separate."},
 {c:"HEALING",q:"Is starting over a sign of failure?",t:"Changing direction can reflect learning and courage, not defeat.",r:"You are allowed to begin again."},
 {c:"HEALING",q:"What would you tell the version of yourself who was hurting?",t:"Reflection can help you recognize your resilience and growth.",r:"Give your past self the compassion you needed back then."}
+
 ];
 
-const board = document.getElementById("numberBoard");
 
-truthData.forEach((card, index) => {
-const btn = document.createElement("button");
-btn.textContent = index + 1;
-btn.onclick = () => showTruthCard(index);
-board.appendChild(btn);
-});
+/* =====================================
+SHOW SELECTED CARD
+===================================== */
 
 function showTruthCard(index) {
+
 const card = truthData[index];
 
-document.getElementById("numberBoard").hidden = true;
-document.getElementById("truthCard").hidden = false;
+if (!card) return;
 
-document.getElementById("cardNumber").textContent =
-"CARD #" + (index + 1);
+document.getElementById("truthCategory").textContent = card.c;
 
-document.getElementById("cardCategory").textContent = card.c;
-document.getElementById("cardQuestion").textContent = card.q;
-document.getElementById("cardTruth").textContent = card.t;
-document.getElementById("cardTalk").textContent = card.r;
+document.getElementById("truthNumber").textContent =
+"CARD " + String(index + 1).padStart(2, "0") + " / 60";
 
-document.getElementById("truthCard").scrollIntoView({
+document.getElementById("truthQuestion").textContent = card.q;
+document.getElementById("truthExplanation").textContent = card.t;
+document.getElementById("truthTalkingPoint").textContent = card.r;
+
+truthCards.style.display = "block";
+
+truthCards.scrollIntoView({
 behavior: "smooth",
-block: "start"
+block: "center"
 });
 }
 
-function backToNumbers() {
-document.getElementById("truthCard").hidden = true;
-document.getElementById("numberBoard").hidden = false;
-}
-  
-// Show the selected number
-resultMessage.textContent =
-"Number " + String(selectedNumber).padStart(2, "0") +
-" has been selected. Your conversation starts now.";
 
-resultBox.style.display = "block";
+/* BACK TO RESULT */
+
+function backToResult() {
+
+truthCards.style.display = "none";
 
 resultBox.scrollIntoView({
 behavior: "smooth",
 block: "center"
 });
+}
 
-// Open the matching card
-if (typeof showTruthCard === "function") {
+
+/* =====================================
+SPIN LOGIC
+===================================== */
+
+function spinWheel() {
+
+if (spinning) return;
+
+spinning = true;
+
+spinButton.disabled = true;
+spinButton.textContent = "SPINNING...";
+
+resultBox.style.display = "none";
+truthCards.style.display = "none";
+
+const index = Math.floor(Math.random() * TOTAL_NUMBERS);
+
+selectedNumber = index + 1;
+
+/* Align selected number with top pointer */
+
+const selectedOffset = (index + 0.5) * SLICE;
+
+const targetRotation = (
+TAU - (selectedOffset % TAU)
+) % TAU;
+
+const currentNormalized =
+((currentRotation % TAU) + TAU) % TAU;
+
+const adjustment = (
+targetRotation - currentNormalized + TAU
+) % TAU;
+
+const extraTurns = 8 + Math.floor(Math.random() * 4);
+
+const finalRotation =
+currentRotation + extraTurns * TAU + adjustment;
+
+currentRotation = finalRotation;
+
+canvas.style.transform = `rotate(${finalRotation}rad)`;
+
+canvas.addEventListener("transitionend", finishSpin, {
+once: true
+});
+}
+
+
+/* =====================================
+WHEN WHEEL STOPS
+===================================== */
+
+function finishSpin() {
+
+spinning = false;
+
+spinButton.disabled = false;
+spinButton.textContent = "SPIN THE WHEEL";
+
+const formattedNumber = String(selectedNumber).padStart(2, "0");
+
+resultNumber.textContent = formattedNumber;
+
+resultMessage.textContent =
+"Number " + formattedNumber +
+" has been selected. Your conversation starts now.";
+
+resultBox.style.display = "block";
+
+/* Automatically display matching card */
+
 showTruthCard(selectedNumber - 1);
 }
 
-});
-}
+
+/* BUTTON EVENTS */
 
 spinButton.addEventListener("click", spinWheel);
 spinAgain.addEventListener("click", spinWheel);
 
-/* FACEBOOK SHARE */
+
+/* =====================================
+FACEBOOK SHARE
+===================================== */
 
 shareResult.addEventListener("click", function() {
+
+if (!selectedNumber) {
+alert("Spin the wheel first!");
+return;
+}
 
 const pageUrl = window.location.href;
 
 const message =
-"I spin the REAL TALK wheel and got Card #" +
+"I spun the REAL TALK wheel and got Card #" +
 String(selectedNumber).padStart(2, "0") +
 "! Try SPIN THE TRUTH and discover your conversation.";
 
@@ -1071,22 +1023,29 @@ facebookUrl,
 );
 });
 
-/* BUY BUTTON PLACEHOLDER CHECK */
+
+/* =====================================
+BUY BUTTON PLACEHOLDER CHECK
+===================================== */
 
 document.getElementById("buyButton").addEventListener(
 "click",
 function(event) {
 
 if (this.href.includes("YOUR_PAGE_USERNAME")) {
+
 event.preventDefault();
+
 alert(
 "Please add your REAL TALK Facebook Page username " +
 "to activate the order button."
 );
 }
 
+}
+);
+
 </script>
 
 </body>
 </html>
-
