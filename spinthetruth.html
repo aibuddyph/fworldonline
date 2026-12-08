@@ -282,6 +282,110 @@ background: #0866FF;
 border-color: #0866FF;
 }
 
+  /* SPIN THE TRUTH - 60 CARD DESIGN */
+
+.truth-cards {
+width: 100%;
+max-width: 650px;
+margin: 30px auto;
+padding: 15px;
+box-sizing: border-box;
+}
+
+.truth-card {
+background: #111;
+color: #fff;
+border: 2px solid #d71920;
+border-radius: 16px;
+overflow: hidden;
+box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+}
+
+.truth-card-top {
+background: #d71920;
+color: #fff;
+padding: 16px 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 1.5px;
+}
+
+.truth-card-content {
+padding: 30px 25px;
+}
+
+.truth-label {
+color: #ff343b;
+font-size: 11px;
+font-weight: 800;
+letter-spacing: 2px;
+margin-bottom: 12px;
+}
+
+.truth-card-content h2 {
+color: #fff;
+font-size: clamp(23px, 5vw, 34px);
+line-height: 1.3;
+margin: 0 0 22px;
+}
+
+.truth-card-content p:not(.truth-label) {
+color: #e8e8e8;
+font-size: 16px;
+line-height: 1.8;
+}
+
+.truth-divider {
+height: 1px;
+background: #444;
+margin: 25px 0;
+}
+
+.truth-host-guide {
+background: #202020;
+border-left: 4px solid #d71920;
+padding: 18px;
+margin-top: 25px;
+border-radius: 5px;
+}
+
+.truth-back-button {
+display: block;
+width: calc(100% - 40px);
+margin: 0 20px 22px;
+padding: 15px;
+background: #d71920;
+color: #fff;
+border: none;
+border-radius: 7px;
+font-weight: 800;
+letter-spacing: 1px;
+cursor: pointer;
+}
+
+.truth-back-button:hover {
+background: #fff;
+color: #111;
+}
+
+@media (max-width: 480px) {
+.truth-cards {
+padding: 10px;
+}
+
+.truth-card-content {
+padding: 24px 18px;
+}
+
+.truth-card-content p:not(.truth-label) {
+font-size: 15px;
+}
+}
+
 /* PRODUCT PROMOTION */
 
 .conversation-buy {
@@ -419,6 +523,9 @@ font-size: 13px;
 
 <body>
 
+
+
+
 <header class="rt-header">
 <div class="rt-brand">
 <span>REAL TALK</span> <em>with</em> FATIMA
@@ -452,6 +559,41 @@ SPIN THE WHEEL
 <p class="spin-instruction">
 60 NUMBERS. ONE CONVERSATION. LET'S FIND YOURS.
 </p>
+
+<!-- SPIN THE TRUTH - CARD DISPLAY -->
+<section id="truthCards" class="truth-cards" style="display:none;">
+
+<div class="truth-card">
+
+<div class="truth-card-top">
+<span id="truthCategory">REAL TALK</span>
+<span id="truthNumber">CARD 01 / 60</span>
+</div>
+
+<div class="truth-card-content">
+<p class="truth-label">THE QUESTION</p>
+<h2 id="truthQuestion"></h2>
+
+<div class="truth-divider"></div>
+
+<p class="truth-label">THE TRUTH</p>
+<p id="truthExplanation"></p>
+
+<div class="truth-host-guide">
+<p class="truth-label">HOST TALKING POINT</p>
+<p id="truthTalkingPoint"></p>
+</div>
+</div>
+
+<button type="button" onclick="backToNumbers()"
+class="truth-back-button">
+BACK TO NUMBERS
+</button>
+
+</div>
+</section>
+
+
 
 <div class="result-box" id="resultBox">
 
@@ -708,17 +850,206 @@ spinButton.textContent = "SPIN THE WHEEL";
 resultNumber.textContent =
 String(selectedNumber).padStart(2, "0");
 
-// This is a teaser only, not the complete paid card content.
+<!-- SPIN THE TRUTH: 60 CARDS -->
+<section id="truthCards" class="truth-cards">
+<h2>SPIN THE TRUTH</h2>
+<p>LIFE. LOVE. HUMAN BEHAVIOR.</p>
+
+<div id="numberBoard" class="number-board"></div>
+
+<div id="truthCard" class="truth-card" hidden>
+<span id="cardNumber"></span>
+<h3 id="cardCategory"></h3>
+<h2 id="cardQuestion"></h2>
+
+<h4>THE TRUTH</h4>
+<p id="cardTruth"></p>
+
+<h4>REAL TALK WITH FATIMA</h4>
+<p id="cardTalk"></p>
+
+<button onclick="backToNumbers()">
+BACK TO NUMBERS
+</button>
+</div>
+</section>
+
+<style>
+.truth-cards {
+background: #111;
+color: white;
+padding: 35px 15px;
+text-align: center;
+font-family: Arial, sans-serif;
+}
+.truth-cards h2 { color: #fff; }
+.truth-cards > p { color: #e94b50; letter-spacing: 3px; }
+
+.number-board {
+display: grid;
+grid-template-columns: repeat(6, 1fr);
+gap: 9px;
+max-width: 650px;
+margin: 25px auto;
+}
+.number-board button {
+background: #292929;
+color: white;
+border: 1px solid #e94b50;
+padding: 15px 5px;
+border-radius: 8px;
+font-size: 17px;
+font-weight: bold;
+cursor: pointer;
+}
+.number-board button:hover {
+background: #e94b50;
+}
+.truth-card {
+max-width: 650px;
+margin: 25px auto;
+padding: 30px 20px;
+background: #202020;
+border: 1px solid #e94b50;
+border-radius: 14px;
+}
+.truth-card h2 { color: #ff5555; }
+.truth-card h4 { color: #ff5555; margin-top: 25px; }
+.truth-card p { line-height: 1.7; color: #eee; }
+.truth-card button {
+background: #e94b50;
+color: white;
+padding: 13px 25px;
+border: none;
+border-radius: 7px;
+cursor: pointer;
+margin-top: 20px;
+}
+@media(max-width:480px) {
+.number-board { grid-template-columns: repeat(5, 1fr); }
+}
+</style>
+
+<script>
+const truthData = [
+{c:"LIFE",q:"Are you genuinely happy, or just pretending?",t:"Happiness is not the absence of problems. Sometimes people hide their struggles behind a smile.",r:"You don't have to pretend to be okay just to make other people comfortable."},
+{c:"LIFE",q:"What lesson did life teach you the hard way?",t:"Some lessons only become clear after difficult experiences.",r:"Your painful experiences can become your greatest source of wisdom."},
+{c:"LIFE",q:"Are you living your dream or someone else's expectations?",t:"Social pressure can make people follow paths they never truly wanted.",r:"Your life should reflect your values, not everyone else's expectations."},
+{c:"LIFE",q:"Why do people blame others instead of accepting responsibility?",t:"Blaming others can protect the ego from uncomfortable truths.",r:"Growth begins when we become accountable for our own actions."},
+{c:"LIFE",q:"Can success exist without inner peace?",t:"External achievements do not automatically create emotional fulfillment.",r:"Success means little if you lose yourself along the way."},
+{c:"LIFE",q:"What is harder: starting over or staying unhappy?",t:"Familiar situations can feel safer even when they cause unhappiness.",r:"Sometimes the bravest decision is choosing a new beginning."},
+{c:"LIFE",q:"Have you ever lost yourself trying to please others?",t:"Constant approval-seeking can weaken personal boundaries.",r:"You are allowed to disappoint others without betraying yourself."},
+{c:"LIFE",q:"Does money define a person's value?",t:"Money measures financial resources, not character or human worth.",r:"Never confuse someone's wealth with their integrity."},
+{c:"LIFE",q:"Would you choose peace over being right?",t:"Not every disagreement deserves your energy.",r:"Emotional maturity means knowing which battles are worth fighting."},
+{c:"LIFE",q:"Are you afraid of failure or judgment?",t:"Fear of criticism can prevent people from taking meaningful risks.",r:"Do not let other people's opinions write your life story."},
+
+{c:"SELF-WORTH",q:"Why do people settle for less than they deserve?",t:"Fear of loneliness and low self-esteem can influence relationship choices.",r:"Know your worth, but remember that healthy standards also require self-awareness."},
+{c:"SELF-WORTH",q:"Is being needed the same as being valued?",t:"Someone may depend on what you provide without appreciating who you are.",r:"You deserve relationships where your presence matters, not just your usefulness."},
+{c:"SELF-WORTH",q:"Can you love others without loving yourself?",t:"Self-awareness and self-respect influence how we form relationships.",r:"Learning to care for yourself is part of building healthier connections."},
+{c:"SELF-WORTH",q:"Why is setting boundaries difficult?",t:"People may fear rejection, conflict, or disappointing others.",r:"Boundaries are not punishment. They communicate what you can accept."},
+{c:"SELF-WORTH",q:"Do you confuse attention with appreciation?",t:"Attention can be temporary, while genuine appreciation involves consistent respect.",r:"Look beyond words. Pay attention to consistent behavior."},
+{c:"SELF-WORTH",q:"Are you your own worst critic?",t:"Negative self-talk can affect confidence and decision-making.",r:"Talk to yourself with the same compassion you offer others."},
+{c:"SELF-WORTH",q:"Why do we compare our lives with others?",t:"Social comparison can make us overlook our own progress.",r:"You are living your own timeline. Stop measuring it against someone else's."},
+{c:"SELF-WORTH",q:"Can being too available make people take you for granted?",t:"One-sided relationships can develop when effort and appreciation are unequal.",r:"Be generous, but don't abandon your own needs."},
+{c:"SELF-WORTH",q:"When does kindness become self-neglect?",t:"Kindness becomes unhealthy when you consistently ignore your well-being.",r:"You can be kind without sacrificing your dignity."},
+{c:"SELF-WORTH",q:"Do you know when to walk away?",t:"Recognizing repeated harmful patterns requires honesty and courage.",r:"Walking away can be an act of self-respect."},
+
+{c:"HUMAN BEHAVIOR",q:"Is silence maturity or emotional punishment?",t:"Silence can be healthy reflection or a way to avoid or control communication.",r:"Healthy space should come with honest communication."},
+{c:"HUMAN BEHAVIOR",q:"Can a good person have toxic behaviors?",t:"Good intentions do not erase harmful patterns or their impact.",r:"Accountability matters more than simply claiming to be a good person."},
+{c:"HUMAN BEHAVIOR",q:"Why do some people manipulate instead of communicate?",t:"Manipulation can be used to gain control or avoid accountability.",r:"Healthy relationships require honesty, not mind games."},
+{c:"HUMAN BEHAVIOR",q:"Is apologizing without changing meaningful?",t:"An apology recognizes harm, but lasting accountability requires changed behavior.",r:"Look for consistent improvement, not repeated promises."},
+{c:"HUMAN BEHAVIOR",q:"Can insecurity turn into controlling behavior?",t:"Unmanaged insecurity may lead to jealousy, monitoring, and possessiveness.",r:"Your insecurity is yours to address. It is not permission to control someone."},
+{c:"HUMAN BEHAVIOR",q:"Why do people play the victim after hurting others?",t:"Defensiveness can shift attention away from personal responsibility.",r:"Being hurt does not give anyone permission to hurt others."},
+{c:"HUMAN BEHAVIOR",q:"Is honesty always easy to accept?",t:"Truth can challenge our beliefs, expectations, and self-image.",r:"Listen to understand, but remember that honesty should not be used as cruelty."},
+{c:"HUMAN BEHAVIOR",q:"Can jealousy become emotional abuse?",t:"Jealousy becomes harmful when expressed through intimidation, control, or isolation.",r:"Love does not require surveillance or ownership."},
+{c:"HUMAN BEHAVIOR",q:"Why do people repeat the same mistakes?",t:"Unexamined habits and unresolved patterns can influence repeated choices.",r:"Awareness is the beginning. Consistent action creates change."},
+{c:"HUMAN BEHAVIOR",q:"Can someone be emotionally mature but still make mistakes?",t:"Emotional maturity does not mean perfection. It means recognizing and addressing mistakes.",r:"Maturity is reflected in how you respond when you are wrong."},
+
+{c:"LOVE & RELATIONSHIPS",q:"Is love enough without respect?",t:"Love alone cannot sustain a healthy relationship without mutual respect.",r:"Love should make room for dignity, trust, and consideration."},
+{c:"LOVE & RELATIONSHIPS",q:"Can you love someone and still walk away?",t:"Love does not always mean a relationship is healthy or sustainable.",r:"Sometimes caring for someone and protecting yourself require separate decisions."},
+{c:"LOVE & RELATIONSHIPS",q:"What hurts more: cheating or lying?",t:"Both can damage trust, but their impact differs for every person.",r:"Honesty and accountability are essential when trust has been broken."},
+{c:"LOVE & RELATIONSHIPS",q:"Is consistency more important than romantic gestures?",t:"Grand gestures can be meaningful, but everyday behavior builds reliability.",r:"Choose consistent care over occasional performances."},
+{c:"LOVE & RELATIONSHIPS",q:"Can a relationship survive without communication?",t:"Poor communication can create misunderstandings and emotional distance.",r:"Talk openly, listen carefully, and make room for difficult conversations."},
+{c:"LOVE & RELATIONSHIPS",q:"Is forgiveness the same as reconciliation?",t:"Forgiveness is personal. Reconciliation requires mutual willingness and rebuilt trust.",r:"You can forgive someone without giving them access to your life again."},
+{c:"LOVE & RELATIONSHIPS",q:"Would you choose chemistry or emotional security?",t:"Attraction can create excitement, while emotional safety supports stability.",r:"A healthy relationship deserves both connection and respect."},
+{c:"LOVE & RELATIONSHIPS",q:"Can distance destroy genuine love?",t:"Distance creates challenges, but commitment and communication influence how couples manage them.",r:"Love needs effort, not just promises."},
+{c:"LOVE & RELATIONSHIPS",q:"Is staying together always a sign of commitment?",t:"Duration alone does not prove relationship health.",r:"A lasting relationship should also be a respectful one."},
+{c:"LOVE & RELATIONSHIPS",q:"Can you rebuild trust after betrayal?",t:"Trust may be rebuilt through honesty, accountability, time, and consistent behavior.",r:"Rebuilding trust requires effort from the person who broke it."},
+
+{c:"RED FLAGS",q:"Is ghosting emotional avoidance?",t:"Ghosting can reflect conflict avoidance, though circumstances vary.",r:"Clear communication is generally kinder than disappearing without explanation."},
+{c:"RED FLAGS",q:"What is the difference between gaslighting and disagreement?",t:"Disagreement involves different views. Gaslighting involves patterns that undermine someone's confidence in their perception of reality.",r:"You can disagree without making someone question their sanity."},
+{c:"RED FLAGS",q:"Why do people ignore red flags when in love?",t:"Emotional attachment, hope, and fear of loss can cloud judgment.",r:"Notice patterns, not just potential."},
+{c:"RED FLAGS",q:"Is silent treatment a healthy way to resolve conflict?",t:"Taking space can help regulate emotions, but using silence to punish can be harmful.",r:"Ask for space respectfully and return to the conversation."},
+{c:"RED FLAGS",q:"Is controlling who your partner sees a sign of love?",t:"Isolation and control are warning signs, not proof of affection.",r:"Love respects independence and healthy friendships."},
+{c:"RED FLAGS",q:"Can constant criticism destroy confidence?",t:"Repeated humiliation and belittling can damage self-esteem.",r:"Constructive feedback should never require disrespect."},
+{c:"RED FLAGS",q:"Is love bombing always genuine affection?",t:"Intense early attention can be sincere or sometimes used to create pressure and dependence.",r:"Let trust develop over time. Watch consistency and respect for boundaries."},
+{c:"RED FLAGS",q:"Should you accept repeated broken promises?",t:"Repeated promises without action can indicate an ongoing pattern.",r:"Accountability is demonstrated through behavior."},
+{c:"RED FLAGS",q:"Can emotional manipulation happen without shouting?",t:"Manipulation can happen quietly through guilt, blame, fear, or denial.",r:"Abuse is not always loud. Pay attention to patterns and impact."},
+{c:"RED FLAGS",q:"Is being possessive romantic?",t:"Possessiveness can become controlling when it restricts another person's freedom.",r:"You can be committed without treating someone as property."},
+
+{c:"HEALING",q:"Does healing require an apology?",t:"An apology can help, but healing does not have to depend on another person's actions.",r:"You deserve peace even when someone never takes responsibility."},
+{c:"HEALING",q:"Can you forgive without forgetting?",t:"Forgiveness does not erase memory or remove the need for boundaries.",r:"Remember the lesson without allowing the pain to control your future."},
+{c:"HEALING",q:"How do you know you have truly moved on?",t:"Moving on often means the past no longer controls your choices and well-being.",r:"Healing is progress, not a competition."},
+{c:"HEALING",q:"Can being alone help you grow?",t:"Time alone can create room for reflection and self-discovery.",r:"Learn to enjoy your own company without closing yourself off from connection."},
+{c:"HEALING",q:"Why is letting go so difficult?",t:"People may grieve memories, expectations, and imagined futures.",r:"You can miss someone and still know that leaving was right."},
+{c:"HEALING",q:"Can you rebuild yourself after losing everything?",t:"People can find new direction through support, reflection, and gradual action.",r:"Your worst chapter does not have to define your entire story."},
+{c:"HEALING",q:"Does closure always come from another person?",t:"Sometimes answers never arrive, and acceptance becomes part of healing.",r:"You can create closure through your own decisions."},
+{c:"HEALING",q:"Can you outgrow people you once loved?",t:"People change, and relationships may no longer fit their values or direction.",r:"Growth sometimes means accepting that paths can separate."},
+{c:"HEALING",q:"Is starting over a sign of failure?",t:"Changing direction can reflect learning and courage, not defeat.",r:"You are allowed to begin again."},
+{c:"HEALING",q:"What would you tell the version of yourself who was hurting?",t:"Reflection can help you recognize your resilience and growth.",r:"Give your past self the compassion you needed back then."}
+];
+
+const board = document.getElementById("numberBoard");
+
+truthData.forEach((card, index) => {
+const btn = document.createElement("button");
+btn.textContent = index + 1;
+btn.onclick = () => showTruthCard(index);
+board.appendChild(btn);
+});
+
+function showTruthCard(index) {
+const card = truthData[index];
+
+document.getElementById("numberBoard").hidden = true;
+document.getElementById("truthCard").hidden = false;
+
+document.getElementById("cardNumber").textContent =
+"CARD #" + (index + 1);
+
+document.getElementById("cardCategory").textContent = card.c;
+document.getElementById("cardQuestion").textContent = card.q;
+document.getElementById("cardTruth").textContent = card.t;
+document.getElementById("cardTalk").textContent = card.r;
+
+document.getElementById("truthCard").scrollIntoView({
+behavior: "smooth",
+block: "start"
+});
+}
+
+function backToNumbers() {
+document.getElementById("truthCard").hidden = true;
+document.getElementById("numberBoard").hidden = false;
+}
+  
+// Show the selected number
 resultMessage.textContent =
 "Number " + String(selectedNumber).padStart(2, "0") +
-" has been selected. Every conversation can open a new perspective. " +
-"Discover the complete Conversation Collection to explore all 60 original cards.";
+" has been selected. Your conversation starts now.";
 
 resultBox.style.display = "block";
 
 resultBox.scrollIntoView({
 behavior: "smooth",
 block: "center"
+});
+
+// Open the matching card
+if (typeof showTruthCard === "function") {
+showTruthCard(selectedNumber - 1);
+}
+
 });
 }
 
@@ -765,6 +1096,7 @@ alert(
 
 }
 );
+
 
 </script>
 
