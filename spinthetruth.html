@@ -385,6 +385,59 @@ padding: 24px 18px;
 font-size: 15px;
 }
 
+.truth-cards {
+background: #111;
+color: white;
+padding: 35px 15px;
+text-align: center;
+font-family: Arial, sans-serif;
+}
+.truth-cards h2 { color: #fff; }
+.truth-cards > p { color: #e94b50; letter-spacing: 3px; }
+
+.number-board {
+display: grid;
+grid-template-columns: repeat(6, 1fr);
+gap: 9px;
+max-width: 650px;
+margin: 25px auto;
+}
+.number-board button {
+background: #292929;
+color: white;
+border: 1px solid #e94b50;
+padding: 15px 5px;
+border-radius: 8px;
+font-size: 17px;
+font-weight: bold;
+cursor: pointer;
+}
+.number-board button:hover {
+background: #e94b50;
+}
+.truth-card {
+max-width: 650px;
+margin: 25px auto;
+padding: 30px 20px;
+background: #202020;
+border: 1px solid #e94b50;
+border-radius: 14px;
+}
+.truth-card h2 { color: #ff5555; }
+.truth-card h4 { color: #ff5555; margin-top: 25px; }
+.truth-card p { line-height: 1.7; color: #eee; }
+.truth-card button {
+background: #e94b50;
+color: white;
+padding: 13px 25px;
+border: none;
+border-radius: 7px;
+cursor: pointer;
+margin-top: 20px;
+}
+@media(max-width:480px) {
+.number-board { grid-template-columns: repeat(5, 1fr); }
+}
 
 /* PRODUCT PROMOTION */
 
@@ -584,7 +637,7 @@ SHARE ON FACEBOOK
 </button>
 </div>
 
-</div> 
+<!-- END OF EXISTING SPIN THE TRUTH SECTION -->
 </section>
 
 <!-- SPIN THE TRUTH - CARD DISPLAY -->
@@ -869,63 +922,6 @@ BACK TO NUMBERS
 </div>
 </section>
 
-<style>
-.truth-cards {
-background: #111;
-color: white;
-padding: 35px 15px;
-text-align: center;
-font-family: Arial, sans-serif;
-}
-.truth-cards h2 { color: #fff; }
-.truth-cards > p { color: #e94b50; letter-spacing: 3px; }
-
-.number-board {
-display: grid;
-grid-template-columns: repeat(6, 1fr);
-gap: 9px;
-max-width: 650px;
-margin: 25px auto;
-}
-.number-board button {
-background: #292929;
-color: white;
-border: 1px solid #e94b50;
-padding: 15px 5px;
-border-radius: 8px;
-font-size: 17px;
-font-weight: bold;
-cursor: pointer;
-}
-.number-board button:hover {
-background: #e94b50;
-}
-.truth-card {
-max-width: 650px;
-margin: 25px auto;
-padding: 30px 20px;
-background: #202020;
-border: 1px solid #e94b50;
-border-radius: 14px;
-}
-.truth-card h2 { color: #ff5555; }
-.truth-card h4 { color: #ff5555; margin-top: 25px; }
-.truth-card p { line-height: 1.7; color: #eee; }
-.truth-card button {
-background: #e94b50;
-color: white;
-padding: 13px 25px;
-border: none;
-border-radius: 7px;
-cursor: pointer;
-margin-top: 20px;
-}
-@media(max-width:480px) {
-.number-board { grid-template-columns: repeat(5, 1fr); }
-}
-</style>
-
-<script>
 const truthData = [
 {c:"LIFE",q:"Are you genuinely happy, or just pretending?",t:"Happiness is not the absence of problems. Sometimes people hide their struggles behind a smile.",r:"You don't have to pretend to be okay just to make other people comfortable."},
 {c:"LIFE",q:"What lesson did life teach you the hard way?",t:"Some lessons only become clear after difficult experiences.",r:"Your painful experiences can become your greatest source of wisdom."},
