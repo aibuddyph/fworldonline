@@ -1,1 +1,1684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FWORLD Online Solution | Creative Media & Website Development</title>
+
+<meta name="description" content="FWORLD Online Solution offers YouTube video production, Facebook creative content, AI video production and professional website creation. Your behind-the-scenes creative partner in the Philippines.">
+
+<meta name="keywords" content="YouTube video editing Philippines, Facebook content creation, website development Philippines, landing page design, business website, AI video production, FWORLD Online Solution">
+
+<meta name="author" content="FWORLD Online">
+<meta name="theme-color" content="#080808">
+
+<meta property="og:title" content="FWORLD Online Solution | Your Story. Our Creativity.">
+<meta property="og:description" content="Your behind-the-scenes creative partner for video production, social media content and website creation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.fworld.online/fworldsolution.html">
+
+<style>
+:root {
+--black: #080808;
+--black-soft: #111111;
+--white: #ffffff;
+--gold: #D4AF37;
+--champagne: #F4E8C8;
+--gray: #aaaaaa;
+--border: rgba(212,175,55,.28);
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: var(--white);
+color: #171717;
+line-height: 1.65;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+a, button {
+-webkit-tap-highlight-color: transparent;
+}
+
+.container {
+width: min(1120px, 90%);
+margin: auto;
+}
+
+.gold {
+color: var(--gold);
+}
+
+.section {
+padding: 85px 0;
+}
+
+.section-dark {
+background: var(--black);
+color: var(--white);
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 48px;
+}
+
+.section-heading .eyebrow {
+color: #a78320;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 3px;
+text-transform: uppercase;
+}
+
+.section-dark .section-heading .eyebrow {
+color: var(--gold);
+}
+
+.section-heading h2 {
+font-family: Georgia, serif;
+font-size: clamp(30px, 5vw, 43px);
+line-height: 1.2;
+margin: 12px 0;
+}
+
+.section-heading p {
+max-width: 680px;
+margin: auto;
+color: #777;
+}
+
+.section-dark .section-heading p {
+color: #bbbbbb;
+}
+
+/* HEADER */
+
+header {
+background: var(--black);
+color: var(--white);
+border-bottom: 1px solid var(--border);
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.navbar {
+min-height: 76px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+}
+
+.logo {
+font-family: Georgia, serif;
+font-size: 23px;
+font-weight: bold;
+letter-spacing: 1px;
+white-space: nowrap;
+}
+
+.logo span {
+color: var(--gold);
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 23px;
+font-size: 13px;
+}
+
+.nav-links a {
+color: #eeeeee;
+transition: .25s;
+}
+
+.nav-links a:hover {
+color: var(--gold);
+}
+
+.nav-contact {
+border: 1px solid var(--gold);
+color: var(--gold) !important;
+padding: 9px 16px;
+border-radius: 3px;
+}
+
+/* HERO */
+
+.hero {
+background:
+radial-gradient(ellipse at 75% 35%, rgba(212,175,55,.13), transparent 45%),
+linear-gradient(135deg, #080808, #151515 65%, #080808);
+color: white;
+padding: 110px 0 105px;
+text-align: center;
+}
+
+.hero-content {
+max-width: 850px;
+margin: auto;
+}
+
+.hero-label {
+color: var(--gold);
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 4px;
+text-transform: uppercase;
+margin-bottom: 23px;
+}
+
+.hero h1 {
+font-family: Georgia, serif;
+font-size: clamp(42px, 8vw, 76px);
+line-height: 1.08;
+margin-bottom: 20px;
+}
+
+.hero h1 span {
+color: var(--gold);
+}
+
+.hero p {
+max-width: 690px;
+margin: 0 auto 30px;
+color: #d0d0d0;
+font-size: 17px;
+}
+
+.hero-note {
+color: var(--champagne);
+font-family: Georgia, serif;
+font-style: italic;
+font-size: 19px;
+margin: 25px 0 32px;
+}
+
+.btn {
+display: inline-block;
+padding: 14px 25px;
+border: 1px solid var(--gold);
+background: var(--gold);
+color: var(--black);
+font-weight: bold;
+font-size: 13px;
+letter-spacing: .5px;
+border-radius: 3px;
+transition: .25s;
+cursor: pointer;
+}
+
+.btn:hover {
+background: transparent;
+color: var(--gold);
+}
+
+.btn-outline {
+background: transparent;
+color: var(--gold);
+margin-left: 10px;
+}
+
+.btn-outline:hover {
+background: var(--gold);
+color: var(--black);
+}
+
+/* ABOUT */
+
+.intro-grid {
+display: grid;
+grid-template-columns: 1.1fr .9fr;
+gap: 55px;
+align-items: center;
+}
+
+.intro-copy h2 {
+font-family: Georgia, serif;
+font-size: 38px;
+line-height: 1.2;
+margin-bottom: 20px;
+}
+
+.intro-copy p {
+color: #666;
+margin-bottom: 15px;
+}
+
+.intro-visual {
+background: var(--black);
+color: white;
+padding: 42px 35px;
+border: 1px solid var(--gold);
+text-align: center;
+}
+
+.intro-visual .big-quote {
+font-family: Georgia, serif;
+font-size: 34px;
+line-height: 1.35;
+}
+
+.intro-visual .small-quote {
+color: var(--gold);
+letter-spacing: 2px;
+font-size: 11px;
+margin-top: 22px;
+}
+
+/* MARKET */
+
+.market-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 17px;
+}
+
+.market-card {
+border: 1px solid #e7e7e7;
+padding: 25px 20px;
+border-radius: 5px;
+background: white;
+}
+
+.market-card .number {
+color: #b18b25;
+font-family: Georgia, serif;
+font-size: 30px;
+margin-bottom: 10px;
+}
+
+.market-card h3 {
+font-family: Georgia, serif;
+font-size: 18px;
+margin-bottom: 8px;
+}
+
+.market-card p {
+font-size: 13px;
+color: #777;
+}
+
+/* SERVICES */
+
+.services-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.service-card {
+background: #151515;
+border: 1px solid #333;
+padding: 30px 25px;
+border-radius: 5px;
+transition: .25s;
+}
+
+.service-card:hover {
+border-color: var(--gold);
+transform: translateY(-4px);
+}
+
+.service-number {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 2px;
+margin-bottom: 15px;
+}
+
+.service-card h3 {
+font-family: Georgia, serif;
+font-size: 21px;
+margin-bottom: 12px;
+}
+
+.service-card p {
+color: #bdbdbd;
+font-size: 14px;
+}
+
+/* PACKAGE SECTIONS */
+
+.packages-intro {
+text-align: center;
+max-width: 760px;
+margin: -20px auto 40px;
+color: #666;
+}
+
+.package-group-title {
+font-family: Georgia, serif;
+font-size: 29px;
+margin: 55px 0 22px;
+text-align: center;
+}
+
+.package-group-title span {
+color: #a78320;
+}
+
+.package-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 18px;
+}
+
+.package-card {
+border: 1px solid #dedede;
+border-radius: 6px;
+padding: 30px 24px;
+background: white;
+display: flex;
+flex-direction: column;
+}
+
+.package-card.featured {
+border: 2px solid var(--gold);
+box-shadow: 0 8px 30px rgba(0,0,0,.07);
+}
+
+.package-tag {
+display: inline-block;
+color: #8b6a12;
+background: var(--champagne);
+font-size: 10px;
+font-weight: bold;
+letter-spacing: 1.5px;
+padding: 6px 10px;
+margin-bottom: 17px;
+align-self: flex-start;
+}
+
+.package-card h3 {
+font-family: Georgia, serif;
+font-size: 23px;
+margin-bottom: 5px;
+}
+
+.package-duration {
+color: #888;
+font-size: 13px;
+}
+
+.package-price {
+font-family: Georgia, serif;
+font-size: 35px;
+font-weight: bold;
+margin: 20px 0 0;
+line-height: 1.2;
+}
+
+.package-price small {
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: normal;
+color: #777;
+}
+
+.package-total {
+font-size: 13px;
+color: #777;
+padding-bottom: 20px;
+border-bottom: 1px solid #e7e7e7;
+margin-top: 8px;
+}
+
+.package-card ul {
+list-style: none;
+padding: 20px 0;
+flex: 1;
+}
+
+.package-card li {
+font-size: 13px;
+color: #555;
+margin-bottom: 10px;
+padding-left: 19px;
+position: relative;
+}
+
+.package-card li::before {
+content: "✓";
+position: absolute;
+left: 0;
+color: #a78320;
+font-weight: bold;
+}
+
+.package-card .btn {
+text-align: center;
+width: 100%;
+}
+
+.package-note {
+font-size: 12px;
+color: #888;
+text-align: center;
+margin-top: 17px;
+}
+
+/* WEBSITE PACKAGES */
+
+.website-intro {
+max-width: 760px;
+margin: -15px auto 35px;
+text-align: center;
+color: #666;
+}
+
+.website-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 22px;
+max-width: 850px;
+margin: auto;
+}
+
+.website-card {
+border: 1px solid #dedede;
+border-radius: 6px;
+padding: 35px 28px;
+background: white;
+display: flex;
+flex-direction: column;
+}
+
+.website-card.featured {
+border: 2px solid var(--gold);
+box-shadow: 0 8px 30px rgba(0,0,0,.07);
+}
+
+.website-card h3 {
+font-family: Georgia, serif;
+font-size: 25px;
+margin-bottom: 5px;
+}
+
+.website-price {
+font-family: Georgia, serif;
+font-size: 42px;
+font-weight: bold;
+color: #a78320;
+margin: 20px 0 0;
+}
+
+.one-time {
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 2px;
+color: #777;
+margin-bottom: 18px;
+}
+
+.website-card ul {
+list-style: none;
+padding: 15px 0 25px;
+flex: 1;
+}
+
+.website-card li {
+font-size: 14px;
+color: #555;
+margin-bottom: 11px;
+padding-left: 20px;
+position: relative;
+}
+
+.website-card li::before {
+content: "✓";
+position: absolute;
+left: 0;
+color: #a78320;
+font-weight: bold;
+}
+
+.website-card .btn {
+text-align: center;
+width: 100%;
+}
+
+.website-conditions {
+max-width: 850px;
+margin: 25px auto 0;
+background: #f8f8f8;
+padding: 25px;
+border-left: 3px solid var(--gold);
+}
+
+.website-conditions h4 {
+font-family: Georgia, serif;
+font-size: 19px;
+margin-bottom: 10px;
+}
+
+.website-conditions ul {
+padding-left: 20px;
+color: #666;
+font-size: 13px;
+}
+
+.website-conditions li {
+margin-bottom: 7px;
+}
+
+/* COMBINED PACKAGE */
+
+.combined-wrap {
+background: var(--black);
+color: white;
+border: 1px solid var(--gold);
+padding: 40px 30px;
+border-radius: 6px;
+margin-top: 65px;
+}
+
+.combined-heading {
+text-align: center;
+margin-bottom: 30px;
+}
+
+.combined-heading .eyebrow {
+color: var(--gold);
+letter-spacing: 3px;
+font-size: 11px;
+font-weight: bold;
+}
+
+.combined-heading h3 {
+font-family: Georgia, serif;
+font-size: 32px;
+margin: 10px 0;
+}
+
+.combined-heading p {
+color: #bbb;
+font-size: 14px;
+}
+
+.combined-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 18px;
+}
+
+.combined-card {
+border: 1px solid #454545;
+padding: 25px 18px;
+text-align: center;
+border-radius: 4px;
+}
+
+.combined-card h4 {
+font-size: 14px;
+color: var(--champagne);
+}
+
+.combined-price {
+font-family: Georgia, serif;
+font-size: 31px;
+color: var(--gold);
+margin: 12px 0 5px;
+}
+
+.combined-card p {
+font-size: 12px;
+color: #aaa;
+}
+
+.discount-note {
+text-align: center;
+color: var(--champagne);
+font-size: 13px;
+margin-top: 25px;
+}
+
+/* FREE TRIAL */
+
+.trial-box {
+background: linear-gradient(135deg, #111, #1d1b14);
+color: white;
+border: 1px solid var(--gold);
+padding: 45px 35px;
+text-align: center;
+border-radius: 5px;
+}
+
+.trial-label {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 3px;
+font-weight: bold;
+}
+
+.trial-box h2 {
+font-family: Georgia, serif;
+font-size: clamp(30px, 5vw, 43px);
+margin: 12px 0;
+}
+
+.trial-box p {
+max-width: 720px;
+margin: 0 auto 15px;
+color: #ccc;
+}
+
+.trial-detail {
+color: var(--champagne);
+font-size: 13px;
+margin: 20px auto 25px;
+}
+
+/* WORKFLOW */
+
+.workflow-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+}
+
+.workflow-step {
+border-top: 2px solid var(--gold);
+padding: 22px 10px 10px;
+}
+
+.workflow-step span {
+font-family: Georgia, serif;
+color: #a78320;
+font-size: 28px;
+}
+
+.workflow-step h3 {
+font-family: Georgia, serif;
+margin: 10px 0;
+font-size: 19px;
+}
+
+.workflow-step p {
+color: #777;
+font-size: 13px;
+}
+
+/* CONFIDENTIALITY */
+
+.confidential-box {
+background: var(--champagne);
+padding: 35px;
+border-left: 4px solid var(--gold);
+max-width: 900px;
+margin: auto;
+}
+
+.confidential-box h3 {
+font-family: Georgia, serif;
+font-size: 25px;
+margin-bottom: 12px;
+}
+
+.confidential-box p {
+color: #555;
+font-size: 14px;
+}
+
+/* SERVICE SCOPE */
+
+.scope-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 25px;
+}
+
+.scope-card {
+padding: 28px;
+border: 1px solid #e2e2e2;
+border-radius: 5px;
+}
+
+.scope-card h3 {
+font-family: Georgia, serif;
+font-size: 22px;
+margin-bottom: 15px;
+}
+
+.scope-card ul {
+list-style: none;
+}
+
+.scope-card li {
+color: #666;
+font-size: 14px;
+margin-bottom: 9px;
+}
+
+.scope-card li::before {
+content: "• ";
+color: #a78320;
+font-weight: bold;
+}
+
+.scope-card.excluded {
+background: #f8f8f8;
+}
+
+/* CONTACT */
+
+.contact-section {
+background:
+radial-gradient(ellipse at center, rgba(212,175,55,.12), transparent 65%),
+#080808;
+color: white;
+text-align: center;
+}
+
+.contact-section h2 {
+font-family: Georgia, serif;
+font-size: clamp(32px, 5vw, 46px);
+margin: 12px 0;
+}
+
+.contact-section p {
+color: #bbb;
+max-width: 650px;
+margin: 0 auto 25px;
+}
+
+.contact-details {
+margin: 25px 0;
+color: #ddd;
+font-size: 14px;
+}
+
+.contact-details strong {
+color: var(--gold);
+}
+
+.contact-details a:hover {
+color: var(--gold);
+}
+
+footer {
+background: #050505;
+color: #888;
+border-top: 1px solid #292929;
+padding: 25px 0;
+text-align: center;
+font-size: 12px;
+}
+
+footer span {
+color: var(--gold);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+.nav-links {
+gap: 13px;
+font-size: 12px;
+}
+
+.intro-grid {
+gap: 30px;
+}
+
+.market-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.services-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.workflow-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 650px) {
+.navbar {
+flex-direction: column;
+justify-content: center;
+padding: 15px 0;
+gap: 12px;
+}
+
+.nav-links {
+width: 100%;
+justify-content: center;
+flex-wrap: wrap;
+gap: 10px 15px;
+}
+
+.nav-contact {
+padding: 5px 10px;
+}
+
+.hero {
+padding: 80px 0;
+}
+
+.hero p {
+font-size: 15px;
+}
+
+.btn {
+padding: 13px 17px;
+font-size: 12px;
+}
+
+.btn-outline {
+margin: 10px 0 0;
+}
+
+.section {
+padding: 65px 0;
+}
+
+.intro-grid,
+.scope-grid,
+.website-grid {
+grid-template-columns: 1fr;
+}
+
+.intro-copy h2 {
+font-size: 32px;
+}
+
+.market-grid,
+.services-grid,
+.package-grid,
+.combined-grid,
+.workflow-grid {
+grid-template-columns: 1fr;
+}
+
+.package-card,
+.website-card {
+padding: 27px 22px;
+}
+
+.combined-wrap {
+padding: 32px 18px;
+}
+
+.combined-heading h3 {
+font-size: 27px;
+}
+
+.trial-box {
+padding: 35px 20px;
+}
+
+.confidential-box {
+padding: 25px 20px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container navbar">
+<a href="index.html" class="logo">FWORLD <span>ONLINE</span></a>
+
+<nav class="nav-links">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#packages">Packages</a>
+<a href="#free-trial">Free Trial</a>
+<a href="#contact" class="nav-contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container hero-content">
+<div class="hero-label">FWORLD ONLINE SOLUTION</div>
+
+<h1>YOUR STORY.<br><span>OUR CREATIVITY.</span></h1>
+
+<p>
+Your behind-the-scenes creative partner in the Philippines.
+We help aspiring creators, travelers, vloggers, and businesses
+transform their footage, ideas, and vision into engaging digital content.
+</p>
+
+<div class="hero-note">
+You take the spotlight. We work behind the scenes.
+</div>
+
+<a href="#packages" class="btn">EXPLORE OUR PACKAGES</a>
+<a href="#contact" class="btn btn-outline">LET'S WORK TOGETHER</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+<div class="container intro-grid">
+
+<div class="intro-copy">
+<div class="gold" style="font-size:12px;font-weight:bold;letter-spacing:3px;">
+YOUR CREATIVE PARTNER
+</div>
+
+<h2>Bring Your Ideas to Life. <span class="gold">Leave the Creative Work to Us.</span></h2>
+
+<p>
+FWORLD Online Solution is a creative digital service designed
+to support individuals, content creators, and small businesses
+who want to build their digital presence.
+</p>
+
+<p>
+From video production and social media creative content
+to professional website development, our goal is to help
+transform your ideas into meaningful digital experiences.
+</p>
+
+<p>
+Whether you're traveling around the Philippines, starting
+a YouTube channel, promoting your business, or building
+your own website, we're here to support your creative journey.
+</p>
+</div>
+
+<div class="intro-visual">
+<div class="big-quote">
+"You explore.<br>
+You experience.<br>
+You create memories."
+</div>
+<div class="small-quote">
+WE HELP TELL YOUR STORY.
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TARGET MARKET -->
+
+<section class="section" style="background:#f8f8f8;">
+<div class="container">
+
+<div class="section-heading">
+<div class="eyebrow">WHO WE WORK WITH</div>
+<h2>Made for the <span class="gold">Modern Creator</span></h2>
+<p>
+We welcome aspiring content creators and small businesses,
+particularly foreigners visiting or living in the Philippines
+who want to start their own digital journey.
+</p>
+</div>
+
+<div class="market-grid">
+
+<div class="market-card">
+<div class="number">01</div>
+<h3>Foreign Travelers</h3>
+<p>
+Visitors documenting Philippine adventures,
+destinations, food, and experiences.
+</p>
+</div>
+
+<div class="market-card">
+<div class="number">02</div>
+<h3>Foreign Residents</h3>
+<p>
+Expats and foreign residents who want to build
+a YouTube channel or digital business presence.
+</p>
+</div>
+
+<div class="market-card">
+<div class="number">03</div>
+<h3>Aspiring Vloggers</h3>
+<p>
+Beginners with footage, stories, and ideas who
+need creative and technical support.
+</p>
+</div>
+
+<div class="market-card">
+<div class="number">04</div>
+<h3>Small Businesses</h3>
+<p>
+Entrepreneurs who need professional video content,
+social media creatives, or a business website.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section section-dark" id="services">
+<div class="container">
+
+<div class="section-heading">
+<div class="eyebrow">WHAT WE DO</div>
+<h2>Our Creative <span class="gold">Services</span></h2>
+<p>
+Three core digital services designed to help creators
+and businesses build their presence.
+</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<div class="service-number">01 / VIDEO</div>
+<h3>YouTube Video Making</h3>
+<p>
+Editing, storytelling, transitions, subtitles,
+thumbnails, and polished long-form vlog videos.
+</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">02 / FACEBOOK</div>
+<h3>Facebook Media Manager</h3>
+<p>
+Creative content planning, captions, graphics,
+short-form video editing, and content organization.
+</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">03 / WEBSITE</div>
+<h3>Website Creation</h3>
+<p>
+Professional landing pages and customized business
+websites designed for mobile and desktop users.
+</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">04 / AI CREATIVE</div>
+<h3>AI Video Production</h3>
+<p>
+AI-assisted video concepts, visual storytelling,
+creative scenes, and customized video projects.
+</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">05 / TRAVEL</div>
+<h3>Travel Vlog Editing</h3>
+<p>
+Transform travel footage into engaging videos
+that capture destinations and memorable experiences.
+</p>
+</div>
+
+<div class="service-card">
+<div class="service-number">06 / CUSTOM</div>
+<h3>Customized Digital Projects</h3>
+<p>
+Creative digital solutions based on your ideas,
+brand, content needs, and project requirements.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PACKAGES -->
+
+<section class="section" id="packages">
+<div class="container">
+
+<div class="section-heading">
+<div class="eyebrow">OUR SERVICE PACKAGES</div>
+<h2>Choose Your <span class="gold">Creative Partnership</span></h2>
+<p>
+Flexible service agreements for creators and businesses
+who want consistent creative support.
+</p>
+</div>
+
+<p class="packages-intro">
+Choose YouTube Video Making, Facebook Media Manager,
+or combine both services for a discounted long-term partnership.
+Website creation is offered separately as a one-time payment.
+All rates are in Philippine pesos (PHP).
+</p>
+
+<!-- YOUTUBE PACKAGES -->
+
+<h3 class="package-group-title">
+YouTube <span>Video Making</span>
+</h3>
+
+<div class="package-grid">
+
+<article class="package-card">
+<div class="package-tag">STARTER PARTNERSHIP</div>
+<h3>3-Month Package</h3>
+<div class="package-duration">Short-term creative support</div>
+
+<div class="package-price">₱15,000 <small>/ month</small></div>
+<div class="package-total">Total contract: ₱45,000</div>
+
+<ul>
+<li>4 edited YouTube videos monthly</li>
+<li>Up to 8–15 minutes per video</li>
+<li>4 short-form clips from the videos</li>
+<li>Basic intro and outro</li>
+<li>Background music and subtitles</li>
+<li>4 custom thumbnails</li>
+<li>Basic title and description suggestions</li>
+<li>Up to 2 revision rounds per video</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%203-month%20YouTube%20Video%20Making%20package.">INQUIRE NOW</a>
+</article>
+
+<article class="package-card featured">
+<div class="package-tag">POPULAR CHOICE</div>
+<h3>6-Month Package</h3>
+<div class="package-duration">Consistent content production</div>
+
+<div class="package-price">₱14,000 <small>/ month</small></div>
+<div class="package-total">Total contract: ₱84,000</div>
+
+<ul>
+<li>4 edited YouTube videos monthly</li>
+<li>Up to 8–15 minutes per video</li>
+<li>4 short-form clips from the videos</li>
+<li>Basic intro and outro</li>
+<li>Background music and subtitles</li>
+<li>4 custom thumbnails</li>
+<li>Basic title and description suggestions</li>
+<li>Up to 2 revision rounds per video</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%206-month%20YouTube%20Video%20Making%20package.">INQUIRE NOW</a>
+</article>
+
+<article class="package-card">
+<div class="package-tag">LONG-TERM PARTNERSHIP</div>
+<h3>12-Month Package</h3>
+<div class="package-duration">Year-round creative support</div>
+
+<div class="package-price">₱13,000 <small>/ month</small></div>
+<div class="package-total">Total contract: ₱156,000</div>
+
+<ul>
+<li>4 edited YouTube videos monthly</li>
+<li>Up to 8–15 minutes per video</li>
+<li>4 short-form clips from the videos</li>
+<li>Basic intro and outro</li>
+<li>Background music and subtitles</li>
+<li>4 custom thumbnails</li>
+<li>Basic title and description suggestions</li>
+<li>Up to 2 revision rounds per video</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%2012-month%20YouTube%20Video%20Making%20package.">INQUIRE NOW</a>
+</article>
+
+</div>
+
+<p class="package-note">
+YouTube packages cover video production and editing.
+Client provides original footage and required materials.
+</p>
+
+<!-- FACEBOOK PACKAGES -->
+
+<h3 class="package-group-title">
+Facebook <span>Media Manager</span>
+</h3>
+
+<div class="package-grid">
+
+<article class="package-card">
+<div class="package-tag">STARTER PARTNERSHIP</div>
+<h3>3-Month Package</h3>
+<div class="package-duration">Creative content support</div>
+
+<div class="package-price">₱12,000 <small>/ month</small></div>
+<div class="package-total">Total contract: ₱36,000</div>
+
+<ul>
+<li>12 Facebook content pieces monthly</li>
+<li>Up to 4 short-form video edits</li>
+<li>Caption writing</li>
+<li>Creative graphics and visual content</li>
+<li>Monthly content calendar</li>
+<li>Page content review and recommendations</li>
+<li>Monthly performance summary, subject to available insights</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%203-month%20Facebook%20Media%20Manager%20package.">INQUIRE NOW</a>
+</article>
+
+<article class="package-card featured">
+<div class="package-tag">POPULAR CHOICE</div>
+<h3>6-Month Package</h3>
+<div class="package-duration">Consistent creative content</div>
+
+<div class="package-price">₱11,000 <small>/ month</small></div>
+<div class="package-total">Total contract: ₱66,000</div>
+
+<ul>
+<li>12 Facebook content pieces monthly</li>
+<li>Up to 4 short-form video edits</li>
+<li>Caption writing</li>
+<li>Creative graphics and visual content</li>
+<li>Monthly content calendar</li>
+<li>Page content review and recommendations</li>
+<li>Monthly performance summary, subject to available insights</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%206-month%20Facebook%20Media%20Manager%20package.">INQUIRE NOW</a>
+</article>
+
+<article class="package-card">
+<div class="package-tag">LONG-TERM PARTNERSHIP</div>
+<h3>12-Month Package</h3>
+<div class="package-duration">Year-round creative support</div>
+
+<div class="package-price">₱10,000 <small>/ month</small></div>
+<div class="package-total">Total contract: ₱120,000</div>
+
+<ul>
+<li>12 Facebook content pieces monthly</li>
+<li>Up to 4 short-form video edits</li>
+<li>Caption writing</li>
+<li>Creative graphics and visual content</li>
+<li>Monthly content calendar</li>
+<li>Page content review and recommendations</li>
+<li>Monthly performance summary, subject to available insights</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%2012-month%20Facebook%20Media%20Manager%20package.">INQUIRE NOW</a>
+</article>
+
+</div>
+
+<p class="package-note">
+Facebook packages cover creative production, content planning,
+and digital delivery. Publishing and account administration are not included.
+</p>
+
+<!-- WEBSITE CREATION: ONE-TIME PAYMENT -->
+
+<h3 class="package-group-title">
+Website <span>Creation</span>
+</h3>
+
+<p class="website-intro">
+Establish your professional online presence with a website
+designed around your brand, business, and goals.
+Website creation is a one-time project payment,
+not a monthly subscription.
+</p>
+
+<div class="website-grid">
+
+<article class="website-card">
+<div class="package-tag">STARTER WEBSITE</div>
+<h3>Landing Page</h3>
+<div class="package-duration">A professional one-page online presence</div>
+
+<div class="website-price">₱5,000</div>
+<div class="one-time">ONE-TIME PAYMENT</div>
+
+<ul>
+<li>One-page responsive website</li>
+<li>Business introduction</li>
+<li>Products or services section</li>
+<li>Contact information</li>
+<li>WhatsApp or inquiry button</li>
+<li>Mobile and desktop friendly</li>
+<li>Basic SEO setup</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%20Landing%20Page%20website%20package%20for%20PHP%205%2C000.">
+INQUIRE ABOUT LANDING PAGE
+</a>
+</article>
+
+<article class="website-card featured">
+<div class="package-tag">PREMIUM WEBSITE</div>
+<h3>Full Website</h3>
+<div class="package-duration">A complete professional business website</div>
+
+<div class="website-price">₱35,000</div>
+<div class="one-time">ONE-TIME PAYMENT</div>
+
+<ul>
+<li>Customized multi-page website</li>
+<li>Home, About, Services, Projects and Contact pages</li>
+<li>Responsive mobile and desktop design</li>
+<li>Contact forms and WhatsApp integration</li>
+<li>Social media links</li>
+<li>Basic SEO setup</li>
+<li>Google Analytics integration</li>
+<li>Professional website layout and design</li>
+</ul>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20am%20interested%20in%20the%20Full%20Website%20package%20for%20PHP%2035%2C000.">
+INQUIRE ABOUT FULL WEBSITE
+</a>
+</article>
+
+</div>
+
+<div class="website-conditions">
+<h4>Website Project Conditions</h4>
+<ul>
+<li>Website development is charged as a one-time project payment.</li>
+<li>Domain registration and hosting fees are separate unless included in a written quotation.</li>
+<li>Final page count, content, timeline, and revision scope will be agreed upon before development.</li>
+<li>E-commerce, online payment systems, booking systems, membership portals, and custom applications require separate quotations.</li>
+<li>Website maintenance and ongoing updates are not automatically included after project completion.</li>
+</ul>
+</div>
+
+<p class="package-note">
+Website Creation is a separate service and is not included
+in the monthly YouTube + Facebook combined discount.
+</p>
+
+<!-- COMBINED PACKAGES -->
+
+<div class="combined-wrap">
+
+<div class="combined-heading">
+<div class="eyebrow">BETTER VALUE. ONE CREATIVE PARTNER.</div>
+<h3>YouTube + Facebook <span class="gold">Combined</span></h3>
+<p>
+Subscribe to both monthly creative services and enjoy
+a 5% long-term partnership discount.
+</p>
+</div>
+
+<div class="combined-grid">
+
+<div class="combined-card">
+<h4>3-MONTH COMBINED</h4>
+<div class="combined-price">₱25,650</div>
+<p>Per month</p>
+<p>Total contract: ₱76,950</p>
+</div>
+
+<div class="combined-card">
+<h4>6-MONTH COMBINED</h4>
+<div class="combined-price">₱23,750</div>
+<p>Per month</p>
+<p>Total contract: ₱142,500</p>
+</div>
+
+<div class="combined-card">
+<h4>12-MONTH COMBINED</h4>
+<div class="combined-price">₱21,850</div>
+<p>Per month</p>
+<p>Total contract: ₱262,200</p>
+</div>
+
+</div>
+
+<div class="discount-note">
+Includes a 5% discount on the combined monthly services.
+Website Creation is quoted separately.
+</div>
+
+<div style="text-align:center;margin-top:28px;">
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20would%20like%20to%20inquire%20about%20your%20combined%20YouTube%20and%20Facebook%20package.">
+INQUIRE ABOUT COMBINED PACKAGES
+</a>
+</div>
+
+</div>
+
+<p class="package-note">
+All packages are subject to a written service agreement.
+Additional requirements outside the listed deliverables
+may be quoted separately.
+</p>
+
+</div>
+</section>
+
+<!-- FREE TRIAL -->
+
+<section class="section section-dark" id="free-trial">
+<div class="container">
+
+<div class="trial-box">
+<div class="trial-label">A LITTLE SOMETHING TO GET STARTED</div>
+
+<h2>Try Our Creativity for <span class="gold">One Week.</span></h2>
+
+<p>
+We're opening a limited free one-week video trial for
+aspiring content creators who want to experience our
+creative video production service.
+</p>
+
+<p>
+Send us your existing clips or raw footage.
+We'll work on an agreed sample video so you can see
+how we can help bring your content to life.
+</p>
+
+<div class="trial-detail">
+No obligation to subscribe. Trial scope and deliverables
+will be agreed upon before production.
+</div>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%2C%20I%20would%20like%20to%20apply%20for%20your%20free%20one-week%20video%20trial.">
+APPLY FOR THE FREE TRIAL
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- WORKFLOW -->
+
+<section class="section">
+<div class="container">
+
+<div class="section-heading">
+<div class="eyebrow">SIMPLE. CREATIVE. COLLABORATIVE.</div>
+<h2>How We <span class="gold">Work Together</span></h2>
+<p>
+A straightforward process from your initial idea
+to your finished digital project.
+</p>
+</div>
+
+<div class="workflow-grid">
+
+<div class="workflow-step">
+<span>01</span>
+<h3>Share Your Vision</h3>
+<p>
+Tell us about your channel, business, goals,
+preferred style, and project requirements.
+</p>
+</div>
+
+<div class="workflow-step">
+<span>02</span>
+<h3>Send Your Materials</h3>
+<p>
+Provide your footage, images, text, branding,
+and other materials needed for production.
+</p>
+</div>
+
+<div class="workflow-step">
+<span>03</span>
+<h3>We Create</h3>
+<p>
+Our creative team develops your content
+according to the agreed project scope.
+</p>
+</div>
+
+<div class="workflow-step">
+<span>04</span>
+<h3>Receive Your Project</h3>
+<p>
+We deliver your completed digital content
+or website according to the agreed terms.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICE SCOPE -->
+
+<section class="section" style="background:#f8f8f8;">
+<div class="container">
+
+<div class="section-heading">
+<div class="eyebrow">CLEAR SERVICE BOUNDARIES</div>
+<h2>Creative Production. <span class="gold">Your Control.</span></h2>
+<p>
+Our focus is on creating quality content and digital
+projects while keeping you in control of your accounts.
+</p>
+</div>
+
+<div class="scope-grid">
+
+<div class="scope-card">
+<h3>What FWORLD Provides</h3>
+<ul>
+<li>Video production and editing</li>
+<li>Creative graphics and visual content</li>
+<li>Content planning and captions</li>
+<li>Website design and development</li>
+<li>Basic SEO and analytics setup as specified</li>
+<li>Digital delivery of completed projects</li>
+<li>Creative recommendations within the package</li>
+</ul>
+</div>
+
+<div class="scope-card excluded">
+<h3>Not Included Unless Agreed</h3>
+<ul>
+<li>Social media account management or administration</li>
+<li>Uploading, scheduling, or publishing posts</li>
+<li>Replying to messages and comments</li>
+<li>Paid advertisements or ad management</li>
+<li>Unlimited revisions or unlimited content</li>
+<li>Domain and hosting fees</li>
+<li>Website maintenance beyond the agreed scope</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONFIDENTIALITY -->
+
+<section class="section">
+<div class="container">
+
+<div class="confidential-box">
+<h3>Your Privacy. Our Professional Commitment.</h3>
+
+<p>
+FWORLD Online Solution operates as a behind-the-scenes
+creative partner. We respect the privacy of our clients
+and their projects. Private conversations, business
+arrangements, client materials, and project details will
+not be shared or publicly posted by FWORLD without the
+client's permission, except where disclosure is required
+by law.
+</p>
+
+<p style="margin-top:12px;">
+We believe your content should be about you and your story.
+You take the spotlight. We support the creative work behind it.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact-section" id="contact">
+<div class="container">
+
+<div class="gold" style="font-size:12px;letter-spacing:3px;font-weight:bold;">
+LET'S CREATE SOMETHING MEANINGFUL
+</div>
+
+<h2>Your Journey. <span class="gold">Our Creativity.</span></h2>
+
+<p>
+Starting a vlog? Building a business?
+Need a professional website or creative content?
+Let's talk about your next digital project.
+</p>
+
+<div class="contact-details">
+<p><strong>FWORLD ONLINE SOLUTION</strong></p>
+<p>Founder: Fatima Biston</p>
+<p>Website: <a href="https://www.fworld.online">www.fworld.online</a></p>
+<p>WhatsApp: <a href="https://wa.me/639205535280">+63 920 553 5280</a></p>
+</div>
+
+<a class="btn" href="https://wa.me/639205535280?text=Hello%20FWORLD%20Online%20Solution%2C%20I%20would%20like%20to%20discuss%20a%20creative%20project.">
+CONTACT US ON WHATSAPP
+</a>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+© <span id="year"></span> <span>FWORLD ONLINE SOLUTION</span>.
+Your Story. Our Creativity. All Rights Reserved.
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
 
