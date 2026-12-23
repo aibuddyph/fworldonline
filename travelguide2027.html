@@ -48,6 +48,82 @@ scroll-behavior:smooth;
 scroll-padding-top:90px;
 }
 
+html {
+scroll-behavior: smooth;
+scroll-padding-top: 90px;
+}
+
+.collection {
+scroll-margin-top: 90px;
+}
+
+.destination-grid {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 22px;
+}
+
+.destination-card {
+display: block;
+color: inherit;
+text-decoration: none;
+border: 1px solid #e8e8e8;
+border-radius: 14px;
+overflow: hidden;
+background: #fff;
+transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.destination-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 30px rgba(0,0,0,.10);
+}
+
+.destination-card img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+display: block;
+}
+
+.destination-info {
+padding: 18px;
+}
+
+.destination-info h3 {
+margin: 0 0 8px;
+font-size: 18px;
+}
+
+.destination-info p {
+margin: 0;
+color: #666;
+font-size: 14px;
+line-height: 1.6;
+}
+
+.region-heading {
+margin: 38px 0 18px;
+font-size: 22px;
+letter-spacing: 1px;
+}
+
+@media(max-width: 800px) {
+.destination-grid {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+}
+
+@media(max-width: 520px) {
+.destination-grid {
+grid-template-columns: 1fr;
+}
+
+.destination-card img {
+height: 210px;
+}
+}
+
 body {
 font-family:'DM Sans',sans-serif;
 color:var(--black);
@@ -748,20 +824,20 @@ AN OFFICIAL FWORLD ONLINE PROJECT · FMSI TRAVEL & TOURS
 </div>
 
 <header>
-<nav class="nav">
-<a href="#home" class="logo">FWORLD <span>TRAVEL GUIDE</span></a>
-
-<div class="nav-links">
-<a href="#home">Travel Guide 2027</a>
-<a href="#destinations">Destination</a>
-<a href="#local">Local</a>
-<a href="#international">International</a>
+<section id="top">
+<nav>
+<a href="#top">TRAVEL GUIDE 2027</a>
+<a href="#destinations">DESTINATION</a>
+<a href="#local">LOCAL</a>
+<a href="#international">INTERNATIONAL</a>
+</nav>
+  
 </div>
 </nav>
 </header>
 
 <main>
-
+  
 <section class="hero" id="home">
 <div class="hero-content">
 <div class="eyebrow">THE WORLD IS YOURS TO DISCOVER</div>
@@ -818,6 +894,137 @@ loading="lazy">
 <span class="text-link">EXPLORE LOCAL DESTINATIONS →</span>
 </div>
 </a>
+
+<section class="collection" id="local">
+
+<h2>PHILIPPINES — LOCAL DESTINATIONS</h2>
+
+<p>
+Discover the beauty of the Philippines.
+Explore islands, beaches, mountains, heritage,
+culture and unforgettable experiences.
+</p>
+
+<h3 class="region-heading">LUZON</h3>
+
+<div class="destination-grid">
+
+<a href="elnido.html" class="destination-card">
+<img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86"
+alt="El Nido Palawan">
+<div class="destination-info">
+<h3>01. EL NIDO, PALAWAN</h3>
+<p>Discover turquoise lagoons, limestone cliffs and beautiful island beaches.</p>
+</div>
+</a>
+
+<a href="coron.html" class="destination-card">
+<img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5"
+alt="Coron Palawan">
+<div class="destination-info">
+<h3>02. CORON, PALAWAN</h3>
+<p>Explore stunning lakes, lagoons, coral reefs and underwater wonders.</p>
+</div>
+</a>
+
+<a href="puertoprinsesa.html" class="destination-card">
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+alt="Puerto Princesa">
+<div class="destination-info">
+<h3>03. PUERTO PRINCESA</h3>
+<p>Experience the Underground River, Honda Bay and natural attractions.</p>
+</div>
+</a>
+
+<a href="#batanes" class="destination-card">
+<div class="destination-info">
+<h3>04. BATANES</h3>
+<p>Rolling hills, stone houses and breathtaking coastal scenery.</p>
+</div>
+</a>
+
+<a href="#banaue" class="destination-card">
+<div class="destination-info">
+<h3>05. BANAUE & BATAD</h3>
+<p>Explore the iconic rice terraces and mountain communities.</p>
+</div>
+</a>
+
+<a href="#sagada" class="destination-card">
+<div class="destination-info">
+<h3>06. SAGADA</h3>
+<p>Mountain adventures, caves and cultural heritage.</p>
+</div>
+</a>
+
+<a href="#vigan" class="destination-card">
+<div class="destination-info">
+<h3>07. VIGAN</h3>
+<p>Discover Spanish-era architecture and historic streets.</p>
+</div>
+</a>
+
+<a href="#baguio" class="destination-card">
+<div class="destination-info">
+<h3>08. BAGUIO CITY</h3>
+<p>Cool mountain weather, gardens and local culture.</p>
+</div>
+</a>
+
+<a href="#hundred-islands" class="destination-card">
+<div class="destination-info">
+<h3>09. HUNDRED ISLANDS</h3>
+<p>Island hopping and beautiful coastal adventures.</p>
+</div>
+</a>
+
+<a href="#caramoan" class="destination-card">
+<div class="destination-info">
+<h3>10. CARAMOAN</h3>
+<p>Remote islands, beaches and dramatic limestone formations.</p>
+</div>
+</a>
+
+<a href="#donsol" class="destination-card">
+<div class="destination-info">
+<h3>11. DONSOL</h3>
+<p>Discover the natural beauty of Sorsogon and its marine experiences.</p>
+</div>
+</a>
+
+</div>
+
+<h3 class="region-heading">VISAYAS</h3>
+
+<div class="destination-grid">
+
+<a href="#boracay" class="destination-card"><div class="destination-info"><h3>12. BORACAY</h3><p>White sand beaches and island experiences.</p></div></a>
+<a href="#bohol" class="destination-card"><div class="destination-info"><h3>13. BOHOL</h3><p>Chocolate Hills, beaches and countryside adventures.</p></div></a>
+<a href="#cebu" class="destination-card"><div class="destination-info"><h3>14. CEBU</h3><p>Waterfalls, heritage sites and island escapes.</p></div></a>
+<a href="#siquijor" class="destination-card"><div class="destination-info"><h3>15. SIQUIJOR</h3><p>Beaches, waterfalls and island culture.</p></div></a>
+<a href="#dumaguete" class="destination-card"><div class="destination-info"><h3>16. DUMAGUETE & APO ISLAND</h3><p>Marine sanctuaries and coastal experiences.</p></div></a>
+<a href="#iloilo" class="destination-card"><div class="destination-info"><h3>17. ILOILO & GUIMARAS</h3><p>Heritage, local food and island adventures.</p></div></a>
+<a href="#bacolod" class="destination-card"><div class="destination-info"><h3>18. BACOLOD & SILAY</h3><p>Food, heritage houses and cultural experiences.</p></div></a>
+
+</div>
+
+<h3 class="region-heading">MINDANAO</h3>
+
+<div class="destination-grid">
+
+<a href="#siargao" class="destination-card"><div class="destination-info"><h3>19. SIARGAO</h3><p>Surfing, lagoons and island life.</p></div></a>
+<a href="#camiguin" class="destination-card"><div class="destination-info"><h3>20. CAMIGUIN</h3><p>Volcanic landscapes, waterfalls and hot springs.</p></div></a>
+<a href="#davao" class="destination-card"><div class="destination-info"><h3>21. DAVAO & SAMAL ISLAND</h3><p>Nature, beaches and city experiences.</p></div></a>
+<a href="#bukidnon" class="destination-card"><div class="destination-info"><h3>22. BUKIDNON</h3><p>Highlands, scenic roads and mountain adventures.</p></div></a>
+<a href="#lake-sebu" class="destination-card"><div class="destination-info"><h3>23. LAKE SEBU</h3><p>Culture, lakes and breathtaking landscapes.</p></div></a>
+<a href="#zamboanga" class="destination-card"><div class="destination-info"><h3>24. ZAMBOANGA CITY</h3><p>Culture, heritage and colorful coastal scenery.</p></div></a>
+<a href="#dinagat" class="destination-card"><div class="destination-info"><h3>25. DINAGAT ISLANDS</h3><p>Beautiful rock formations and hidden beaches.</p></div></a>
+<a href="#tawi-tawi" class="destination-card"><div class="destination-info"><h3>26. TAWI-TAWI</h3><p>Island landscapes and rich cultural heritage.</p></div></a>
+<a href="#surigao" class="destination-card"><div class="destination-info"><h3>27. SURIGAO DEL SUR</h3><p>Enchanted River, waterfalls and coastal escapes.</p></div></a>
+
+</div>
+
+</section>
 
 <a href="#international" class="feature-card">
 <img
