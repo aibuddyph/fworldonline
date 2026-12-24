@@ -1,1 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taiwan | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Taiwan with FWORLD Travel Guide 2027. Explore Taipei 101, Sun Moon Lake, Alishan, Jiufen, night markets and Taiwanese cuisine.">
+<meta property="og:title" content="Taiwan | FWORLD Travel Guide">
+<meta property="og:description" content="Discover the beauty, culture, landscapes and flavors of Taiwan.">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Taipei%20101.JPG">
+<meta property="og:url" content="https://www.fworld.online/taiwan.html">
+<meta property="og:type" content="website">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--black: #111;
+--gold: #c5a15b;
+--cream: #f7f5f0;
+--text: #333;
+--muted: #777;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: 'Montserrat', sans-serif;
+color: var(--text);
+background: #fff;
+line-height: 1.8;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.topline {
+height: 5px;
+background: var(--gold);
+}
+
+header {
+background: #111;
+color: white;
+text-align: center;
+padding: 27px 15px 18px;
+}
+
+.brand {
+font-family: 'Cormorant Garamond', serif;
+font-size: 29px;
+letter-spacing: 4px;
+color: #fff;
+}
+
+.brand span { color: var(--gold); }
+
+.edition {
+font-size: 9px;
+letter-spacing: 4px;
+margin-top: 4px;
+color: #c9c9c9;
+}
+
+nav {
+background: #111;
+border-top: 1px solid #333;
+border-bottom: 1px solid #333;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+padding: 13px 8px;
+position: sticky;
+top: 0;
+z-index: 20;
+}
+
+nav a {
+color: #eee;
+font-size: 10px;
+letter-spacing: 1.5px;
+padding: 5px 15px;
+transition: .3s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+min-height: 570px;
+height: 76vh;
+max-height: 760px;
+background:
+linear-gradient(to bottom, rgba(0,0,0,.12), rgba(0,0,0,.72)),
+url('https://commons.wikimedia.org/wiki/Special:FilePath/Taipei%20101.JPG') center 48% / cover no-repeat;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 50px 20px 75px;
+}
+
+.hero-content { max-width: 850px; }
+
+.hero-kicker {
+color: #e5c98d;
+font-size: 11px;
+letter-spacing: 5px;
+margin-bottom: 13px;
+}
+
+.hero h1 {
+font-family: 'Cormorant Garamond', serif;
+font-size: clamp(58px, 10vw, 112px);
+font-weight: 500;
+line-height: 1;
+letter-spacing: 5px;
+}
+
+.hero-subtitle {
+font-size: 12px;
+letter-spacing: 5px;
+margin-top: 17px;
+}
+
+.hero-line {
+width: 65px;
+height: 2px;
+background: var(--gold);
+margin: 25px auto 0;
+}
+
+.intro {
+max-width: 900px;
+margin: auto;
+padding: 90px 25px 75px;
+text-align: center;
+}
+
+.eyebrow {
+color: var(--gold);
+font-size: 10px;
+letter-spacing: 3px;
+font-weight: 600;
+margin-bottom: 13px;
+}
+
+h2 {
+font-family: 'Cormorant Garamond', serif;
+font-size: clamp(36px, 5vw, 51px);
+font-weight: 500;
+color: #171717;
+line-height: 1.15;
+margin-bottom: 22px;
+}
+
+.intro p {
+font-size: 14px;
+color: #666;
+line-height: 2;
+}
+
+.section { padding: 80px 7%; }
+
+.section-heading {
+text-align: center;
+max-width: 750px;
+margin: 0 auto 45px;
+}
+
+.section-heading p {
+font-size: 13px;
+color: var(--muted);
+}
+
+.attractions { background: var(--cream); }
+
+.attraction-grid {
+max-width: 1100px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 18px;
+}
+
+.attraction {
+background: white;
+padding: 27px 25px;
+border-bottom: 2px solid transparent;
+transition: .3s;
+}
+
+.attraction:hover {
+border-bottom-color: var(--gold);
+transform: translateY(-3px);
+}
+
+.number {
+color: var(--gold);
+font-family: 'Cormorant Garamond', serif;
+font-size: 27px;
+}
+
+.attraction h3 {
+font-family: 'Cormorant Garamond', serif;
+color: #171717;
+font-size: 24px;
+font-weight: 600;
+margin: 7px 0;
+}
+
+.attraction p {
+font-size: 12px;
+line-height: 1.9;
+color: #777;
+}
+
+.taste {
+background: #151515;
+color: white;
+}
+
+.taste h2 { color: white; }
+
+.taste .section-heading p { color: #bbb; }
+
+.food-grid {
+max-width: 1000px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 0 55px;
+}
+
+.food-item {
+padding: 17px 0;
+border-bottom: 1px solid #3b3b3b;
+}
+
+.food-item h3 {
+color: #e1c48a;
+font-family: 'Cormorant Garamond', serif;
+font-size: 23px;
+font-weight: 500;
+}
+
+.food-item p {
+font-size: 12px;
+color: #bbb;
+}
+
+.journey { background: white; }
+
+.journey-content {
+max-width: 850px;
+margin: auto;
+text-align: center;
+}
+
+.journey-content p {
+font-size: 14px;
+color: #666;
+line-height: 2;
+}
+
+.itinerary { background: var(--cream); }
+
+.timeline {
+max-width: 780px;
+margin: auto;
+}
+
+.day {
+display: grid;
+grid-template-columns: 100px 1fr;
+gap: 25px;
+padding: 24px 0;
+border-bottom: 1px solid #dedbd3;
+}
+
+.day-label {
+color: var(--gold);
+font-size: 11px;
+letter-spacing: 2px;
+font-weight: 700;
+padding-top: 5px;
+}
+
+.day h3 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 25px;
+font-weight: 600;
+color: #171717;
+margin-bottom: 5px;
+}
+
+.day p {
+font-size: 12px;
+color: #777;
+}
+
+.tips { background: white; }
+
+.tips-grid {
+max-width: 1000px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px 45px;
+}
+
+.tip {
+padding: 20px 0;
+border-bottom: 1px solid #e5e5e5;
+}
+
+.tip h3 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 24px;
+color: #171717;
+margin-bottom: 5px;
+}
+
+.tip p {
+font-size: 12px;
+color: #777;
+}
+
+.responsible {
+background: #f4f0e7;
+text-align: center;
+}
+
+.responsible-content {
+max-width: 820px;
+margin: auto;
+}
+
+.responsible-content p {
+color: #666;
+font-size: 13px;
+line-height: 2;
+}
+
+.gallery {
+background: #111;
+color: white;
+}
+
+.gallery h2 { color: white; }
+
+.gallery-grid {
+max-width: 1100px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+}
+
+.gallery-grid img {
+display: block;
+width: 100%;
+height: 260px;
+object-fit: cover;
+transition: .4s;
+}
+
+.gallery-grid img:hover { opacity: .8; }
+
+.plan {
+padding: 90px 20px;
+text-align: center;
+background: #f7f5f0;
+}
+
+.plan p {
+font-size: 13px;
+color: #777;
+margin: 0 auto 27px;
+max-width: 600px;
+}
+
+.plan-button {
+display: inline-block;
+background: var(--gold);
+color: #111;
+padding: 15px 38px;
+font-size: 10px;
+font-weight: 700;
+letter-spacing: 2px;
+transition: .3s;
+}
+
+.plan-button:hover {
+background: #111;
+color: white;
+}
+
+.share {
+text-align: center;
+padding: 35px 15px;
+background: white;
+}
+
+.share a {
+display: inline-block;
+border: 1px solid #222;
+padding: 11px 25px;
+color: #222;
+font-size: 10px;
+letter-spacing: 2px;
+transition: .3s;
+}
+
+.share a:hover {
+background: #222;
+color: white;
+}
+
+footer {
+background: #111;
+color: #aaa;
+text-align: center;
+padding: 30px 15px;
+font-size: 10px;
+letter-spacing: 1.5px;
+}
+
+footer strong {
+color: var(--gold);
+font-weight: 500;
+}
+
+@media (max-width: 760px) {
+nav a {
+padding: 7px 9px;
+font-size: 9px;
+letter-spacing: 1px;
+}
+
+.hero {
+min-height: 500px;
+height: 68vh;
+background-position: center;
+}
+
+.section { padding: 65px 6%; }
+
+.attraction-grid {
+grid-template-columns: repeat(2, 1fr);
+gap: 10px;
+}
+
+.attraction { padding: 20px 15px; }
+
+.food-grid,
+.tips-grid { grid-template-columns: 1fr; }
+
+.gallery-grid {
+grid-template-columns: repeat(2, 1fr);
+gap: 8px;
+}
+
+.gallery-grid img { height: 180px; }
+
+.day {
+grid-template-columns: 70px 1fr;
+gap: 12px;
+}
+}
+
+@media (max-width: 420px) {
+.attraction-grid { grid-template-columns: 1fr; }
+.gallery-grid img { height: 145px; }
+.brand { font-size: 25px; }
+.hero-subtitle { font-size: 10px; letter-spacing: 3px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topline"></div>
+
+<header>
+<div class="brand">FWORLD <span>TRAVEL GUIDE</span></div>
+<div class="edition">TRAVEL GUIDE 2027</div>
+</header>
+
+<nav>
+<a href="travelguide2027.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<div class="hero-kicker">DISCOVER EAST ASIA</div>
+<h1>TAIWAN</h1>
+<div class="hero-subtitle">THE HEART OF ASIA</div>
+<div class="hero-line"></div>
+</div>
+</section>
+
+<section class="intro">
+<div class="eyebrow">DESTINATION OVERVIEW</div>
+<h2>A Beautiful Island of Contrasts</h2>
+<p>
+Taiwan is a destination where vibrant cities, centuries-old traditions,
+breathtaking mountains, and coastal landscapes come together.
+From the iconic skyline of Taipei to the peaceful waters of Sun Moon Lake
+and the mountain scenery of Alishan, the island offers a remarkable
+variety of experiences. Discover colorful night markets, historic
+temples, relaxing hot springs, and a food culture that makes every
+visit memorable.
+</p>
+</section>
+
+<section class="section attractions" id="attractions">
+<div class="section-heading">
+<div class="eyebrow">EXPLORE THE ISLAND</div>
+<h2>Places Worth Discovering</h2>
+<p>Discover Taiwan's famous landmarks, historic towns, natural wonders, and cultural treasures.</p>
+</div>
+
+<div class="attraction-grid">
+
+<div class="attraction">
+<div class="number">01</div>
+<h3>Taipei 101</h3>
+<p>An iconic skyscraper offering spectacular city views and a landmark shopping and dining experience.</p>
+</div>
+
+<div class="attraction">
+<div class="number">02</div>
+<h3>Jiufen Old Street</h3>
+<p>A charming mountain town known for its lantern-lit lanes, tea houses, and traditional snacks.</p>
+</div>
+
+<div class="attraction">
+<div class="number">03</div>
+<h3>Sun Moon Lake</h3>
+<p>A beautiful mountain lake surrounded by green landscapes, cycling routes, and peaceful scenery.</p>
+</div>
+
+<div class="attraction">
+<div class="number">04</div>
+<h3>Alishan</h3>
+<p>Famous for mountain sunrises, misty forests, ancient trees, and its scenic railway.</p>
+</div>
+
+<div class="attraction">
+<div class="number">05</div>
+<h3>Taroko Gorge</h3>
+<p>A spectacular marble canyon known for dramatic cliffs, river landscapes, and mountain scenery. Check current park access and trail advisories before visiting.</p>
+</div>
+
+<div class="attraction">
+<div class="number">06</div>
+<h3>National Palace Museum</h3>
+<p>Explore an extraordinary collection of Chinese art, historical objects, and cultural treasures.</p>
+</div>
+
+<div class="attraction">
+<div class="number">07</div>
+<h3>Shifen Old Street</h3>
+<p>A historic railway town known for its nostalgic atmosphere and nearby waterfall scenery.</p>
+</div>
+
+<div class="attraction">
+<div class="number">08</div>
+<h3>Kaohsiung</h3>
+<p>A lively southern city with waterfront attractions, temples, art spaces, and vibrant markets.</p>
+</div>
+
+<div class="attraction">
+<div class="number">09</div>
+<h3>Fo Guang Shan Buddha Museum</h3>
+<p>A remarkable cultural and spiritual destination featuring impressive Buddhist architecture.</p>
+</div>
+
+<div class="attraction">
+<div class="number">10</div>
+<h3>Kenting National Park</h3>
+<p>A tropical coastal destination with beaches, dramatic shorelines, and scenic nature trails.</p>
+</div>
+
+<div class="attraction">
+<div class="number">11</div>
+<h3>Yangmingshan National Park</h3>
+<p>Known for volcanic landscapes, hot springs, seasonal flowers, and mountain trails near Taipei.</p>
+</div>
+
+<div class="attraction">
+<div class="number">12</div>
+<h3>Tamsui Old Street</h3>
+<p>A riverside destination known for sunset views, local snacks, historic streets, and waterfront walks.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section taste">
+<div class="section-heading">
+<div class="eyebrow">LOCAL FLAVORS</div>
+<h2>A Taste of Taiwan</h2>
+<p>Explore Taiwan's food culture through comforting classics, street food favorites, and sweet treats.</p>
+</div>
+
+<div class="food-grid">
+
+<div class="food-item">
+<h3>Beef Noodle Soup</h3>
+<p>A beloved Taiwanese comfort dish with tender beef, noodles, and a rich aromatic broth.</p>
+</div>
+
+<div class="food-item">
+<h3>Gua Bao</h3>
+<p>A soft steamed bun filled with braised pork, pickled vegetables, and crushed peanuts.</p>
+</div>
+
+<div class="food-item">
+<h3>Xiao Long Bao</h3>
+<p>Delicate steamed soup dumplings filled with seasoned meat and savory broth.</p>
+</div>
+
+<div class="food-item">
+<h3>Oyster Omelette</h3>
+<p>A popular night market dish made with oysters, eggs, vegetables, and a savory sauce.</p>
+</div>
+
+<div class="food-item">
+<h3>Bubble Tea</h3>
+<p>Taiwan's internationally loved tea drink, often served with chewy tapioca pearls.</p>
+</div>
+
+<div class="food-item">
+<h3>Stinky Tofu</h3>
+<p>A distinctive fermented tofu specialty commonly found in Taiwan's night markets.</p>
+</div>
+
+<div class="food-item">
+<h3>Scallion Pancakes</h3>
+<p>Flaky, savory pancakes layered with fresh scallions and cooked until golden.</p>
+</div>
+
+<div class="food-item">
+<h3>Mango Shaved Ice</h3>
+<p>A refreshing dessert topped with sweet mango, condensed milk, and other toppings.</p>
+</div>
+
+<div class="food-item">
+<h3>Pineapple Cake</h3>
+<p>A popular Taiwanese pastry with a buttery crust and sweet pineapple filling.</p>
+</div>
+
+<div class="food-item">
+<h3>Lu Rou Fan</h3>
+<p>Comforting rice topped with finely chopped braised pork and a savory sauce.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section journey">
+<div class="journey-content">
+<div class="eyebrow">MAKE EVERY MOMENT COUNT</div>
+<h2>Plan Your Journey</h2>
+<p>
+Begin in Taipei, where modern city life meets traditional culture.
+Explore historic streets, discover local markets, and enjoy the
+island's celebrated food scene. Continue toward central Taiwan for
+the peaceful beauty of Sun Moon Lake and the mountain scenery of
+Alishan. From northern coastal towns to southern city experiences,
+Taiwan offers a journey filled with nature, culture, and unforgettable
+discoveries.
+</p>
+</div>
+</section>
+
+<section class="section itinerary" id="itinerary">
+<div class="section-heading">
+<div class="eyebrow">A SAMPLE TRAVEL PLAN</div>
+<h2>7 Days in Taiwan</h2>
+<p>A suggested journey combining city highlights, mountain landscapes, cultural experiences, and local flavors.</p>
+</div>
+
+<div class="timeline">
+
+<div class="day">
+<div class="day-label">DAY 01</div>
+<div>
+<h3>Welcome to Taipei</h3>
+<p>Arrive in Taipei, explore the city center, visit Taipei 101, and enjoy a night market experience.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 02</div>
+<div>
+<h3>Culture & Old Streets</h3>
+<p>Discover the National Palace Museum, traditional temples, and the charming streets of Taipei.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 03</div>
+<div>
+<h3>Jiufen & Shifen</h3>
+<p>Explore Jiufen Old Street, visit Shifen, and discover the scenic beauty of the surrounding area.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 04</div>
+<div>
+<h3>Journey to Sun Moon Lake</h3>
+<p>Travel to central Taiwan and enjoy the lake scenery, cycling routes, and lakeside attractions.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 05</div>
+<div>
+<h3>Alishan Mountain Escape</h3>
+<p>Discover Alishan's forests, mountain landscapes, and scenic railway experiences.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 06</div>
+<div>
+<h3>Explore Taichung</h3>
+<p>Visit Taichung's cultural attractions, enjoy local food, and explore the city's creative spaces.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 07</div>
+<div>
+<h3>Return to Taipei & Departure</h3>
+<p>Return to Taipei for last-minute shopping, a relaxing meal, and your departure.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section tips" id="travel-tips">
+<div class="section-heading">
+<div class="eyebrow">BEFORE YOU GO</div>
+<h2>Travel Tips</h2>
+<p>A few essentials to help make your Taiwan journey smoother.</p>
+</div>
+
+<div class="tips-grid">
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>Autumn and spring are popular for comfortable sightseeing weather. Check seasonal rainfall and typhoon advisories before planning outdoor activities.</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>The official currency is the New Taiwan dollar (TWD). Carry some cash for traditional markets and smaller local shops.</p>
+</div>
+
+<div class="tip">
+<h3>Getting Around</h3>
+<p>Taiwan has convenient MRT systems, trains, high-speed rail, buses, and taxis. An EasyCard can be useful for many local transport journeys.</p>
+</div>
+
+<div class="tip">
+<h3>Language</h3>
+<p>Mandarin Chinese is widely spoken. English is commonly understood in major tourist areas, hotels, and transportation hubs.</p>
+</div>
+
+<div class="tip">
+<h3>What to Pack</h3>
+<p>Bring comfortable walking shoes, weather-appropriate clothing, and a light rain jacket or umbrella for changing conditions.</p>
+</div>
+
+<div class="tip">
+<h3>Local Etiquette</h3>
+<p>Be considerate in temples, follow public transport rules, and respect local customs and community spaces.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section responsible">
+<div class="responsible-content">
+<div class="eyebrow">TRAVEL WITH PURPOSE</div>
+<h2>Travel Responsibly</h2>
+<p>
+Help preserve Taiwan's natural landscapes, cultural heritage, and
+local communities. Follow marked hiking trails, respect wildlife,
+avoid leaving litter, and observe rules in national parks.
+Support neighborhood businesses, respect temple traditions,
+and use public transportation whenever practical. Travel thoughtfully
+and help keep Taiwan beautiful for future generations.
+</p>
+</div>
+</section>
+
+<section class="section gallery">
+<div class="section-heading">
+<div class="eyebrow">A VISUAL JOURNEY</div>
+<h2>Photo Gallery</h2>
+<p>Experience the beautiful contrasts of Taiwan.</p>
+</div>
+
+<div class="gallery-grid">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Taipei%20101.JPG"
+alt="Taipei 101 in Taiwan"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Sun%20Moon%20Lake%20Taiwan.jpg"
+alt="Sun Moon Lake in Taiwan"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Alishan%20Forest%20Railway.jpg"
+alt="Alishan forest railway"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Jiufen%20Taiwan.jpg"
+alt="Jiufen old street in Taiwan"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Taroko%20Gorge.jpg"
+alt="Taroko Gorge landscape"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Kaohsiung%20Love%20River.jpg"
+alt="Love River in Kaohsiung"
+loading="lazy">
+
+</div>
+</section>
+
+<section class="plan" id="plan-your-trip">
+<div class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</div>
+<h2>Ready to Discover Taiwan?</h2>
+<p>
+Let your next journey take you through vibrant cities,
+breathtaking landscapes, rich traditions, and unforgettable flavors.
+</p>
+<a class="plan-button" href="#plan-your-trip">PLAN YOUR TRIP</a>
+</section>
+
+<div class="share">
+<a
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Ftaiwan.html"
+target="_blank"
+rel="noopener">
+SHARE THIS DESTINATION
+</a>
+</div>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br>
+TRAVEL GUIDE 2027 · DISCOVER MORE. EXPERIENCE MORE.
+</footer>
+
+</body>
+</html>
