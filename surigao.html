@@ -1,1 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surigao City | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Surigao City, the City of Island Adventures, with its pebble beaches, mangrove forests, caves, islands and rich coastal heritage.">
+<meta property="og:title" content="Surigao City | FWORLD Travel Guide">
+<meta property="og:description" content="Explore the beaches, islands and natural wonders of Surigao City.">
+<meta property="og:image" content="https://www.flickr.com/photos/dotcaraga/3309822079/">
+<meta property="og:type" content="website">
 
+<style>
+:root {
+--black: #101010;
+--gold: #c9a45c;
+--light-gold: #e5cb91;
+--cream: #f7f5f0;
+--white: #fff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: Georgia, 'Times New Roman', serif;
+background: var(--cream);
+color: var(--black);
+line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.topbar {
+background: var(--black);
+color: white;
+text-align: center;
+padding: 18px 12px;
+letter-spacing: 3px;
+font-size: 12px;
+}
+
+.topbar strong {
+color: var(--gold);
+font-size: 18px;
+letter-spacing: 4px;
+}
+
+nav {
+background: white;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 35px;
+padding: 17px 12px;
+border-bottom: 1px solid #e7e1d6;
+position: sticky;
+top: 0;
+z-index: 20;
+}
+
+nav a {
+font-family: Arial, sans-serif;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 1.5px;
+transition: .25s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+min-height: 610px;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 70px 20px;
+background:
+linear-gradient(rgba(0,0,0,.38), rgba(0,0,0,.65)),
+url("https://live.staticflickr.com/3309/3309822079_0a1f6b0a12_b.jpg")
+center 48% / cover no-repeat;
+}
+
+.hero-content {
+max-width: 850px;
+position: relative;
+z-index: 1;
+}
+
+.eyebrow {
+color: var(--light-gold);
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 5px;
+margin-bottom: 20px;
+}
+
+.hero h1 {
+font-size: clamp(43px, 8vw, 82px);
+line-height: 1.08;
+font-weight: normal;
+letter-spacing: 2px;
+margin-bottom: 22px;
+}
+
+.hero p {
+font-size: 17px;
+max-width: 650px;
+margin: auto;
+color: #f5f1e9;
+}
+
+.gold-line {
+width: 65px;
+height: 2px;
+background: var(--gold);
+margin: 25px auto;
+}
+
+.section {
+max-width: 1120px;
+margin: auto;
+padding: 85px 25px;
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 42px;
+}
+
+.section-heading span {
+color: #a78442;
+font-family: Arial, sans-serif;
+font-size: 10px;
+letter-spacing: 4px;
+font-weight: bold;
+}
+
+.section-heading h2 {
+font-size: clamp(30px, 5vw, 43px);
+font-weight: normal;
+margin-top: 10px;
+}
+
+.intro {
+max-width: 850px;
+margin: auto;
+text-align: center;
+font-size: 17px;
+color: #4e4a43;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.place-card {
+background: white;
+border: 1px solid #e9e4db;
+overflow: hidden;
+transition: transform .3s, box-shadow .3s;
+}
+
+.place-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 30px rgba(0,0,0,.09);
+}
+
+.place-card img {
+width: 100%;
+height: 235px;
+object-fit: cover;
+display: block;
+background: #ddd;
+}
+
+.card-copy { padding: 24px; }
+
+.card-copy h3 {
+font-size: 22px;
+font-weight: normal;
+margin-bottom: 10px;
+}
+
+.card-copy p {
+color: #666;
+font-size: 14px;
+line-height: 1.8;
+}
+
+.dark-section {
+background: var(--black);
+color: white;
+}
+
+.dark-section .section-heading h2 { color: white; }
+
+.food-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+max-width: 900px;
+margin: auto;
+}
+
+.food-item {
+border-bottom: 1px solid #514a3c;
+padding: 20px 5px;
+}
+
+.food-item h3 {
+color: var(--light-gold);
+font-size: 21px;
+font-weight: normal;
+margin-bottom: 6px;
+}
+
+.food-item p {
+color: #d0ccc4;
+font-size: 14px;
+}
+
+.itinerary {
+max-width: 850px;
+margin: auto;
+}
+
+.day {
+display: grid;
+grid-template-columns: 120px 1fr;
+gap: 25px;
+padding: 25px 0;
+border-bottom: 1px solid #ddd5c7;
+}
+
+.day-label {
+color: #a78442;
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 2px;
+}
+
+.day h3 {
+font-size: 22px;
+font-weight: normal;
+margin-bottom: 7px;
+}
+
+.day p { color: #666; font-size: 15px; }
+
+.tips {
+max-width: 850px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 20px;
+}
+
+.tip {
+background: white;
+padding: 24px;
+border-left: 3px solid var(--gold);
+}
+
+.tip h3 {
+font-size: 19px;
+font-weight: normal;
+margin-bottom: 8px;
+}
+
+.tip p { font-size: 14px; color: #666; }
+
+.responsible {
+background: #eee9df;
+padding: 35px;
+max-width: 850px;
+margin: auto;
+text-align: center;
+}
+
+.responsible p { color: #555; }
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+}
+
+.gallery img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+display: block;
+background: #ddd;
+}
+
+.share {
+text-align: center;
+margin-top: 45px;
+}
+
+.share a {
+display: inline-block;
+background: #171717;
+color: white;
+padding: 13px 25px;
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 2px;
+transition: .25s;
+}
+
+.share a:hover {
+background: var(--gold);
+color: #111;
+}
+
+.plan {
+background: #111;
+text-align: center;
+padding: 75px 20px;
+color: white;
+}
+
+.plan h2 {
+font-size: clamp(30px, 5vw, 42px);
+font-weight: normal;
+margin-bottom: 12px;
+}
+
+.plan p {
+color: #d2cec6;
+margin-bottom: 27px;
+}
+
+.plan-button {
+display: inline-block;
+background: var(--gold);
+color: #111;
+padding: 15px 35px;
+font-family: Arial, sans-serif;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 2px;
+transition: .25s;
+}
+
+.plan-button:hover {
+background: white;
+transform: translateY(-2px);
+}
+
+footer {
+background: #080808;
+color: #aaa;
+text-align: center;
+padding: 27px 15px;
+font-family: Arial, sans-serif;
+font-size: 10px;
+letter-spacing: 2px;
+}
+
+footer strong { color: var(--gold); }
+
+@media (max-width: 760px) {
+nav { gap: 13px; padding: 15px 5px; }
+nav a { font-size: 9px; letter-spacing: .7px; }
+.hero { min-height: 500px; }
+.cards { grid-template-columns: 1fr; }
+.food-grid { grid-template-columns: 1fr; }
+.tips { grid-template-columns: 1fr; }
+.gallery { grid-template-columns: repeat(2, 1fr); }
+.gallery img { height: 170px; }
+.day { grid-template-columns: 1fr; gap: 8px; }
+.section { padding: 65px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<strong>FWORLD</strong><br>
+TRAVEL GUIDE
+</header>
+
+<nav>
+<a href="travelguide2027.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">CARAGA REGION · PHILIPPINES</div>
+<h1>Surigao City</h1>
+<div class="gold-line"></div>
+<p>The City of Island Adventures — where pebble shores, hidden caves, mangrove waterways and coastal wonders await.</p>
+</div>
+</section>
+
+<section class="section" id="overview">
+<div class="section-heading">
+<span>DISCOVER SURIGAO</span>
+<h2>DESTINATION OVERVIEW</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="intro">
+<p>
+Located at the northeastern tip of Mindanao, <strong>Surigao City</strong>
+is known as the City of Island Adventures. It is a coastal destination
+blessed with unique pebble beaches, mangrove forests, limestone caves
+and beautiful islands.
+</p>
+<br>
+<p>
+From the smooth stones of Mabua Pebble Beach to the peaceful waterways
+of Day-asan, the city offers experiences that bring travelers closer
+to nature and local community life.
+</p>
+<br>
+<p>
+Surigao is also a gateway to the wider island destinations of
+Surigao del Norte, making it a wonderful starting point for exploring
+the natural beauty of northeastern Mindanao.
+</p>
+</div>
+</section>
+
+<section class="section" id="attractions">
+<div class="section-heading">
+<span>PLACES TO EXPLORE</span>
+<h2>ATTRACTIONS</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="cards">
+
+<article class="place-card">
+<img src="https://live.staticflickr.com/3309/3309822079_0a1f6b0a12_b.jpg" alt="Mabua Pebble Beach Surigao">
+<div class="card-copy">
+<h3>Mabua Pebble Beach</h3>
+<p>Discover a distinctive shoreline covered in smooth pebbles of different sizes and colors. Enjoy its coastal scenery, relaxing atmosphere and beautiful sunset views.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/DAY-ASAN.jpg" alt="Day-asan Mangrove Forest">
+<div class="card-copy">
+<h3>Day-asan Mangrove Forest</h3>
+<p>Explore the city's famous floating village, often called the Little Venice of Surigao. Travel through winding mangrove waterways and discover homes built on stilts.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://minda.gov.ph/resources/2025/Surigao_City_The_City_of_Island_Adventures.pdf" alt="Buenavista Cave Surigao">
+<div class="card-copy">
+<h3>Buenavista Cave</h3>
+<p>Discover an impressive cave system on Hikdop Island, known for its limestone formations, stalactites and stalagmites. Arrange a guided visit before traveling.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/LOOC.jpg" alt="Looc Pebble Beach">
+<div class="card-copy">
+<h3>Looc Pebble Beach</h3>
+<p>Enjoy another scenic pebble shoreline with interesting rock formations and coastal views. It is a wonderful place to appreciate Surigao's natural coastal character.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/IPIL.jpg" alt="Ipil Pebble Beach">
+<div class="card-copy">
+<h3>Ipil Pebble Beach</h3>
+<p>Spend time along a peaceful coastal area known for its clear waters and natural surroundings, ideal for a relaxing seaside visit.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/BASUL.jpg" alt="Basul Island">
+<div class="card-copy">
+<h3>Basul Island</h3>
+<p>Take a boat trip to this nearby island, known for its fine white sand on one side and rugged rocky coastline on the other.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/SILOP.jpg" alt="Silop Cave">
+<div class="card-copy">
+<h3>Silop Cave System</h3>
+<p>Explore a fascinating cave system with different entrances leading into a large chamber filled with naturally formed limestone features.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/IPIL-PEAK.jpg" alt="Ipil Peak">
+<div class="card-copy">
+<h3>Ipil Peak</h3>
+<p>Enjoy a nature escape and a scenic hike with views of the surrounding landscape. It is a peaceful spot for outdoor enthusiasts.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/PUNTA-BILAR.jpg" alt="Punta Bilar marine area">
+<div class="card-copy">
+<h3>Punta Bilar Marine Sanctuary</h3>
+<p>Discover a marine area known for its coral formations and underwater life. Snorkeling and diving experiences should be arranged with local operators.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/CANTIASAY.jpg" alt="Cantiasay wooden footbridge">
+<div class="card-copy">
+<h3>Cantiasay Wooden Footbridge</h3>
+<p>Experience a remarkable wooden footbridge connecting island communities. Enjoy a scenic walk while appreciating the coastal surroundings.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/MANJAGAO.jpg" alt="Manjagao mangrove waterways">
+<div class="card-copy">
+<h3>Manjagao Kabakhawan</h3>
+<p>Discover mangrove waterways and a natural marine habitat. Enjoy the green surroundings and observe the rich biodiversity of the coastal ecosystem.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://surigaocity.gov.ph/ui/tourism" alt="Surigao City coastal attractions">
+<div class="card-copy">
+<h3>La Bamba Rock Formation</h3>
+<p>Visit a coastal attraction in Punta Bilar known for its striking natural rock formations and scenic seaside setting.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="dark-section">
+<div class="section">
+<div class="section-heading">
+<span>FLAVORS OF THE CITY</span>
+<h2>A TASTE OF SURIGAO</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="food-grid">
+
+<div class="food-item">
+<h3>Fresh Seafood</h3>
+<p>Enjoy fresh fish, crabs, prawns and other seafood prepared in simple local styles.</p>
+</div>
+
+<div class="food-item">
+<h3>Kinilaw</h3>
+<p>A refreshing Filipino seafood dish made with fresh fish, vinegar, citrus and local seasonings.</p>
+</div>
+
+<div class="food-item">
+<h3>Grilled Fish</h3>
+<p>Try freshly grilled fish served with rice and local dipping sauces.</p>
+</div>
+
+<div class="food-item">
+<h3>Bangus Dishes</h3>
+<p>Enjoy milkfish prepared in different local styles, a familiar favorite in coastal communities.</p>
+</div>
+
+<div class="food-item">
+<h3>Seafood Soup</h3>
+<p>Warm and comforting seafood dishes featuring fresh catch and local ingredients.</p>
+</div>
+
+<div class="food-item">
+<h3>Native Delicacies</h3>
+<p>Discover local snacks and homemade treats available in community markets and neighborhood food stalls.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="itinerary">
+<div class="section-heading">
+<span>MAKE THE MOST OF YOUR STAY</span>
+<h2>PLAN YOUR JOURNEY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<div class="day-label">DAY 01</div>
+<div>
+<h3>City Discovery and Mabua Sunset</h3>
+<p>Arrive in Surigao City, settle into your accommodation and explore the city center. Spend the afternoon at Mabua Pebble Beach and enjoy the sunset along the coast.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 02</div>
+<div>
+<h3>Day-asan Mangrove Adventure</h3>
+<p>Discover the Day-asan Mangrove Forest and floating village. Enjoy a boat ride through the waterways and experience the peaceful atmosphere of the community.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 03</div>
+<div>
+<h3>Caves and Island Exploration</h3>
+<p>Arrange a guided excursion to Buenavista Cave or Silop Cave, subject to local access conditions. If time and weather permit, explore a nearby island such as Basul.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 04</div>
+<div>
+<h3>Coastal Heritage and Departure</h3>
+<p>Enjoy a relaxed morning, discover local food and products, and prepare for your onward journey to other destinations in the Caraga Region.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="travel-tips">
+<div class="section-heading">
+<span>BEFORE YOU GO</span>
+<h2>TRAVEL TIPS</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>Generally drier months are popular for outdoor activities. Always check the weather forecast before planning beach and island excursions.</p>
+</div>
+
+<div class="tip">
+<h3>How to Get There</h3>
+<p>Surigao City can be reached by air when flights are available, or by land and sea connections through neighboring cities and provinces. Confirm current schedules before booking.</p>
+</div>
+
+<div class="tip">
+<h3>Island Transfers</h3>
+<p>Arrange boat trips with trusted local operators and confirm departure times, fees and return arrangements.</p>
+</div>
+
+<div class="tip">
+<h3>What to Bring</h3>
+<p>Bring sun protection, comfortable footwear, drinking water, swimwear, a power bank and cash for local transportation.</p>
+</div>
+
+<div class="tip">
+<h3>Explore with Local Guides</h3>
+<p>Use local guides for cave visits, marine activities and unfamiliar trails. Follow safety instructions at all times.</p>
+</div>
+
+<div class="tip">
+<h3>Respect Nature</h3>
+<p>Protect the mangroves, marine life and pebble beaches. Avoid littering and follow local conservation guidelines.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>PEOPLE · CULTURE · NATURE</span>
+<h2>TRAVEL RESPONSIBLY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="responsible">
+<p>
+Surigao's coastal ecosystems and island communities are part of its
+greatest treasures. Respect local traditions, support community
+businesses, protect mangrove forests, avoid disturbing marine life
+and keep the beaches clean. Be a responsible traveler and help
+preserve the natural beauty of Surigao for future generations.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>CAPTURE THE EXPERIENCE</span>
+<h2>PHOTO GALLERY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://live.staticflickr.com/3309/3309822079_0a1f6b0a12_b.jpg" alt="Mabua Pebble Beach">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/DAY-ASAN.jpg" alt="Day-asan Mangrove Forest">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/LOOC.jpg" alt="Looc Pebble Beach">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/BASUL.jpg" alt="Basul Island">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/IPIL.jpg" alt="Ipil Pebble Beach">
+<img src="https://surigaocitycdrrmo.com/wp-content/uploads/2024/02/MANJAGAO.jpg" alt="Manjagao Mangrove">
+</div>
+
+<div class="share">
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fsurigao.html" target="_blank" rel="noopener">SHARE THIS DESTINATION</a>
+</div>
+</section>
+
+<section class="plan" id="plan-your-trip">
+<h2>Ready to Discover Surigao City?</h2>
+<p>Let your next island adventure begin with FWORLD Travel Guide.</p>
+<a class="plan-button" href="#plan-your-trip">PLAN YOUR TRIP</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br><br>
+DISCOVER · EXPERIENCE · EXPLORE<br><br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
