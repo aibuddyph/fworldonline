@@ -1,1 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Siargao | FWORLD Travel Guide 2027</title>
+<meta name="description" content="Discover Siargao, Philippines. Explore Cloud 9, Sugba Lagoon, Magpupungko Rock Pools and the beauty of island life with FWORLD Travel Guide 2027.">
+
+<meta property="og:title" content="Siargao | FWORLD Travel Guide 2027">
+<meta property="og:description" content="Discover the beauty and adventures of Siargao Island, Philippines.">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_9_Boardwalk%2C_Siargao.jpg">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--black:#090909;
+--gold:#bd985d;
+--cream:#f7f6f2;
+--white:#ffffff;
+--gray:#777;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html {
+scroll-behavior:smooth;
+scroll-padding-top:85px;
+}
+
+body {
+font-family:'DM Sans',sans-serif;
+background:var(--cream);
+color:#171717;
+line-height:1.7;
+}
+
+img {
+display:block;
+max-width:100%;
+}
+
+a {
+text-decoration:none;
+}
+
+/* HEADER AND NAVIGATION */
+
+header {
+position:sticky;
+top:0;
+z-index:1000;
+background:var(--black);
+color:white;
+border-bottom:1px solid rgba(189,152,93,.35);
+}
+
+.nav-container {
+max-width:1400px;
+margin:auto;
+padding:17px 6%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:25px;
+}
+
+.logo {
+color:white;
+font-size:17px;
+font-weight:600;
+letter-spacing:3px;
+white-space:nowrap;
+}
+
+.logo span {
+color:var(--gold);
+}
+
+nav {
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+nav a {
+color:#eee;
+font-size:10px;
+font-weight:500;
+letter-spacing:1.5px;
+transition:.3s;
+}
+
+nav a:hover {
+color:var(--gold);
+}
+
+/* MAIN HERO */
+
+.hero {
+position:relative;
+min-height:690px;
+height:82vh;
+display:flex;
+align-items:flex-end;
+background-image:
+linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.05) 75%),
+url('https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_9_Boardwalk%2C_Siargao.jpg');
+background-size:cover;
+background-position:center;
+background-color:#345e62;
+}
+
+.hero-content {
+width:100%;
+max-width:1250px;
+margin:auto;
+padding:80px 7%;
+color:white;
+}
+
+.eyebrow {
+color:var(--gold);
+font-size:10px;
+letter-spacing:4px;
+text-transform:uppercase;
+margin-bottom:15px;
+}
+
+.hero h1 {
+font-family:'Playfair Display',serif;
+font-size:clamp(65px,11vw,125px);
+line-height:1;
+font-weight:400;
+letter-spacing:4px;
+}
+
+.hero p {
+margin-top:22px;
+font-size:12px;
+letter-spacing:3px;
+text-transform:uppercase;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+padding:90px 7%;
+}
+
+.section.white {
+background:white;
+}
+
+.inner {
+max-width:1150px;
+margin:auto;
+}
+
+.section-heading {
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-label {
+color:var(--gold);
+font-size:10px;
+letter-spacing:3px;
+text-transform:uppercase;
+margin-bottom:14px;
+}
+
+h2 {
+font-family:'Playfair Display',serif;
+font-size:clamp(34px,5vw,50px);
+line-height:1.2;
+font-weight:400;
+}
+
+.section-heading p {
+max-width:700px;
+margin:18px auto 0;
+color:var(--gray);
+font-size:13px;
+}
+
+.overview {
+max-width:850px;
+margin:auto;
+text-align:center;
+}
+
+.overview p {
+color:#666;
+font-size:14px;
+margin-top:24px;
+}
+
+/* ATTRACTIONS */
+
+.attractions {
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:35px;
+}
+
+.card {
+background:white;
+overflow:hidden;
+}
+
+.card-image {
+width:100%;
+height:320px;
+object-fit:cover;
+transition:transform .5s;
+}
+
+.card:hover .card-image {
+transform:scale(1.035);
+}
+
+.card-content {
+padding:28px;
+}
+
+.card-number {
+color:var(--gold);
+font-size:10px;
+letter-spacing:2px;
+}
+
+.card h3 {
+font-family:'Playfair Display',serif;
+font-weight:400;
+font-size:28px;
+margin:8px 0 12px;
+}
+
+.card p {
+color:#666;
+font-size:13px;
+}
+
+/* TEXT CONTENT */
+
+.text-content {
+max-width:900px;
+margin:auto;
+}
+
+.text-content h3 {
+font-family:'Playfair Display',serif;
+font-size:26px;
+font-weight:400;
+margin:30px 0 12px;
+}
+
+.text-content p,
+.text-content li {
+font-size:13px;
+color:#666;
+}
+
+.text-content ul,
+.text-content ol {
+padding-left:22px;
+margin-top:15px;
+}
+
+.text-content li {
+margin-bottom:12px;
+}
+
+/* FEATURE SECTION */
+
+.feature {
+background:var(--black);
+color:white;
+text-align:center;
+padding:95px 7%;
+}
+
+.feature p {
+max-width:750px;
+color:#ccc;
+font-size:13px;
+margin:22px auto 0;
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:12px;
+}
+
+.gallery img {
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.gallery img:first-child {
+grid-column:span 2;
+}
+
+/* FACEBOOK SHARE */
+
+.share {
+background:white;
+text-align:center;
+padding:75px 20px;
+}
+
+.share p {
+color:#777;
+font-size:12px;
+margin:15px 0 25px;
+}
+
+.share-button {
+display:inline-block;
+background:var(--black);
+color:white;
+padding:15px 30px;
+font-size:10px;
+letter-spacing:2px;
+transition:.3s;
+}
+
+.share-button:hover {
+background:var(--gold);
+color:var(--black);
+}
+
+/* PLAN YOUR TRIP */
+
+.plan-trip {
+background:var(--black);
+color:white;
+text-align:center;
+padding:90px 20px;
+}
+
+.plan-trip h2 {
+color:var(--gold);
+letter-spacing:3px;
+}
+
+.plan-trip p {
+color:#ccc;
+max-width:600px;
+margin:20px auto 0;
+font-size:13px;
+}
+
+/* FOOTER */
+
+footer {
+background:#050505;
+color:#999;
+text-align:center;
+padding:35px 20px;
+font-size:10px;
+letter-spacing:2px;
+}
+
+footer strong {
+color:var(--gold);
+font-weight:500;
+}
+
+/* MOBILE */
+
+@media(max-width:750px) {
+.nav-container {
+flex-direction:column;
+gap:12px;
+padding:13px 10px;
+}
+
+nav {
+width:100%;
+justify-content:center;
+gap:12px;
+}
+
+nav a {
+font-size:8px;
+letter-spacing:.7px;
+}
+
+.hero {
+min-height:570px;
+height:75vh;
+}
+
+.hero-content {
+padding:55px 7%;
+}
+
+.hero h1 {
+font-size:clamp(58px,14vw,90px);
+}
+
+.hero p {
+font-size:9px;
+letter-spacing:1.5px;
+}
+
+.section {
+padding:65px 6%;
+}
+
+.attractions {
+grid-template-columns:1fr;
+gap:25px;
+}
+
+.card-image {
+height:250px;
+}
+
+.card-content {
+padding:22px;
+}
+
+.gallery {
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:8px;
+}
+
+.gallery img {
+height:180px;
+}
+
+.gallery img:first-child {
+grid-column:span 2;
+}
+
+.feature {
+padding:75px 7%;
+}
+
+.plan-trip {
+padding:70px 20px;
+}
+}
+
+@media(max-width:360px) {
+nav {
+gap:8px;
+}
+
+nav a {
+font-size:7px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav-container">
+<a href="travelguide2027.html" class="logo">
+FWORLD <span>TRAVEL GUIDE</span>
+</a>
+
+<nav>
+<a href="travelguide2027.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">PHILIPPINES · SURIGAO DEL NORTE</div>
+<h1>SIARGAO</h1>
+<p>Island Life · Ocean Adventures · Endless Beauty</p>
+</div>
+</section>
+
+<!-- DESTINATION OVERVIEW -->
+<section class="section">
+<div class="overview">
+<div class="section-label">DESTINATION OVERVIEW</div>
+<h2>Where the Ocean Meets Island Paradise</h2>
+<p>
+Set along the northeastern coast of Mindanao, Siargao is an island
+destination celebrated for its world-renowned surf breaks, emerald
+lagoons, palm-lined roads and relaxed tropical atmosphere. Beyond
+surfing, the island offers beautiful beaches, natural rock pools,
+island communities and unforgettable ocean adventures.
+</p>
+</div>
+</section>
+
+<!-- ATTRACTIONS -->
+<section class="section white" id="attractions">
+<div class="inner">
+<div class="section-heading">
+<div class="section-label">EXPLORE THE ISLAND</div>
+<h2>Attractions</h2>
+<p>
+Discover the natural wonders and iconic places that make Siargao
+one of the Philippines' most loved island destinations.
+</p>
+</div>
+
+<div class="attractions">
+
+<article class="card">
+<img class="card-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_9_Boardwalk%2C_Siargao.jpg"
+alt="Cloud 9 Siargao boardwalk"
+loading="lazy">
+<div class="card-content">
+<div class="card-number">01 · GENERAL LUNA</div>
+<h3>Cloud 9</h3>
+<p>
+The island's iconic surf destination, known for its powerful
+waves and famous wooden boardwalk overlooking the ocean.
+</p>
+</div>
+</article>
+
+<article class="card">
+<img class="card-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/SUGBA_LAGOON_(MAY_2019).jpg"
+alt="Sugba Lagoon"
+loading="lazy">
+<div class="card-content">
+<div class="card-number">02 · DEL CARMEN</div>
+<h3>Sugba Lagoon</h3>
+<p>
+A beautiful natural lagoon surrounded by mangroves and
+limestone scenery, perfect for kayaking, swimming and
+peaceful water adventures.
+</p>
+</div>
+</article>
+
+<article class="card">
+<img class="card-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Magpupungko_Beach.jpg"
+alt="Magpupungko rock pools"
+loading="lazy">
+<div class="card-content">
+<div class="card-number">03 · PILAR</div>
+<h3>Magpupungko Rock Pools</h3>
+<p>
+Natural tidal pools framed by rock formations and clear
+coastal waters. Visit during suitable low-tide conditions
+and follow local safety guidance.
+</p>
+</div>
+</article>
+
+<article class="card">
+<img class="card-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/The_blue_sunset_in_guyam_island_siargao_philippines.jpg"
+alt="Guyam Island"
+loading="lazy">
+<div class="card-content">
+<div class="card-number">04 · GENERAL LUNA</div>
+<h3>Guyam Island</h3>
+<p>
+A small tropical island surrounded by beautiful waters,
+known for its palm trees, sandy shoreline and island-hopping
+experience.
+</p>
+</div>
+</article>
+
+<article class="card">
+<img class="card-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Daku_Island_Siargao.jpg"
+alt="Daku Island"
+loading="lazy">
+<div class="card-content">
+<div class="card-number">05 · GENERAL LUNA</div>
+<h3>Daku Island</h3>
+<p>
+Known for its long sandy shoreline and welcoming island
+atmosphere, Daku is a popular stop for swimming and enjoying
+fresh seafood.
+</p>
+</div>
+</article>
+
+<article class="card">
+<img class="card-image"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Naked_Island_Siargao.jpg"
+alt="Naked Island Siargao"
+loading="lazy">
+<div class="card-content">
+<div class="card-number">06 · GENERAL LUNA</div>
+<h3>Naked Island</h3>
+<p>
+A beautiful sandbar with no permanent vegetation, offering
+open sea views and a unique island-hopping stop.
+</p>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- A TASTE -->
+<section class="section">
+<div class="text-content">
+<div class="section-label">LOCAL FLAVORS</div>
+<h2>A Taste of Siargao</h2>
+<p>
+Siargao offers a relaxed dining scene featuring fresh seafood,
+Filipino favorites, tropical fruits and a growing selection of
+international cuisine.
+</p>
+
+<h3>Island Dining</h3>
+<p>
+Enjoy freshly grilled fish, local seafood dishes, Filipino comfort
+food and refreshments made with tropical ingredients. Explore the
+island's local eateries, cafés and beachfront restaurants.
+</p>
+
+<h3>What to Try</h3>
+<ul>
+<li>Freshly grilled fish and seafood.</li>
+<li>Filipino dishes and local specialties.</li>
+<li>Fresh tropical fruits and coconut refreshments.</li>
+<li>Island cafés and relaxed beachfront dining.</li>
+</ul>
+</div>
+</section>
+
+<!-- PLAN YOUR JOURNEY -->
+<section class="feature">
+<div class="section-label">THE SIARGAO EXPERIENCE</div>
+<h2>Plan Your Journey</h2>
+<p>
+Take your time exploring the island. From surfing and island hopping
+to discovering lagoons and local communities, Siargao offers a
+memorable experience for every kind of traveler.
+</p>
+</section>
+
+<!-- ITINERARY -->
+<section class="section white" id="itinerary">
+<div class="text-content">
+<div class="section-label">MAKE THE MOST OF YOUR VISIT</div>
+<h2>Itinerary</h2>
+
+<h3>DAY 1 · Arrival & General Luna</h3>
+<p>
+Arrive at Sayak Airport, transfer to your accommodation and
+explore General Luna. Visit Cloud 9 and enjoy a relaxed island
+evening.
+</p>
+
+<h3>DAY 2 · Island Hopping</h3>
+<p>
+Discover Guyam Island, Daku Island and Naked Island. Enjoy
+swimming, sightseeing and fresh island meals.
+</p>
+
+<h3>DAY 3 · Sugba Lagoon</h3>
+<p>
+Explore Del Carmen's mangrove surroundings and visit Sugba Lagoon
+for a day of natural scenery and water activities.
+</p>
+
+<h3>DAY 4 · Magpupungko & Departure</h3>
+<p>
+Visit Magpupungko Rock Pools if the tide and schedule permit.
+Return to your accommodation and prepare for departure.
+</p>
+
+<p>
+<em>
+Suggested itinerary only. Check tide schedules, weather,
+boat availability and local tour arrangements before travel.
+</em>
+</p>
+</div>
+</section>
+
+<!-- TRAVEL TIPS -->
+<section class="section" id="travel-tips">
+<div class="text-content">
+<div class="section-label">TRAVEL ESSENTIALS</div>
+<h2>Travel Tips</h2>
+
+<h3>Getting There</h3>
+<p>
+Fly to Sayak Airport in Siargao and arrange land transportation
+to your accommodation.
+</p>
+
+<h3>Getting Around</h3>
+<p>
+Motorbike rentals, tricycles and local transportation are common
+ways to explore the island. Follow road safety rules and wear
+appropriate protective gear.
+</p>
+
+<h3>When to Visit</h3>
+<p>
+Weather and sea conditions vary throughout the year. Check
+forecasts before booking outdoor activities and boat excursions.
+</p>
+
+<h3>What to Bring</h3>
+<ul>
+<li>Comfortable clothing and swimwear.</li>
+<li>Sun protection and reusable water bottle.</li>
+<li>Waterproof bag for boat excursions.</li>
+<li>Cash for local purchases and transport.</li>
+<li>Personal essentials and basic first-aid supplies.</li>
+</ul>
+
+<h3>Important Reminder</h3>
+<p>
+Check the tide schedule before visiting Magpupungko Rock Pools.
+Follow local guides and safety instructions during surfing,
+swimming and island-hopping activities.
+</p>
+</div>
+</section>
+
+<!-- TRAVEL RESPONSIBLY -->
+<section class="section white">
+<div class="text-content">
+<div class="section-label">RESPECT THE ISLAND</div>
+<h2>Travel Responsibly</h2>
+<p>
+Help preserve Siargao's natural beauty and support the communities
+that make the island special.
+</p>
+<ul>
+<li>Keep beaches and natural areas free from litter.</li>
+<li>Respect marine life and coral reef environments.</li>
+<li>Support local businesses and community-based tourism.</li>
+<li>Follow local environmental rules and tour guidelines.</li>
+<li>Respect local traditions, communities and private property.</li>
+</ul>
+</div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="section">
+<div class="inner">
+<div class="section-heading">
+<div class="section-label">A GLIMPSE OF THE ISLAND</div>
+<h2>Photo Gallery</h2>
+</div>
+
+<div class="gallery">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_9_Boardwalk%2C_Siargao.jpg"
+alt="Cloud 9" loading="lazy">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/SUGBA_LAGOON_(MAY_2019).jpg"
+alt="Sugba Lagoon" loading="lazy">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Magpupungko_Beach.jpg"
+alt="Magpupungko" loading="lazy">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_blue_sunset_in_guyam_island_siargao_philippines.jpg"
+alt="Guyam Island" loading="lazy">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Daku_Island_Siargao.jpg"
+alt="Daku Island" loading="lazy">
+</div>
+</div>
+</section>
+
+<!-- CLOSING -->
+<section class="feature">
+<div class="section-label">FWORLD TRAVEL GUIDE 2027</div>
+<h2>Discover the Beauty of Siargao</h2>
+<p>
+Find your own rhythm in an island where the ocean, nature and
+community come together. Siargao is waiting to be discovered.
+</p>
+</section>
+
+<!-- FACEBOOK SHARE -->
+<section class="share">
+<div class="section-label">SHARE THE JOURNEY</div>
+<h2>Share Siargao</h2>
+<p>Let your friends discover the beauty of this island paradise.</p>
+
+<a class="share-button"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fsiargao.html"
+target="_blank"
+rel="noopener noreferrer">
+SHARE ON FACEBOOK
+</a>
+</section>
+
+<!-- PLAN YOUR TRIP -->
+<section class="plan-trip">
+<div class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</div>
+<h2>PLAN YOUR TRIP</h2>
+<p>
+Ready to experience the beauty of Siargao?
+Let your next island adventure begin here.
+</p>
+</section>
+
+</main>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong>
+<br><br>
+PHILIPPINES · ASIA · WORLD
+<br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
