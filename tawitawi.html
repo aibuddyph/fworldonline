@@ -1,1 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tawi-Tawi | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Tawi-Tawi, the southernmost province of the Philippines, with its spectacular sandbars, island communities, Islamic heritage and rich maritime culture.">
+<meta property="og:title" content="Tawi-Tawi | FWORLD Travel Guide">
+<meta property="og:description" content="Explore the islands, culture and natural beauty of Tawi-Tawi.">
+<meta property="og:image" content="https://i0.wp.com/outoftownblog.com/wp-content/uploads/2021/01/Panampangan-Island-1.jpg?fit=1500%2C1000&ssl=1">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+--black: #101010;
+--gold: #c9a45c;
+--light-gold: #e5cb91;
+--cream: #f7f5f0;
+--white: #fff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: Georgia, 'Times New Roman', serif;
+background: var(--cream);
+color: var(--black);
+line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.topbar {
+background: var(--black);
+color: white;
+text-align: center;
+padding: 18px 12px;
+letter-spacing: 3px;
+font-size: 12px;
+}
+
+.topbar strong {
+color: var(--gold);
+font-size: 18px;
+letter-spacing: 4px;
+}
+
+nav {
+background: white;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 35px;
+padding: 17px 12px;
+border-bottom: 1px solid #e7e1d6;
+position: sticky;
+top: 0;
+z-index: 20;
+}
+
+nav a {
+font-family: Arial, sans-serif;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 1.5px;
+transition: .25s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+min-height: 610px;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 70px 20px;
+background:
+linear-gradient(rgba(0,0,0,.32), rgba(0,0,0,.65)),
+url("https://i0.wp.com/outoftownblog.com/wp-content/uploads/2021/01/Panampangan-Island-1.jpg?fit=1500%2C1000&ssl=1")
+center 48% / cover no-repeat;
+}
+
+.hero-content {
+max-width: 850px;
+position: relative;
+z-index: 1;
+}
+
+.eyebrow {
+color: var(--light-gold);
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 5px;
+margin-bottom: 20px;
+}
+
+.hero h1 {
+font-size: clamp(43px, 8vw, 82px);
+line-height: 1.08;
+font-weight: normal;
+letter-spacing: 2px;
+margin-bottom: 22px;
+}
+
+.hero p {
+font-size: 17px;
+max-width: 650px;
+margin: auto;
+color: #f5f1e9;
+}
+
+.gold-line {
+width: 65px;
+height: 2px;
+background: var(--gold);
+margin: 25px auto;
+}
+
+.section {
+max-width: 1120px;
+margin: auto;
+padding: 85px 25px;
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 42px;
+}
+
+.section-heading span {
+color: #a78442;
+font-family: Arial, sans-serif;
+font-size: 10px;
+letter-spacing: 4px;
+font-weight: bold;
+}
+
+.section-heading h2 {
+font-size: clamp(30px, 5vw, 43px);
+font-weight: normal;
+margin-top: 10px;
+}
+
+.intro {
+max-width: 850px;
+margin: auto;
+text-align: center;
+font-size: 17px;
+color: #4e4a43;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.place-card {
+background: white;
+border: 1px solid #e9e4db;
+overflow: hidden;
+transition: transform .3s, box-shadow .3s;
+}
+
+.place-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 30px rgba(0,0,0,.09);
+}
+
+.place-card img {
+width: 100%;
+height: 235px;
+object-fit: cover;
+display: block;
+background: #ddd;
+}
+
+.card-copy { padding: 24px; }
+
+.card-copy h3 {
+font-size: 22px;
+font-weight: normal;
+margin-bottom: 10px;
+}
+
+.card-copy p {
+color: #666;
+font-size: 14px;
+line-height: 1.8;
+}
+
+.dark-section {
+background: var(--black);
+color: white;
+}
+
+.dark-section .section-heading h2 { color: white; }
+
+.food-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+max-width: 900px;
+margin: auto;
+}
+
+.food-item {
+border-bottom: 1px solid #514a3c;
+padding: 20px 5px;
+}
+
+.food-item h3 {
+color: var(--light-gold);
+font-size: 21px;
+font-weight: normal;
+margin-bottom: 6px;
+}
+
+.food-item p {
+color: #d0ccc4;
+font-size: 14px;
+}
+
+.itinerary {
+max-width: 850px;
+margin: auto;
+}
+
+.day {
+display: grid;
+grid-template-columns: 120px 1fr;
+gap: 25px;
+padding: 25px 0;
+border-bottom: 1px solid #ddd5c7;
+}
+
+.day-label {
+color: #a78442;
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 2px;
+}
+
+.day h3 {
+font-size: 22px;
+font-weight: normal;
+margin-bottom: 7px;
+}
+
+.day p { color: #666; font-size: 15px; }
+
+.tips {
+max-width: 850px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 20px;
+}
+
+.tip {
+background: white;
+padding: 24px;
+border-left: 3px solid var(--gold);
+}
+
+.tip h3 {
+font-size: 19px;
+font-weight: normal;
+margin-bottom: 8px;
+}
+
+.tip p { font-size: 14px; color: #666; }
+
+.responsible {
+background: #eee9df;
+padding: 35px;
+max-width: 850px;
+margin: auto;
+text-align: center;
+}
+
+.responsible p { color: #555; }
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+}
+
+.gallery img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+display: block;
+background: #ddd;
+}
+
+.share {
+text-align: center;
+margin-top: 45px;
+}
+
+.share a {
+display: inline-block;
+background: #171717;
+color: white;
+padding: 13px 25px;
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 2px;
+transition: .25s;
+}
+
+.share a:hover {
+background: var(--gold);
+color: #111;
+}
+
+.plan {
+background: #111;
+text-align: center;
+padding: 75px 20px;
+color: white;
+}
+
+.plan h2 {
+font-size: clamp(30px, 5vw, 42px);
+font-weight: normal;
+margin-bottom: 12px;
+}
+
+.plan p {
+color: #d2cec6;
+margin-bottom: 27px;
+}
+
+.plan-button {
+display: inline-block;
+background: var(--gold);
+color: #111;
+padding: 15px 35px;
+font-family: Arial, sans-serif;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 2px;
+transition: .25s;
+}
+
+.plan-button:hover {
+background: white;
+transform: translateY(-2px);
+}
+
+footer {
+background: #080808;
+color: #aaa;
+text-align: center;
+padding: 27px 15px;
+font-family: Arial, sans-serif;
+font-size: 10px;
+letter-spacing: 2px;
+}
+
+footer strong { color: var(--gold); }
+
+@media (max-width: 760px) {
+nav { gap: 13px; padding: 15px 5px; }
+nav a { font-size: 9px; letter-spacing: .7px; }
+.hero { min-height: 500px; }
+.cards { grid-template-columns: 1fr; }
+.food-grid { grid-template-columns: 1fr; }
+.tips { grid-template-columns: 1fr; }
+.gallery { grid-template-columns: repeat(2, 1fr); }
+.gallery img { height: 170px; }
+.day { grid-template-columns: 1fr; gap: 8px; }
+.section { padding: 65px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<strong>FWORLD</strong><br>
+TRAVEL GUIDE
+</header>
+
+<nav>
+<a href="travelguide2027.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">BARMM · PHILIPPINES</div>
+<h1>Tawi-Tawi</h1>
+<div class="gold-line"></div>
+<p>Where endless blue waters, beautiful sandbars, island traditions and centuries of heritage meet at the southern edge of the Philippines.</p>
+</div>
+</section>
+
+<section class="section" id="overview">
+<div class="section-heading">
+<span>DISCOVER TAWI-TAWI</span>
+<h2>DESTINATION OVERVIEW</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="intro">
+<p>
+At the southernmost edge of the Philippines lies <strong>Tawi-Tawi</strong>,
+an island province in the Bangsamoro Autonomous Region in Muslim Mindanao.
+It is a destination of extraordinary coastlines, turquoise waters,
+traditional island communities and a rich maritime heritage.
+</p>
+<br>
+<p>
+From the sweeping white sandbar of Panampangan Island to the green
+heights of Bud Bongao and the historic mosque of Simunul, Tawi-Tawi
+offers an experience shaped by nature, faith and centuries of cultural exchange.
+</p>
+<br>
+<p>
+Its Sama, Sama-Bajau, Tausug and other communities preserve traditions
+closely connected to the sea, weaving, trade and island life.
+</p>
+</div>
+</section>
+
+<section class="section" id="attractions">
+<div class="section-heading">
+<span>PLACES TO EXPLORE</span>
+<h2>ATTRACTIONS</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="cards">
+
+<article class="place-card">
+<img src="https://i0.wp.com/outoftownblog.com/wp-content/uploads/2021/01/Panampangan-Island-1.jpg?fit=1500%2C1000&ssl=1" alt="Panampangan Island sandbar">
+<div class="card-copy">
+<h3>Panampangan Island</h3>
+<p>Walk along a spectacular white sandbar stretching into clear turquoise waters. At low tide, the sandbar extends for several kilometers, creating one of the province's most unforgettable island views.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bud_bongao.jpg" alt="Bud Bongao mountain">
+<div class="card-copy">
+<h3>Bud Bongao</h3>
+<p>Discover the iconic forested mountain overlooking Bongao. Its summit offers sweeping views of the surrounding islands and sea, while its trails hold cultural and spiritual significance.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh_Karimul_Makhdum_Mosque_BIO_file_photo.jpg" alt="Sheikh Karimul Makhdum Mosque">
+<div class="card-copy">
+<h3>Sheikh Karimul Makhdum Mosque</h3>
+<p>Visit the historic mosque in Tubig-Indangan, Simunul, associated with the arrival of Islam in the Philippines in 1380. It is an important landmark of faith and history.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sitangkai.jpg" alt="Sitangkai island community">
+<div class="card-copy">
+<h3>Sitangkai</h3>
+<p>Experience a remarkable island municipality known for its waterways, stilt communities, boat transport and extensive seaweed-farming livelihood.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh_Karimul_Makhdum_Mosque_BIO_file_photo.jpg" alt="Historic mosque in Simunul">
+<div class="card-copy">
+<h3>Simunul Island</h3>
+<p>Explore an island with deep historical and cultural importance, including the heritage site connected to Sheikh Karimul Makhdum and the early history of Islam in the country.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://cdn.mountains.com.ph/photos/1bd44be2-5800-4780-b297-f3fa0b79638e/ca0305d71265eb92311d6cd2a1ec9a01.jpg" alt="Mount Bongao coastal landscape">
+<div class="card-copy">
+<h3>Bongao Island</h3>
+<p>Discover the provincial capital's coastal scenery, local markets, island communities and access to some of Tawi-Tawi's best-known natural attractions.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://i0.wp.com/outoftownblog.com/wp-content/uploads/2021/01/Panampangan-Island-1.jpg?fit=1500%2C1000&ssl=1" alt="Tawi-Tawi island coastline">
+<div class="card-copy">
+<h3>Sangay Siapuh Island</h3>
+<p>Enjoy the beauty of a secluded island escape, with pale sand and clear waters. Check local boat arrangements and access conditions before visiting.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sitangkai.jpg" alt="Island waters and coastal settlement">
+<div class="card-copy">
+<h3>Seaweed Farms</h3>
+<p>See the seaweed-growing livelihood that supports many island communities and has helped make Tawi-Tawi one of the country's major seaweed-producing provinces.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bud_bongao.jpg" alt="Natural landscape of Tawi-Tawi">
+<div class="card-copy">
+<h3>Baloboc Cave</h3>
+<p>Explore an important archaeological and cultural site in Bongao associated with some of the oldest evidence of human settlement in the region. Visits should be arranged with local authorities.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="dark-section">
+<div class="section">
+<div class="section-heading">
+<span>FLAVORS OF THE ISLANDS</span>
+<h2>A TASTE OF TAWI-TAWI</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="food-grid">
+
+<div class="food-item">
+<h3>Fresh Seafood</h3>
+<p>Enjoy fresh fish, crabs, prawns and other seafood prepared with the flavors and cooking traditions of coastal communities.</p>
+</div>
+
+<div class="food-item">
+<h3>Seaweed Dishes</h3>
+<p>Discover local preparations featuring seaweed, an important part of the province's food culture and livelihood.</p>
+</div>
+
+<div class="food-item">
+<h3>Jaha</h3>
+<p>Try a traditional rice-based delicacy enjoyed in parts of the southern Philippines and the Sulu Archipelago.</p>
+</div>
+
+<div class="food-item">
+<h3>Panyam</h3>
+<p>A familiar traditional fried snack made from rice flour and other simple ingredients, enjoyed with tea or coffee.</p>
+</div>
+
+<div class="food-item">
+<h3>Lukut-Lukut</h3>
+<p>Discover a delicate traditional rice-based treat associated with the food heritage of Muslim communities in the south.</p>
+</div>
+
+<div class="food-item">
+<h3>Island-Style Cooking</h3>
+<p>Experience home-cooked meals, fresh ingredients and local flavors shaped by the province's close relationship with the sea.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="itinerary">
+<div class="section-heading">
+<span>MAKE THE MOST OF YOUR STAY</span>
+<h2>PLAN YOUR JOURNEY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<div class="day-label">DAY 01</div>
+<div>
+<h3>Arrival and Bongao Discovery</h3>
+<p>Arrive in Bongao, settle into your accommodation and explore the town. Discover local markets, coastal views and the atmosphere of the provincial capital.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 02</div>
+<div>
+<h3>Bud Bongao Adventure</h3>
+<p>Arrange a guided trek to Bud Bongao. Enjoy the forest surroundings and panoramic views, while respecting the mountain's cultural and spiritual importance.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 03</div>
+<div>
+<h3>Panampangan Island Escape</h3>
+<p>Set aside a full day for a boat excursion to Panampangan Island. Enjoy the sandbar and clear waters, subject to weather, sea conditions and local tour arrangements.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 04</div>
+<div>
+<h3>Simunul Heritage Journey</h3>
+<p>Visit Simunul and the historic Sheikh Karimul Makhdum Mosque with appropriate local arrangements. Learn about the island's heritage and the history of Islam in the Philippines.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 05</div>
+<div>
+<h3>Local Culture and Departure</h3>
+<p>Enjoy a relaxed morning, discover local products and crafts, then prepare for your return journey.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="travel-tips">
+<div class="section-heading">
+<span>BEFORE YOU GO</span>
+<h2>TRAVEL TIPS</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+
+<div class="tip">
+<h3>Plan Your Route</h3>
+<p>Many travelers reach Bongao through connecting flights via Zamboanga City. Check current flight availability and schedules before booking.</p>
+</div>
+
+<div class="tip">
+<h3>Arrange Island Transfers</h3>
+<p>Boat trips to outer islands require advance coordination. Confirm departure points, travel times and return arrangements with local operators.</p>
+</div>
+
+<div class="tip">
+<h3>Check Local Advisories</h3>
+<p>Security conditions and travel guidance can vary between municipalities. Check current official advisories and consult local tourism authorities before traveling.</p>
+</div>
+
+<div class="tip">
+<h3>Respect Religious Sites</h3>
+<p>Dress modestly, observe local customs and ask permission before taking photographs inside mosques or other sacred places.</p>
+</div>
+
+<div class="tip">
+<h3>Bring Essentials</h3>
+<p>Pack sun protection, drinking water, comfortable footwear, modest clothing, cash and a power bank.</p>
+</div>
+
+<div class="tip">
+<h3>Respect the Sea</h3>
+<p>Follow local boat safety instructions, wear life jackets and avoid island excursions when sea or weather conditions are unsafe.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>PEOPLE · CULTURE · HERITAGE</span>
+<h2>TRAVEL RESPONSIBLY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="responsible">
+<p>
+Tawi-Tawi's islands are home to communities whose lives and traditions
+are closely connected to the sea. Respect local customs, religious
+practices and community spaces. Support local guides and artisans,
+avoid disturbing marine life, protect coral reefs and bring your
+waste back with you. Leave every island as beautiful as you found it.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>CAPTURE THE EXPERIENCE</span>
+<h2>PHOTO GALLERY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://i0.wp.com/outoftownblog.com/wp-content/uploads/2021/01/Panampangan-Island-1.jpg?fit=1500%2C1000&ssl=1" alt="Panampangan Island sandbar">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bud_bongao.jpg" alt="Bud Bongao">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh_Karimul_Makhdum_Mosque_BIO_file_photo.jpg" alt="Historic mosque in Simunul">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sitangkai.jpg" alt="Sitangkai">
+<img src="https://cdn.mountains.com.ph/photos/1bd44be2-5800-4780-b297-f3fa0b79638e/ca0305d71265eb92311d6cd2a1ec9a01.jpg" alt="Bongao coastal landscape">
+<img src="https://filamstaff.stanford.edu/sites/g/files/sbiybj17621/files/styles/breakpoint_2xl_2x/public/media/image/gallery/image008_0.jpg?itok=aPOipLDs" alt="Traditional stilt houses in Tawi-Tawi">
+</div>
+
+<div class="share">
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Ftawitawi.html" target="_blank" rel="noopener">SHARE THIS DESTINATION</a>
+</div>
+</section>
+
+<section class="plan" id="plan-your-trip">
+<h2>Ready to Discover Tawi-Tawi?</h2>
+<p>Let your next island adventure begin with FWORLD Travel Guide.</p>
+<a class="plan-button" href="#plan-your-trip">PLAN YOUR TRIP</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br><br>
+DISCOVER · EXPERIENCE · EXPLORE<br><br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
 
