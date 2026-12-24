@@ -1,1 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zamboanga City | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Zamboanga City — the City of Flowers, its pink sand beaches, colorful vintas, historic landmarks, island escapes and vibrant culture.">
+<meta property="og:title" content="Zamboanga City | FWORLD Travel Guide">
+<meta property="og:description" content="Discover the color, culture and coastal beauty of Zamboanga City.">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Dos_Isla_de_Santa_Cruz.JPG">
+<meta property="og:type" content="website">
 
+<style>
+:root {
+--black: #101010;
+--gold: #c9a45c;
+--light-gold: #e5cb91;
+--cream: #f7f5f0;
+--white: #fff;
+--gray: #777;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: Georgia, 'Times New Roman', serif;
+background: var(--cream);
+color: var(--black);
+line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.topbar {
+background: var(--black);
+color: var(--white);
+text-align: center;
+padding: 18px 12px;
+letter-spacing: 3px;
+font-size: 12px;
+}
+
+.topbar strong {
+color: var(--gold);
+font-size: 18px;
+letter-spacing: 4px;
+}
+
+nav {
+background: #fff;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 35px;
+padding: 17px 12px;
+border-bottom: 1px solid #e7e1d6;
+position: sticky;
+top: 0;
+z-index: 20;
+}
+
+nav a {
+font-family: Arial, sans-serif;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 1.5px;
+transition: .25s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+min-height: 610px;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 70px 20px;
+background:
+linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.65)),
+url("https://commons.wikimedia.org/wiki/Special:FilePath/Dos_Isla_de_Santa_Cruz.JPG")
+center 48% / cover no-repeat;
+}
+
+.hero-content {
+max-width: 850px;
+position: relative;
+z-index: 1;
+}
+
+.eyebrow {
+color: var(--light-gold);
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 5px;
+margin-bottom: 20px;
+}
+
+.hero h1 {
+font-size: clamp(43px, 8vw, 82px);
+line-height: 1.08;
+font-weight: normal;
+letter-spacing: 2px;
+margin-bottom: 22px;
+}
+
+.hero p {
+font-size: 17px;
+max-width: 650px;
+margin: auto;
+color: #f5f1e9;
+}
+
+.gold-line {
+width: 65px;
+height: 2px;
+background: var(--gold);
+margin: 25px auto;
+}
+
+.section {
+max-width: 1120px;
+margin: auto;
+padding: 85px 25px;
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 42px;
+}
+
+.section-heading span {
+color: #a78442;
+font-family: Arial, sans-serif;
+font-size: 10px;
+letter-spacing: 4px;
+font-weight: bold;
+}
+
+.section-heading h2 {
+font-size: clamp(30px, 5vw, 43px);
+font-weight: normal;
+margin-top: 10px;
+}
+
+.intro {
+max-width: 850px;
+margin: auto;
+text-align: center;
+font-size: 17px;
+color: #4e4a43;
+}
+
+.intro strong { color: #171717; }
+
+.cards {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.place-card {
+background: white;
+border: 1px solid #e9e4db;
+overflow: hidden;
+transition: transform .3s, box-shadow .3s;
+}
+
+.place-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 30px rgba(0,0,0,.09);
+}
+
+.place-card img {
+width: 100%;
+height: 235px;
+object-fit: cover;
+display: block;
+background: #ddd;
+}
+
+.card-copy { padding: 24px; }
+
+.card-copy h3 {
+font-size: 22px;
+font-weight: normal;
+margin-bottom: 10px;
+}
+
+.card-copy p {
+color: #666;
+font-size: 14px;
+line-height: 1.8;
+}
+
+.dark-section {
+background: var(--black);
+color: white;
+}
+
+.dark-section .section-heading h2 { color: white; }
+
+.dark-section .intro { color: #d2cec6; }
+
+.food-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+max-width: 900px;
+margin: auto;
+}
+
+.food-item {
+border-bottom: 1px solid #514a3c;
+padding: 20px 5px;
+}
+
+.food-item h3 {
+color: var(--light-gold);
+font-size: 21px;
+font-weight: normal;
+margin-bottom: 6px;
+}
+
+.food-item p {
+color: #d0ccc4;
+font-size: 14px;
+}
+
+.itinerary {
+max-width: 850px;
+margin: auto;
+}
+
+.day {
+display: grid;
+grid-template-columns: 120px 1fr;
+gap: 25px;
+padding: 25px 0;
+border-bottom: 1px solid #ddd5c7;
+}
+
+.day-label {
+color: #a78442;
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 2px;
+}
+
+.day h3 {
+font-size: 22px;
+font-weight: normal;
+margin-bottom: 7px;
+}
+
+.day p { color: #666; font-size: 15px; }
+
+.tips {
+max-width: 850px;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 20px;
+}
+
+.tip {
+background: white;
+padding: 24px;
+border-left: 3px solid var(--gold);
+}
+
+.tip h3 {
+font-size: 19px;
+font-weight: normal;
+margin-bottom: 8px;
+}
+
+.tip p { font-size: 14px; color: #666; }
+
+.responsible {
+background: #eee9df;
+padding: 35px;
+max-width: 850px;
+margin: auto;
+text-align: center;
+}
+
+.responsible p { color: #555; }
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+}
+
+.gallery img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+display: block;
+background: #ddd;
+}
+
+.share {
+text-align: center;
+margin-top: 45px;
+}
+
+.share a {
+display: inline-block;
+background: #171717;
+color: white;
+padding: 13px 25px;
+font-family: Arial, sans-serif;
+font-size: 11px;
+letter-spacing: 2px;
+transition: .25s;
+}
+
+.share a:hover {
+background: var(--gold);
+color: #111;
+}
+
+.plan {
+background: #111;
+text-align: center;
+padding: 75px 20px;
+color: white;
+}
+
+.plan h2 {
+font-size: clamp(30px, 5vw, 42px);
+font-weight: normal;
+margin-bottom: 12px;
+}
+
+.plan p {
+color: #d2cec6;
+margin-bottom: 27px;
+}
+
+.plan-button {
+display: inline-block;
+background: var(--gold);
+color: #111;
+padding: 15px 35px;
+font-family: Arial, sans-serif;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 2px;
+transition: .25s;
+}
+
+.plan-button:hover {
+background: white;
+transform: translateY(-2px);
+}
+
+footer {
+background: #080808;
+color: #aaa;
+text-align: center;
+padding: 27px 15px;
+font-family: Arial, sans-serif;
+font-size: 10px;
+letter-spacing: 2px;
+}
+
+footer strong { color: var(--gold); }
+
+@media (max-width: 760px) {
+nav { gap: 13px; padding: 15px 5px; }
+nav a { font-size: 9px; letter-spacing: .7px; }
+.hero { min-height: 500px; }
+.cards { grid-template-columns: 1fr; }
+.food-grid { grid-template-columns: 1fr; }
+.tips { grid-template-columns: 1fr; }
+.gallery { grid-template-columns: repeat(2, 1fr); }
+.gallery img { height: 170px; }
+.day { grid-template-columns: 1fr; gap: 8px; }
+.section { padding: 65px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<strong>FWORLD</strong><br>
+TRAVEL GUIDE
+</header>
+
+<nav>
+<a href="travelguide2027.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">ZAMBOANGA PENINSULA · PHILIPPINES</div>
+<h1>Zamboanga City</h1>
+<div class="gold-line"></div>
+<p>Where colorful vintas, rich heritage, island adventures and the warmth of many cultures come together.</p>
+</div>
+</section>
+
+<section class="section" id="overview">
+<div class="section-heading">
+<span>DISCOVER ZAMBOANGA</span>
+<h2>DESTINATION OVERVIEW</h2>
+<div class="gold-line"></div>
+</div>
+<div class="intro">
+<p>
+Known as the <strong>City of Flowers</strong>, Zamboanga City is a destination
+shaped by the sea, history and a remarkable blend of cultures.
+From the famous pink shoreline of Great Santa Cruz Island to the
+historic walls of Fort Pilar, the city offers a journey filled with
+color, character and discovery.
+</p>
+<br>
+<p>
+Its vibrant traditions, Chavacano heritage, colorful vintas and
+coastal landscapes make Zamboanga a memorable destination in
+the southern Philippines.
+</p>
+</div>
+</section>
+
+<section class="section" id="attractions">
+<div class="section-heading">
+<span>PLACES TO EXPLORE</span>
+<h2>ATTRACTIONS</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="cards">
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dos_Isla_de_Santa_Cruz.JPG" alt="Great Santa Cruz Island pink sand beach">
+<div class="card-copy">
+<h3>Great Santa Cruz Island</h3>
+<p>Discover the famous pink sand beach, where white sand meets naturally crushed red coral. Enjoy its beautiful coastal scenery and protected island environment.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Pilar_Zamboanga.jpg" alt="Fort Pilar in Zamboanga City">
+<div class="card-copy">
+<h3>Fort Pilar</h3>
+<p>Step into the city's Spanish colonial past at this historic fortress and open-air shrine dedicated to Nuestra Señora del Pilar.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paseo_del_Mar.JPG" alt="Paseo del Mar Zamboanga">
+<div class="card-copy">
+<h3>Paseo del Mar</h3>
+<p>Enjoy a relaxing seaside promenade, local food and beautiful coastal views. It is also a departure point for island excursions.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Once_Islas_Zamboanga.jpg" alt="Once Islas Zamboanga">
+<div class="card-copy">
+<h3>Once Islas</h3>
+<p>Explore a cluster of scenic islands and islets known for clear waters, quiet beaches and community-based eco-cultural tourism.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Yakan_Weaving.jpg" alt="Yakan traditional weaving">
+<div class="card-copy">
+<h3>Yakan Weaving Village</h3>
+<p>Discover the artistry of Yakan textiles, intricate patterns and traditional weaving techniques. Support local artisans by choosing authentic handmade products.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Colorful_Rainbow_Mosque_Zamboanga.jpg" alt="Rainbow Mosque Zamboanga City">
+<div class="card-copy">
+<h3>Rainbow Mosque</h3>
+<p>Admire the colorful exterior of Masjid Al-Islamia, a striking landmark that reflects the city's rich cultural and religious diversity. Observe proper etiquette when visiting a place of worship.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pasonanca_Park_Zamboanga.jpg" alt="Pasonanca Park">
+<div class="card-copy">
+<h3>Pasonanca Park</h3>
+<p>Take a refreshing break surrounded by greenery in one of Zamboanga City's well-known outdoor spaces.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Zamboanga_City_Hall.jpg" alt="Zamboanga City Hall">
+<div class="card-copy">
+<h3>Zamboanga City Hall</h3>
+<p>Visit a historic city landmark and appreciate the architectural character of the city's civic center.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vinta_Zamboanga.jpg" alt="Colorful vinta boats in Zamboanga">
+<div class="card-copy">
+<h3>Vinta Experience</h3>
+<p>See the colorful traditional sails that have become an iconic symbol of Zamboanga's maritime heritage and identity.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="dark-section">
+<div class="section">
+<div class="section-heading">
+<span>FLAVORS OF THE CITY</span>
+<h2>A TASTE OF ZAMBOANGA</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="food-grid">
+<div class="food-item">
+<h3>Satti</h3>
+<p>A local breakfast favorite featuring grilled skewers served with a rich, spicy sauce and rice.</p>
+</div>
+<div class="food-item">
+<h3>Curacha</h3>
+<p>A distinctive spanner crab enjoyed with local sauces and prepared in different Zamboangueño styles.</p>
+</div>
+<div class="food-item">
+<h3>Knickerbocker</h3>
+<p>A colorful chilled dessert made with fruit, jelly, milk and ice cream.</p>
+</div>
+<div class="food-item">
+<h3>Lokot-Lokot</h3>
+<p>A traditional crispy delicacy made from rice flour, shaped into delicate golden rolls.</p>
+</div>
+<div class="food-item">
+<h3>Seafood Dishes</h3>
+<p>Enjoy fresh seafood and coastal flavors inspired by the city's relationship with the sea.</p>
+</div>
+<div class="food-item">
+<h3>Chavacano Cuisine</h3>
+<p>Experience local dishes influenced by the city's unique cultural and culinary heritage.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="itinerary">
+<div class="section-heading">
+<span>MAKE THE MOST OF YOUR STAY</span>
+<h2>PLAN YOUR JOURNEY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<div class="day-label">DAY 01</div>
+<div>
+<h3>Heritage and City Discovery</h3>
+<p>Explore Fort Pilar, visit the city center and Zamboanga City Hall, discover local culture at the Yakan Weaving Village, and enjoy the evening at Paseo del Mar.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 02</div>
+<div>
+<h3>Great Santa Cruz Island</h3>
+<p>Set aside a day for the famous pink sand beach and its natural surroundings. Arrange your visit with the city tourism office in advance.</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 03</div>
+<div>
+<h3>Island Escape and Local Flavors</h3>
+<p>Explore Once Islas subject to tour availability and local guidelines. Return to the city for local food, souvenir shopping and a final taste of Zamboanga.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="travel-tips">
+<div class="section-heading">
+<span>BEFORE YOU GO</span>
+<h2>TRAVEL TIPS</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>Plan around the generally drier months, while checking the weather forecast before traveling.</p>
+</div>
+<div class="tip">
+<h3>Island Reservations</h3>
+<p>Great Santa Cruz Island visits are regulated. Coordinate with the city tourism office ahead of your planned visit.</p>
+</div>
+<div class="tip">
+<h3>What to Bring</h3>
+<p>Bring sun protection, comfortable clothing, drinking water, cash and a valid ID for island excursions.</p>
+</div>
+<div class="tip">
+<h3>Respect Local Culture</h3>
+<p>Dress appropriately at religious and cultural sites. Ask permission before photographing people or private spaces.</p>
+</div>
+<div class="tip">
+<h3>Getting Around</h3>
+<p>Use local transport and arrange trusted guides or accredited tour operators for island trips.</p>
+</div>
+<div class="tip">
+<h3>Travel Updates</h3>
+<p>Check local advisories, tour schedules, sea conditions and access requirements before departure.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>PEOPLE · CULTURE · HERITAGE</span>
+<h2>TRAVEL RESPONSIBLY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="responsible">
+<p>
+Zamboanga's identity is shaped by diverse communities and living traditions.
+Respect local customs, support community artisans, follow island conservation
+rules, avoid leaving waste behind and help protect its beaches, mangroves and
+marine life. Travel with curiosity, kindness and respect.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>CAPTURE THE EXPERIENCE</span>
+<h2>PHOTO GALLERY</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dos_Isla_de_Santa_Cruz.JPG" alt="Santa Cruz Island">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Isla_Great_Santa_Cruz.JPG" alt="Great Santa Cruz Island">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/STA_CRUZ_1.jpg" alt="Pink beach of Santa Cruz">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paseo_del_Mar.JPG" alt="Paseo del Mar">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Isla_Great_Santa_Cruz1.JPG" alt="Santa Cruz Island scenery">
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Isla_Great_Santa_Cruz21.JPG" alt="Coastal scenery of Santa Cruz">
+</div>
+
+<div class="share">
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fzamboanga.html" target="_blank" rel="noopener">SHARE THIS DESTINATION</a>
+</div>
+</section>
+
+<section class="plan" id="plan-your-trip">
+<h2>Ready to Discover Zamboanga?</h2>
+<p>Let your next journey begin with FWORLD Travel Guide.</p>
+<a class="plan-button" href="#plan-your-trip">PLAN YOUR TRIP</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br><br>
+DISCOVER · EXPERIENCE · EXPLORE<br><br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
