@@ -1,1 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Vietnam | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Vietnam with FWORLD Travel Guide. Explore Ha Long Bay, Hanoi, Hoi An, Hue, Da Nang, Ho Chi Minh City and more.">
+<meta property="og:title" content="Vietnam | FWORLD Travel Guide">
+<meta property="og:description" content="Discover the beauty, culture and timeless charm of Vietnam.">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/HaLongBay.JPG">
+<meta property="og:url" content="https://www.fworld.online/vietnam.html">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--black:#101010;
+--gold:#c9a45c;
+--cream:#f7f5f0;
+--white:#fff;
+--muted:#777;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--black);line-height:1.7}
+a{text-decoration:none;color:inherit}
+
+.topbar{
+background:var(--black);color:white;padding:17px 6%;
+display:flex;justify-content:space-between;align-items:center;
+gap:20px;position:sticky;top:0;z-index:100;
+border-bottom:1px solid rgba(201,164,92,.35)
+}
+.brand{font-family:'Playfair Display',serif;font-size:19px;letter-spacing:1.5px;white-space:nowrap}
+.brand span{color:var(--gold)}
+.nav{display:flex;gap:25px;align-items:center;justify-content:flex-end}
+.nav a{color:#eee;font-size:10px;letter-spacing:1.4px;font-weight:700;transition:color .25s}
+.nav a:hover{color:var(--gold)}
+
+.hero{
+min-height:680px;height:82vh;position:relative;
+display:flex;align-items:center;justify-content:center;text-align:center;color:white;
+background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.68)),
+url("https://commons.wikimedia.org/wiki/Special:FilePath/HaLongBay.JPG") center 48%/cover no-repeat
+}
+.hero-content{padding:30px 20px;max-width:900px}
+.eyebrow{color:var(--gold);letter-spacing:5px;font-size:11px;font-weight:700;margin-bottom:20px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(58px,10vw,112px);line-height:1.05;letter-spacing:5px;margin-bottom:18px}
+.hero-subtitle{font-size:clamp(12px,2vw,16px);letter-spacing:5px;font-weight:500}
+.hero-line{width:75px;height:2px;background:var(--gold);margin:30px auto}
+.hero-description{max-width:620px;margin:auto;color:#eee;font-size:15px}
+
+.intro{max-width:1000px;margin:auto;padding:95px 25px 80px;text-align:center}
+.section-label{color:var(--gold);font-size:10px;letter-spacing:3px;font-weight:700;margin-bottom:13px}
+h2{font-family:'Playfair Display',serif;font-size:clamp(31px,5vw,47px);line-height:1.2;font-weight:600;margin-bottom:22px}
+.intro p{color:#555;max-width:790px;margin:auto;font-size:15px}
+
+.content-section{padding:80px 7%}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading p{max-width:700px;margin:auto;color:var(--muted);font-size:14px}
+
+.attractions{background:var(--white)}
+.attraction-grid{
+max-width:1150px;margin:auto;
+display:grid;grid-template-columns:repeat(3,1fr);gap:22px
+}
+.attraction-card{
+background:white;border:1px solid #e8e4dc;padding:28px 25px;
+transition:transform .25s,box-shadow .25s
+}
+.attraction-card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+.number{color:var(--gold);font-family:'Playfair Display',serif;font-size:29px;margin-bottom:12px}
+.attraction-card h3{font-family:'Playfair Display',serif;font-size:21px;margin-bottom:10px}
+.attraction-card p{color:#666;font-size:13px}
+
+.taste{background:#f0ede6}
+.taste-content{max-width:950px;margin:auto;text-align:center}
+.taste-content p{color:#555;font-size:15px;margin-bottom:22px}
+.food-list{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.food-list span{border:1px solid var(--gold);padding:10px 19px;font-size:12px;background:rgba(255,255,255,.55)}
+
+.journey{background:var(--black);color:white}
+.journey .section-heading p{color:#bbb}
+.journey-grid{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.journey-item{padding:25px;border:1px solid rgba(201,164,92,.35);background:rgba(255,255,255,.035)}
+.journey-item h3{font-family:'Playfair Display',serif;color:var(--gold);font-size:21px;margin-bottom:9px}
+.journey-item p{color:#ccc;font-size:13px}
+
+.itinerary{background:white}
+.itinerary-list{max-width:850px;margin:auto}
+.day{display:grid;grid-template-columns:105px 1fr;gap:25px;padding:23px 0;border-bottom:1px solid #e6e1d7}
+.day-number{color:var(--gold);font-family:'Playfair Display',serif;font-size:22px}
+.day h3{font-family:'Playfair Display',serif;font-size:20px;margin-bottom:5px}
+.day p{color:#666;font-size:13px}
+
+.tips{background:#f0ede6}
+.tips-list{max-width:850px;margin:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.tip{padding:23px;background:white;border-left:3px solid var(--gold)}
+.tip h3{font-family:'Playfair Display',serif;font-size:18px;margin-bottom:7px}
+.tip p{font-size:13px;color:#666}
+
+.responsible{background:white;text-align:center}
+.responsible-content{max-width:800px;margin:auto}
+.responsible-content p{color:#555;font-size:14px;margin-bottom:15px}
+
+.gallery{background:var(--black);color:white}
+.gallery .section-heading p{color:#bbb}
+.gallery-grid{
+max-width:1200px;margin:auto;
+display:grid;grid-template-columns:repeat(2,1fr);gap:15px
+}
+.gallery-grid img{
+display:block;width:100%;height:330px;object-fit:cover;
+background:#292929;transition:transform .3s,opacity .3s
+}
+.gallery-grid img:hover{transform:scale(1.015);opacity:.9}
+
+.plan{padding:90px 20px;background:#f0ede6;text-align:center}
+.plan p{color:#666;max-width:600px;margin:0 auto 30px;font-size:14px}
+.plan-button{
+display:inline-block;background:var(--gold);color:#111;padding:16px 38px;
+font-size:11px;font-weight:700;letter-spacing:2px;transition:.25s
+}
+.plan-button:hover{background:var(--black);color:white;transform:translateY(-2px)}
+
+.share{padding:30px 20px;text-align:center;background:white}
+.share a{display:inline-block;border:1px solid #222;padding:12px 25px;font-size:10px;letter-spacing:1.5px;font-weight:700;transition:.25s}
+.share a:hover{background:var(--black);color:white}
+
+footer{background:var(--black);color:#aaa;text-align:center;padding:30px 20px;font-size:11px;letter-spacing:1px}
+footer strong{color:var(--gold);font-family:'Playfair Display',serif;font-size:17px;display:block;margin-bottom:8px}
+
+@media(max-width:850px){
+.topbar{flex-direction:column;gap:12px;padding:13px 15px}
+.nav{gap:17px;justify-content:center;flex-wrap:wrap}
+.nav a{font-size:9px}
+.hero{min-height:570px;height:75vh}
+.attraction-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.brand{font-size:17px}
+.nav{gap:13px}
+.hero{min-height:520px;height:72vh;background-position:center}
+.hero h1{letter-spacing:2px}
+.hero-subtitle{letter-spacing:3px}
+.hero-description{font-size:13px}
+.intro{padding:65px 22px}
+.content-section{padding:65px 22px}
+.attraction-grid,.journey-grid,.tips-list,.gallery-grid{grid-template-columns:1fr}
+.attraction-card{padding:24px}
+.day{grid-template-columns:75px 1fr;gap:12px}
+.gallery-grid img{height:250px}
+.plan{padding:70px 22px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<a href="travelguide2027.html" class="brand">FWORLD <span>TRAVEL GUIDE</span></a>
+<nav class="nav">
+<a href="travelguide2027.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">FWORLD TRAVEL GUIDE PRESENTS</div>
+<h1>VIETNAM</h1>
+<div class="hero-subtitle">TIMELESS CHARM</div>
+<div class="hero-line"></div>
+<p class="hero-description">
+A land of breathtaking landscapes, ancient traditions,
+vibrant cities and unforgettable journeys.
+</p>
+</div>
+</section>
+
+<section class="intro">
+<div class="section-label">DESTINATION OVERVIEW</div>
+<h2>Discover the Beauty of Vietnam</h2>
+<p>
+Vietnam is a country of remarkable contrasts, where centuries-old
+traditions meet the energy of modern life. From the emerald waters
+and limestone islands of Ha Long Bay to the lantern-lit streets of
+Hoi An, the imperial heritage of Hue and the lively streets of
+Ho Chi Minh City, every destination offers a different experience.
+Explore mountain landscapes, peaceful rivers, historic towns,
+tropical beaches and a food culture loved around the world.
+Vietnam invites travellers to slow down, explore deeply and
+discover the beauty of every journey.
+</p>
+</section>
+
+<section class="content-section attractions" id="attractions">
+<div class="section-heading">
+<div class="section-label">EXPLORE THE COUNTRY</div>
+<h2>Attractions</h2>
+<p>
+Discover Vietnam's natural wonders, historic landmarks,
+cultural treasures and beautiful coastal destinations.
+</p>
+</div>
+
+<div class="attraction-grid">
+<article class="attraction-card">
+<div class="number">01</div>
+<h3>Ha Long Bay</h3>
+<p>
+Admire a spectacular seascape of limestone islands and emerald
+waters. Discover the bay through cruises, caves and kayaking.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">02</div>
+<h3>Hanoi Old Quarter</h3>
+<p>
+Explore the capital's historic streets, traditional shops,
+temples, cafés and lively local atmosphere.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">03</div>
+<h3>Hoi An Ancient Town</h3>
+<p>
+Wander through preserved heritage streets, colourful lanterns,
+riverside cafés and traditional architecture.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">04</div>
+<h3>Da Nang</h3>
+<p>
+Enjoy beautiful beaches, the Marble Mountains, modern city
+attractions and easy access to central Vietnam's heritage sites.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">05</div>
+<h3>Hue Imperial City</h3>
+<p>
+Discover the former imperial capital, its historic citadel,
+royal tombs and beautiful pagodas.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">06</div>
+<h3>Ho Chi Minh City</h3>
+<p>
+Experience a dynamic southern city known for its history,
+markets, architecture, cafés and vibrant street life.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">07</div>
+<h3>Sa Pa</h3>
+<p>
+Discover mountain scenery, rice terraces, traditional villages
+and trekking routes in northern Vietnam.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">08</div>
+<h3>Ninh Binh</h3>
+<p>
+Cruise along peaceful waterways surrounded by limestone
+mountains, caves and beautiful countryside.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">09</div>
+<h3>Phong Nha</h3>
+<p>
+Explore impressive cave systems, underground rivers
+and spectacular natural landscapes.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">10</div>
+<h3>Phu Quoc Island</h3>
+<p>
+Relax on tropical beaches, discover island scenery
+and enjoy the laid-back coastal atmosphere.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">11</div>
+<h3>Da Lat</h3>
+<p>
+Enjoy cool highland weather, pine forests, gardens,
+waterfalls and charming cafés.
+</p>
+</article>
+
+<article class="attraction-card">
+<div class="number">12</div>
+<h3>Mekong Delta</h3>
+<p>
+Experience river life, floating markets, tropical orchards
+and traditional communities along the waterways.
+</p>
+</article>
+</div>
+</section>
+
+<section class="content-section taste">
+<div class="taste-content">
+<div class="section-label">A TASTE OF VIETNAM</div>
+<h2>A Culinary Journey</h2>
+<p>
+Vietnamese cuisine is celebrated for its fresh ingredients,
+fragrant herbs, balanced flavours and regional diversity.
+From steaming bowls of noodle soup to street-side favourites
+and traditional coffee, every meal offers a taste of the country's
+rich food culture.
+</p>
+<p>
+Discover the flavours of northern, central and southern Vietnam
+through its beloved dishes and local food traditions.
+</p>
+
+<div class="food-list">
+<span>Pho</span>
+<span>Banh Mi</span>
+<span>Goi Cuon</span>
+<span>Bun Cha</span>
+<span>Cao Lau</span>
+<span>Mi Quang</span>
+<span>Bun Bo Hue</span>
+<span>Com Tam</span>
+<span>Vietnamese Coffee</span>
+<span>Che</span>
+</div>
+</div>
+</section>
+
+<section class="content-section journey">
+<div class="section-heading">
+<div class="section-label">MAKE THE MOST OF YOUR VISIT</div>
+<h2>Plan Your Journey</h2>
+<p>
+Vietnam offers a beautiful mix of nature, culture,
+history and coastal experiences.
+</p>
+</div>
+
+<div class="journey-grid">
+<div class="journey-item">
+<h3>Nature & Landscapes</h3>
+<p>
+Discover Ha Long Bay, Ninh Binh, Sa Pa and Phong Nha
+for unforgettable scenery and outdoor adventures.
+</p>
+</div>
+
+<div class="journey-item">
+<h3>Culture & Heritage</h3>
+<p>
+Explore Hanoi, Hoi An, Hue and traditional communities
+to experience Vietnam's history and cultural identity.
+</p>
+</div>
+
+<div class="journey-item">
+<h3>Beaches & Islands</h3>
+<p>
+Enjoy the coastlines of Da Nang, Nha Trang and Phu Quoc
+for relaxing escapes and seaside experiences.
+</p>
+</div>
+
+<div class="journey-item">
+<h3>Food & Local Life</h3>
+<p>
+Taste regional specialities, visit local markets
+and discover the everyday rhythm of Vietnamese cities.
+</p>
+</div>
+</div>
+</section>
+
+<section class="content-section itinerary" id="itinerary">
+<div class="section-heading">
+<div class="section-label">A WEEK IN VIETNAM</div>
+<h2>7-Day Vietnam Itinerary</h2>
+<p>
+A suggested journey through northern and central Vietnam,
+combining iconic landscapes, heritage and local experiences.
+</p>
+</div>
+
+<div class="itinerary-list">
+<div class="day">
+<div class="day-number">DAY 01</div>
+<div>
+<h3>Discover Hanoi</h3>
+<p>
+Explore Hoan Kiem Lake, the Old Quarter, historic streets
+and local cafés. Experience the capital's food and culture.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-number">DAY 02</div>
+<div>
+<h3>Hanoi Heritage</h3>
+<p>
+Visit the Temple of Literature, One Pillar Pagoda
+and selected museums before enjoying a traditional
+water puppet performance.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-number">DAY 03</div>
+<div>
+<h3>Journey to Ha Long Bay</h3>
+<p>
+Travel to Ha Long Bay and enjoy a scenic cruise
+among limestone islands, caves and beautiful waters.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-number">DAY 04</div>
+<div>
+<h3>Travel to Hoi An</h3>
+<p>
+Return from the bay and travel via Da Nang to Hoi An.
+Enjoy the charm of the ancient town in the evening.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-number">DAY 05</div>
+<div>
+<h3>Explore Hoi An</h3>
+<p>
+Discover historic houses, traditional architecture,
+the Japanese Covered Bridge and lantern-lit streets.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-number">DAY 06</div>
+<div>
+<h3>Discover Hue</h3>
+<p>
+Visit the Imperial City and explore the royal heritage
+and historic landmarks of Vietnam's former imperial capital.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-number">DAY 07</div>
+<div>
+<h3>Da Nang & Departure</h3>
+<p>
+Enjoy a final visit to Da Nang's beaches or city attractions
+before departure, depending on your flight schedule.
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="content-section tips" id="travel-tips">
+<div class="section-heading">
+<div class="section-label">TRAVEL SMART</div>
+<h2>Travel Tips</h2>
+<p>
+Prepare for a comfortable and memorable journey
+through Vietnam.
+</p>
+</div>
+
+<div class="tips-list">
+<div class="tip">
+<h3>01. Getting Around</h3>
+<p>
+Domestic flights, trains, buses and private transfers
+connect many of Vietnam's major destinations.
+</p>
+</div>
+
+<div class="tip">
+<h3>02. Weather & Seasons</h3>
+<p>
+Weather varies between northern, central and southern Vietnam.
+Check regional forecasts when planning your travel dates.
+</p>
+</div>
+
+<div class="tip">
+<h3>03. Local Currency</h3>
+<p>
+The Vietnamese dong (VND) is the local currency.
+Keep some cash available for markets and smaller shops.
+</p>
+</div>
+
+<div class="tip">
+<h3>04. Comfortable Clothing</h3>
+<p>
+Bring comfortable walking shoes and suitable clothing.
+Dress respectfully when visiting temples and religious sites.
+</p>
+</div>
+
+<div class="tip">
+<h3>05. Street & Food Safety</h3>
+<p>
+Choose clean and busy food establishments, drink safe water
+and take care when crossing busy streets.
+</p>
+</div>
+
+<div class="tip">
+<h3>06. Entry Requirements</h3>
+<p>
+Check current visa rules, passport validity and entry
+requirements before departure.
+</p>
+</div>
+</div>
+</section>
+
+<section class="content-section responsible">
+<div class="responsible-content">
+<div class="section-label">TRAVEL WITH PURPOSE</div>
+<h2>Travel Responsibly</h2>
+<p>
+Vietnam's natural beauty and cultural heritage deserve
+thoughtful care. Help preserve its landscapes, historic
+communities and local traditions through responsible travel.
+</p>
+<p>
+Respect cultural customs, support local businesses,
+reduce plastic waste, follow conservation guidelines
+and treat natural environments with care.
+</p>
+<p>
+Travel with an open heart and leave every destination
+better for the people and communities who call it home.
+</p>
+</div>
+</section>
+
+<section class="content-section gallery">
+<div class="section-heading">
+<div class="section-label">SEE THE COUNTRY</div>
+<h2>Photo Gallery</h2>
+<p>
+A glimpse of Vietnam's spectacular landscapes,
+historic cities and timeless beauty.
+</p>
+</div>
+
+<div class="gallery-grid">
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/HaLongBay.JPG"
+alt="Ha Long Bay limestone islands in Vietnam"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Hoan_Kiem_Lake_photo.jpg"
+alt="Hoan Kiem Lake in Hanoi Vietnam"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Hoi_An_Ancient_town.jpg"
+alt="Hoi An Ancient Town in Vietnam"
+loading="lazy">
+
+<img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Vietnam%2C_Hue%2C_Imperial_City_of_Hue.jpg"
+alt="Imperial City of Hue in Vietnam"
+loading="lazy">
+</div>
+</section>
+
+<section class="plan" id="plan-your-trip">
+<div class="section-label">YOUR NEXT ADVENTURE STARTS HERE</div>
+<h2>Plan Your Trip to Vietnam</h2>
+<p>
+Ready to discover Vietnam? Start planning your journey
+through its beautiful landscapes, vibrant cities and rich culture.
+</p>
+<a class="plan-button" href="#plan-your-trip">PLAN YOUR TRIP</a>
+</section>
+
+<section class="share">
+<a
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fvietnam.html"
+target="_blank"
+rel="noopener noreferrer">
+SHARE THIS DESTINATION
+</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong>
+<p>DISCOVER MORE. TRAVEL FURTHER. EXPERIENCE THE WORLD.</p>
+<p style="margin-top:10px;">© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.</p>
+</footer>
+
+</body>
+</html>
