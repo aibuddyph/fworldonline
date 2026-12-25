@@ -1,1 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netherlands Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover the Netherlands with FWORLD Travel Guide. Explore Amsterdam canals, Keukenhof tulips, Dutch windmills, Giethoorn and Rotterdam.">
+<meta name="keywords" content="Netherlands travel guide, Amsterdam, Keukenhof, Zaanse Schans, Kinderdijk, Giethoorn, Rotterdam">
+<meta property="og:title" content="Discover the Netherlands | FWORLD Travel Guide">
+<meta property="og:description" content="Explore beautiful canals, colorful tulip gardens, historic windmills and charming Dutch towns.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=1200">
+<meta property="og:url" content="https://www.fworld.online/netherlands.html">
+<meta property="og:type" content="website">
 
+<style>
+:root {
+--black:#090909;
+--white:#fff;
+--gold:#c9a45c;
+--light:#f5f3ef;
+}
+* {margin:0;padding:0;box-sizing:border-box;}
+html {scroll-behavior:smooth;}
+body {
+font-family:Arial,Helvetica,sans-serif;
+background:#fff;
+color:#222;
+line-height:1.7;
+}
+a {text-decoration:none;}
+.topbar {
+background:var(--black);
+color:var(--gold);
+text-align:center;
+padding:13px 10px;
+font-size:13px;
+letter-spacing:3px;
+font-weight:bold;
+}
+nav {
+background:#111;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+padding:17px 12px;
+border-top:1px solid #292929;
+}
+nav a {
+color:white;
+font-size:11px;
+letter-spacing:1.5px;
+transition:.3s;
+}
+nav a:hover {color:var(--gold);}
+.hero {
+min-height:590px;
+background:
+linear-gradient(rgba(0,0,0,.30),rgba(0,0,0,.68)),
+url("https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=2000") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:50px 20px;
+}
+.hero-content {max-width:850px;}
+.eyebrow {
+color:var(--gold);
+letter-spacing:5px;
+font-size:12px;
+font-weight:bold;
+margin-bottom:18px;
+}
+.hero h1 {
+font-family:Georgia,serif;
+font-size:clamp(45px,9vw,90px);
+letter-spacing:5px;
+line-height:1.1;
+margin-bottom:18px;
+}
+.hero p {
+max-width:650px;
+margin:auto;
+font-size:16px;
+color:#eee;
+}
+.gold-line {
+width:65px;
+height:2px;
+background:var(--gold);
+margin:24px auto;
+}
+.section {padding:75px 7%;}
+.section-heading {
+text-align:center;
+margin-bottom:40px;
+}
+.section-heading span {
+color:#a98747;
+letter-spacing:4px;
+font-size:11px;
+font-weight:bold;
+}
+.section-heading h2 {
+font-family:Georgia,serif;
+font-size:clamp(30px,5vw,43px);
+color:#151515;
+margin-top:8px;
+}
+.intro {
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:16px;
+color:#555;
+}
+.feature-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+.place-card {
+background:white;
+border:1px solid #e9e5dc;
+box-shadow:0 8px 25px rgba(0,0,0,.06);
+overflow:hidden;
+transition:.3s;
+}
+.place-card:hover {
+transform:translateY(-5px);
+box-shadow:0 14px 30px rgba(0,0,0,.12);
+}
+.place-card img {
+width:100%;
+height:235px;
+object-fit:cover;
+display:block;
+}
+.place-card .content {padding:22px;}
+.place-card h3 {
+font-family:Georgia,serif;
+font-size:22px;
+margin-bottom:9px;
+color:#171717;
+}
+.place-card p {font-size:14px;color:#666;}
+.gold-label {
+color:#a98747;
+font-size:10px;
+letter-spacing:2px;
+font-weight:bold;
+text-transform:uppercase;
+margin-bottom:8px;
+}
+.soft-section {background:var(--light);}
+.culture-grid {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+max-width:1100px;
+margin:auto;
+}
+.culture-grid img {
+width:100%;
+height:370px;
+object-fit:cover;
+}
+.culture-grid h3 {
+font-family:Georgia,serif;
+font-size:30px;
+margin-bottom:15px;
+}
+.culture-grid p {color:#555;margin-bottom:12px;}
+.itinerary {max-width:850px;margin:auto;}
+.day {
+padding:20px 25px;
+border-left:2px solid var(--gold);
+margin-bottom:20px;
+background:#faf9f6;
+}
+.day h3 {
+font-family:Georgia,serif;
+font-size:21px;
+margin-bottom:6px;
+}
+.day p {color:#626262;font-size:14px;}
+.tips {
+max-width:900px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+.tip {
+padding:20px;
+background:white;
+border:1px solid #e6e0d4;
+}
+.tip h3 {
+font-size:16px;
+margin-bottom:6px;
+color:#9b783b;
+}
+.tip p {font-size:14px;color:#666;}
+.gallery {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+}
+.gallery img {
+width:100%;
+height:220px;
+object-fit:cover;
+display:block;
+}
+.share-section {
+background:#111;
+color:white;
+text-align:center;
+padding:55px 20px;
+}
+.share-section h2 {
+font-family:Georgia,serif;
+font-size:30px;
+margin-bottom:10px;
+}
+.share-section p {color:#ccc;margin-bottom:22px;}
+.btn {
+display:inline-block;
+padding:13px 27px;
+background:var(--gold);
+color:#111;
+font-size:11px;
+font-weight:bold;
+letter-spacing:1.5px;
+transition:.3s;
+border:1px solid var(--gold);
+}
+.btn:hover {
+background:#fff;
+border-color:white;
+color:#111;
+}
+.plan {
+background:#f5f3ef;
+text-align:center;
+padding:75px 20px;
+}
+.plan h2 {
+font-family:Georgia,serif;
+font-size:clamp(30px,5vw,42px);
+margin-bottom:12px;
+}
+.plan p {
+color:#666;
+max-width:650px;
+margin:0 auto 25px;
+}
+footer {
+background:#090909;
+color:#aaa;
+text-align:center;
+padding:25px 15px;
+font-size:12px;
+letter-spacing:1px;
+}
+footer strong {color:var(--gold);}
+@media(max-width:850px) {
+.feature-grid {grid-template-columns:repeat(2,1fr);}
+.culture-grid {grid-template-columns:1fr;}
+.gallery {grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:560px) {
+.hero {min-height:480px;}
+nav {gap:14px;}
+nav a {font-size:10px;}
+.section {padding:55px 6%;}
+.feature-grid,.tips,.gallery {grid-template-columns:1fr;}
+.place-card img {height:230px;}
+.gallery img {height:240px;}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">FWORLD TRAVEL GUIDE</header>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">EUROPE • THE LOW COUNTRIES</div>
+<h1>NETHERLANDS</h1>
+<div class="gold-line"></div>
+<p>
+Discover a country of romantic canals, colorful tulip fields,
+historic windmills, charming villages and beautiful European cities.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>THE LAND OF TULIPS & WINDMILLS</span>
+<h2>Discover the Netherlands</h2>
+<div class="gold-line"></div>
+</div>
+
+<p class="intro">
+The Netherlands is a destination where timeless traditions meet modern
+European living. From Amsterdam's historic canal houses and world-class
+museums to the colorful flower gardens of Keukenhof, the country offers
+a remarkable mix of culture, history and natural beauty. Discover
+traditional windmills, peaceful waterways, charming towns and
+innovative architecture throughout this unforgettable destination.
+</p>
+</section>
+
+<section class="section soft-section" id="attractions">
+<div class="section-heading">
+<span>EXPLORE THE COUNTRY</span>
+<h2>Must-Visit Attractions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="feature-grid">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=900" alt="Amsterdam canals and historic houses">
+<div class="content">
+<div class="gold-label">The Dutch Capital</div>
+<h3>Amsterdam Canals</h3>
+<p>Explore the city's beautiful historic waterways, charming bridges and elegant canal houses. A canal cruise offers a memorable view of Amsterdam.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=900" alt="Colorful tulip fields in the Netherlands">
+<div class="content">
+<div class="gold-label">Garden of Europe</div>
+<h3>Keukenhof Gardens</h3>
+<p>Experience spectacular seasonal flower displays and colorful tulip gardens in Lisse, especially beautiful during the spring blooming season.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=900" alt="Traditional Dutch windmills">
+<div class="content">
+<div class="gold-label">Dutch Heritage</div>
+<h3>Zaanse Schans</h3>
+<p>Discover traditional windmills, green wooden houses, craft workshops and the historic character of the Dutch countryside.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=900" alt="Historic Dutch architecture">
+<div class="content">
+<div class="gold-label">Art & History</div>
+<h3>Rijksmuseum</h3>
+<p>Visit Amsterdam's celebrated national museum, home to remarkable Dutch art and historical collections, including works by Rembrandt.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Dutch countryside and waterways">
+<div class="content">
+<div class="gold-label">Village Escape</div>
+<h3>Giethoorn</h3>
+<p>Discover a peaceful village of canals, charming cottages and wooden bridges. Enjoy its unique waterways by boat.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="Rotterdam city architecture">
+<div class="content">
+<div class="gold-label">Modern Netherlands</div>
+<h3>Rotterdam</h3>
+<p>Experience a different side of the Netherlands through modern architecture, lively waterfront districts and innovative city design.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="Dutch historic city streets">
+<div class="content">
+<div class="gold-label">Historic City</div>
+<h3>Utrecht</h3>
+<p>Walk beside picturesque canals, explore historic streets and admire the famous Dom Tower in this charming university city.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Dutch countryside scenery">
+<div class="content">
+<div class="gold-label">UNESCO Heritage</div>
+<h3>Kinderdijk Windmills</h3>
+<p>See the famous collection of historic windmills and waterways that demonstrate the Netherlands' long relationship with water management.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="The Hague city architecture">
+<div class="content">
+<div class="gold-label">Royal & Political City</div>
+<h3>The Hague</h3>
+<p>Discover the country's seat of government, historic landmarks, cultural institutions and nearby seaside destination of Scheveningen.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>THE DUTCH WAY OF LIFE</span>
+<h2>Food, Culture & Traditions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="culture-grid">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000" alt="Dutch food and local cuisine">
+<div>
+<h3>A Taste of the Netherlands</h3>
+<p>
+Dutch food culture is known for comforting traditional dishes,
+fresh local ingredients and delicious sweet treats.
+</p>
+<p>
+Try stroopwafels, poffertjes, Dutch pancakes, bitterballen,
+herring and the famous Gouda cheese.
+</p>
+<p>
+Explore local markets, traditional cheese shops, cozy cafés
+and bakeries. Enjoy cycling culture, flower festivals,
+art museums and the relaxed atmosphere of Dutch towns.
+</p>
+</div>
+</div>
+</section>
+
+<section class="section soft-section" id="itinerary">
+<div class="section-heading">
+<span>PLAN YOUR EXPERIENCE</span>
+<h2>Suggested 7-Day Itinerary</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<h3>Day 1 – Arrival in Amsterdam</h3>
+<p>Arrive in Amsterdam, settle into your accommodation and enjoy a relaxing walk along the historic canals.</p>
+</div>
+
+<div class="day">
+<h3>Day 2 – Amsterdam Highlights</h3>
+<p>Explore the Rijksmuseum, Dam Square, canal district and the city's historic neighbourhoods.</p>
+</div>
+
+<div class="day">
+<h3>Day 3 – Zaanse Schans</h3>
+<p>Discover traditional windmills, Dutch crafts, wooden houses and local cheese-making traditions.</p>
+</div>
+
+<div class="day">
+<h3>Day 4 – Keukenhof Gardens</h3>
+<p>During the spring season, visit Keukenhof and the surrounding flower fields. Outside the blooming season, explore Haarlem or another nearby town.</p>
+</div>
+
+<div class="day">
+<h3>Day 5 – Giethoorn</h3>
+<p>Enjoy a scenic trip to the peaceful village of Giethoorn and experience its beautiful canals and boat rides.</p>
+</div>
+
+<div class="day">
+<h3>Day 6 – Rotterdam & The Hague</h3>
+<p>Explore Rotterdam's modern architecture before visiting the historic and cultural attractions of The Hague.</p>
+</div>
+
+<div class="day">
+<h3>Day 7 – Final Day & Departure</h3>
+<p>Enjoy a Dutch breakfast, shop for souvenirs and prepare for your journey home.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="travel-tips">
+<div class="section-heading">
+<span>TRAVEL SMART</span>
+<h2>Travel Tips</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>Spring is popular for tulip season, while late spring and summer offer pleasant conditions for exploring cities and countryside.</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>The Netherlands uses the Euro (€). Cards are widely used, but check payment options before visiting smaller establishments.</p>
+</div>
+
+<div class="tip">
+<h3>Getting Around</h3>
+<p>Trains, trams, buses and bicycles are convenient ways to explore the country. Consider public transport for travel between cities.</p>
+</div>
+
+<div class="tip">
+<h3>What to Pack</h3>
+<p>Bring comfortable walking shoes, layered clothing and a waterproof jacket. Weather can change throughout the day.</p>
+</div>
+
+<div class="tip">
+<h3>Local Etiquette</h3>
+<p>Be mindful of bicycle lanes, respect local customs and keep pathways clear when taking photographs.</p>
+</div>
+
+<div class="tip">
+<h3>Seasonal Attractions</h3>
+<p>Keukenhof is a seasonal attraction. Check its official opening dates before planning a spring visit.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section soft-section">
+<div class="section-heading">
+<span>MEMORIES OF THE NETHERLANDS</span>
+<h2>Destination Gallery</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=900" alt="Amsterdam canals">
+<img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=900" alt="Dutch tulip flowers">
+<img src="https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=900" alt="Dutch windmills">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="European countryside">
+<img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="European city architecture">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Dutch landscape">
+</div>
+</section>
+
+<section class="share-section">
+<h2>Love Discovering the Netherlands?</h2>
+<p>Share this travel guide with family and friends.</p>
+<a class="btn"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fnetherlands.html"
+target="_blank" rel="noopener">
+SHARE ON FACEBOOK
+</a>
+</section>
+
+<section class="plan">
+<div class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</div>
+<h2>Ready to Explore the Netherlands?</h2>
+<p>
+Let us help you plan your Dutch getaway. Start your travel inquiry
+and discover the canals, flower gardens, historic towns and beautiful
+landscapes of the Netherlands.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">
+PLAN YOUR TRIP
+</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br>
+Discover More. Experience More. Travel Beyond.
+<br><br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
