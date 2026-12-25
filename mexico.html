@@ -1,1 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Mexico Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Mexico with FWORLD Travel Guide. Explore Chichen Itza, Cancun, Tulum, Mexico City, Teotihuacan, Oaxaca and Mexico's beautiful destinations.">
+<meta name="keywords" content="Mexico travel guide, Mexico destinations, Chichen Itza, Cancun, Tulum, Mexico City, Teotihuacan, Oaxaca">
+<meta name="author" content="FWORLD Travel Guide">
+
+<meta property="og:title" content="Discover Mexico | FWORLD Travel Guide">
+<meta property="og:description" content="Explore Mexico's ancient Maya wonders, colorful cities, beautiful beaches and rich cultural heritage.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1200&q=85">
+<meta property="og:url" content="https://www.fworld.online/mexico.html">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+--black: #090909;
+--gold: #c9a45c;
+--white: #ffffff;
+--light: #f5f3ef;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: var(--black);
+color: var(--white);
+line-height: 1.7;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+.topbar {
+background: #050505;
+border-bottom: 1px solid rgba(201,164,92,.35);
+padding: 20px 6%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.brand {
+color: var(--gold);
+font-size: 19px;
+font-weight: 700;
+letter-spacing: 2px;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 22px;
+}
+
+nav a {
+color: #eee;
+font-size: 12px;
+letter-spacing: 1.4px;
+transition: .3s;
+}
+
+nav a:hover {
+color: var(--gold);
+}
+
+.hero {
+min-height: 620px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 100px 7%;
+background:
+linear-gradient(rgba(0,0,0,.30), rgba(0,0,0,.72)),
+url("https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=2000&q=90")
+center / cover no-repeat;
+}
+
+.hero-content {
+max-width: 850px;
+}
+
+.eyebrow {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 5px;
+text-transform: uppercase;
+margin-bottom: 18px;
+}
+
+.hero h1 {
+font-size: clamp(43px, 8vw, 86px);
+line-height: 1.05;
+letter-spacing: 3px;
+margin-bottom: 22px;
+text-transform: uppercase;
+}
+
+.hero p {
+max-width: 680px;
+margin: auto;
+color: #eee;
+font-size: 17px;
+}
+
+.hero-line {
+width: 75px;
+height: 3px;
+background: var(--gold);
+margin: 28px auto;
+}
+
+.section {
+padding: 85px 7%;
+}
+
+.section.light {
+background: var(--light);
+color: #171717;
+}
+
+.section-heading {
+text-align: center;
+max-width: 760px;
+margin: 0 auto 48px;
+}
+
+.section-heading span {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 4px;
+text-transform: uppercase;
+}
+
+.section-heading h2 {
+font-size: clamp(29px, 4vw, 43px);
+margin: 10px 0 15px;
+line-height: 1.2;
+}
+
+.section-heading p {
+color: #999;
+font-size: 15px;
+}
+
+.light .section-heading p {
+color: #666;
+}
+
+.intro {
+max-width: 950px;
+margin: auto;
+text-align: center;
+color: #d2d2d2;
+font-size: 17px;
+}
+
+.attraction-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.place-card {
+background: #151515;
+border: 1px solid rgba(201,164,92,.2);
+overflow: hidden;
+transition: transform .3s, border-color .3s;
+}
+
+.place-card:hover {
+transform: translateY(-6px);
+border-color: var(--gold);
+}
+
+.place-card img {
+width: 100%;
+height: 245px;
+object-fit: cover;
+display: block;
+}
+
+.place-info {
+padding: 24px;
+}
+
+.place-info h3 {
+color: var(--gold);
+font-size: 20px;
+margin-bottom: 9px;
+}
+
+.place-info p {
+color: #c4c4c4;
+font-size: 14px;
+}
+
+.food-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+max-width: 1050px;
+margin: auto;
+}
+
+.food-item {
+padding: 28px;
+border: 1px solid #dedbd5;
+background: #fff;
+}
+
+.food-item h3 {
+font-size: 19px;
+margin-bottom: 8px;
+color: #9b7537;
+}
+
+.food-item p {
+font-size: 14px;
+color: #555;
+}
+
+.itinerary {
+max-width: 850px;
+margin: auto;
+}
+
+.day {
+display: grid;
+grid-template-columns: 110px 1fr;
+gap: 25px;
+padding: 22px 0;
+border-bottom: 1px solid #333;
+}
+
+.day-label {
+color: var(--gold);
+font-weight: 700;
+letter-spacing: 1px;
+}
+
+.day h3 {
+margin-bottom: 5px;
+font-size: 18px;
+}
+
+.day p {
+color: #bbb;
+font-size: 14px;
+}
+
+.tips-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+max-width: 1000px;
+margin: auto;
+}
+
+.tip {
+padding: 25px;
+background: #151515;
+border-left: 3px solid var(--gold);
+}
+
+.tip h3 {
+color: var(--gold);
+margin-bottom: 8px;
+font-size: 17px;
+}
+
+.tip p {
+color: #c5c5c5;
+font-size: 14px;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 12px;
+}
+
+.gallery img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+display: block;
+transition: .3s;
+}
+
+.gallery img:hover {
+opacity: .8;
+}
+
+.share-section {
+text-align: center;
+padding: 65px 7%;
+background: #101010;
+}
+
+.share-section h2 {
+font-size: 27px;
+margin-bottom: 12px;
+}
+
+.share-section p {
+color: #aaa;
+margin-bottom: 25px;
+}
+
+.btn {
+display: inline-block;
+padding: 14px 30px;
+background: var(--gold);
+color: #090909;
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 1.5px;
+border: 1px solid var(--gold);
+transition: .3s;
+cursor: pointer;
+}
+
+.btn:hover {
+background: #fff;
+border-color: #fff;
+color: #000;
+}
+
+.plan {
+text-align: center;
+padding: 85px 7%;
+background:
+linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)),
+url("https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1800&q=85")
+center / cover no-repeat;
+}
+
+.plan h2 {
+font-size: clamp(30px, 5vw, 44px);
+margin-bottom: 15px;
+}
+
+.plan p {
+max-width: 650px;
+color: #ddd;
+margin: 0 auto 28px;
+}
+
+footer {
+text-align: center;
+padding: 28px 6%;
+background: #050505;
+color: #888;
+font-size: 12px;
+letter-spacing: 1px;
+}
+
+footer strong {
+color: var(--gold);
+}
+
+@media (max-width: 900px) {
+.attraction-grid,
+.food-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 600px) {
+.topbar {
+justify-content: center;
+text-align: center;
+padding: 18px 5%;
+}
+
+nav {
+justify-content: center;
+gap: 13px;
+}
+
+nav a {
+font-size: 10px;
+}
+
+.hero {
+min-height: 510px;
+padding: 80px 6%;
+}
+
+.hero p {
+font-size: 15px;
+}
+
+.section {
+padding: 65px 6%;
+}
+
+.attraction-grid,
+.food-grid,
+.tips-grid {
+grid-template-columns: 1fr;
+}
+
+.place-card img {
+height: 230px;
+}
+
+.day {
+grid-template-columns: 1fr;
+gap: 5px;
+}
+
+.gallery {
+grid-template-columns: 1fr 1fr;
+gap: 8px;
+}
+
+.gallery img {
+height: 155px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">FWORLD TRAVEL GUIDE</a>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">Explore North America</div>
+<h1>Mexico</h1>
+<div class="hero-line"></div>
+<p>
+A country of ancient civilizations, colorful streets,
+breathtaking beaches and unforgettable traditions.
+Discover the magic, flavors and vibrant spirit of Mexico.
+</p>
+</div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section">
+<div class="section-heading">
+<span>Where History Meets Color</span>
+<h2>Discover Mexico</h2>
+</div>
+
+<p class="intro">
+Mexico is a destination where ancient history and modern
+life come together in extraordinary ways. From the
+magnificent Maya temples of Chichén Itzá to the turquoise
+waters of Cancún, the country offers remarkable experiences
+for every traveler. Wander through historic colonial cities,
+discover Indigenous heritage, enjoy world-famous cuisine
+and experience the warmth of Mexican culture.
+</p>
+</section>
+
+<!-- ATTRACTIONS -->
+<section class="section light" id="attractions">
+<div class="section-heading">
+<span>Must-Visit Places</span>
+<h2>Iconic Mexican Attractions</h2>
+<p>
+Discover Mexico's extraordinary archaeological sites,
+vibrant cities and spectacular natural destinations.
+</p>
+</div>
+
+<div class="attraction-grid">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1000&q=85" alt="Ancient Maya archaeological site in Mexico">
+<div class="place-info">
+<h3>1. Chichén Itzá – Yucatán</h3>
+<p>
+Explore one of the most celebrated archaeological
+sites in the world. The magnificent Temple of
+Kukulcán reflects the extraordinary achievements
+of the ancient Maya civilization.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1510097467424-192d713fd8b2?auto=format&fit=crop&w=1000&q=85" alt="Cancun Caribbean beach">
+<div class="place-info">
+<h3>2. Cancún – Quintana Roo</h3>
+<p>
+Discover white-sand beaches, turquoise Caribbean
+waters, beautiful resorts and exciting marine
+adventures along Mexico's famous coastline.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1512813195386-6cf811ad3542?auto=format&fit=crop&w=1000&q=85" alt="Teotihuacan ancient pyramids">
+<div class="place-info">
+<h3>3. Teotihuacán – State of Mexico</h3>
+<p>
+Walk along the Avenue of the Dead and admire the
+extraordinary Pyramid of the Sun and Pyramid of
+the Moon in this ancient archaeological city.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&w=1000&q=85" alt="Mexico City historic architecture">
+<div class="place-info">
+<h3>4. Mexico City</h3>
+<p>
+Explore the historic Zócalo, magnificent museums,
+colorful neighborhoods, art galleries and
+impressive architecture in Mexico's capital.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1504730655501-17f3b9b3b5c1?auto=format&fit=crop&w=1000&q=85" alt="Tulum coastal scenery">
+<div class="place-info">
+<h3>5. Tulum – Quintana Roo</h3>
+<p>
+Discover ancient Maya ruins overlooking the Caribbean
+Sea, beautiful beaches and the region's famous
+freshwater cenotes.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1000&q=85" alt="Maya archaeological architecture">
+<div class="place-info">
+<h3>6. Palenque – Chiapas</h3>
+<p>
+Visit an extraordinary ancient Maya city surrounded
+by tropical rainforest. Discover its temples,
+carved monuments and archaeological heritage.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85" alt="Guanajuato colorful city landscape">
+<div class="place-info">
+<h3>7. Guanajuato – Guanajuato</h3>
+<p>
+Wander through colorful streets, beautiful plazas
+and historic architecture in one of Mexico's
+most charming colonial cities.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&w=1000&q=85" alt="Oaxaca historic city architecture">
+<div class="place-info">
+<h3>8. Oaxaca – Oaxaca</h3>
+<p>
+Experience Indigenous traditions, vibrant markets,
+beautiful colonial streets and celebrated regional
+cuisine. Explore nearby Monte Albán as well.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85" alt="Los Cabos coastline and ocean">
+<div class="place-info">
+<h3>9. Los Cabos – Baja California Sur</h3>
+<p>
+Enjoy dramatic desert landscapes, beautiful beaches,
+ocean adventures and the famous rock formation
+known as El Arco at Land's End.
+</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- FOOD AND CULTURE -->
+<section class="section light">
+<div class="section-heading">
+<span>A Taste of Mexico</span>
+<h2>Food, Culture & Experiences</h2>
+<p>
+Mexican cuisine is celebrated around the world for
+its bold flavors, regional traditions and rich heritage.
+</p>
+</div>
+
+<div class="food-grid">
+
+<div class="food-item">
+<h3>Tacos</h3>
+<p>
+Enjoy one of Mexico's most iconic dishes, made with
+tortillas and a variety of flavorful fillings.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Guacamole</h3>
+<p>
+Taste the classic avocado-based dish often served
+with fresh lime, herbs and traditional seasonings.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Mole</h3>
+<p>
+Discover a traditional Mexican sauce made with
+a complex blend of chilies, spices and other ingredients.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Enchiladas</h3>
+<p>
+Enjoy rolled tortillas filled with various ingredients
+and covered with rich traditional sauces.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Tamales</h3>
+<p>
+A traditional dish made from masa dough, filled with
+savory or sweet ingredients and wrapped in corn husks
+or banana leaves.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Churros</h3>
+<p>
+Try these popular fried pastries, often coated with
+cinnamon sugar and served with chocolate sauce.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- ITINERARY -->
+<section class="section" id="itinerary">
+<div class="section-heading">
+<span>Suggested Journey</span>
+<h2>10-Day Mexico Itinerary</h2>
+<p>
+A sample journey through Mexico's historic capital,
+ancient Maya heritage and beautiful Caribbean coast.
+</p>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<div class="day-label">DAY 1–2</div>
+<div>
+<h3>Mexico City</h3>
+<p>
+Explore the Zócalo, Metropolitan Cathedral,
+National Museum of Anthropology and colorful
+neighborhoods.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 3</div>
+<div>
+<h3>Teotihuacán</h3>
+<p>
+Take a day trip to discover the ancient pyramids
+and the remarkable history of this archaeological site.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 4</div>
+<div>
+<h3>Travel to Oaxaca</h3>
+<p>
+Explore the historic center, local markets and
+the region's famous culinary traditions.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 5</div>
+<div>
+<h3>Oaxaca & Monte Albán</h3>
+<p>
+Discover the ancient Zapotec archaeological site
+and experience Oaxaca's rich cultural heritage.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 6</div>
+<div>
+<h3>Travel to Cancún</h3>
+<p>
+Take a flight toward the Yucatán Peninsula and
+enjoy the Caribbean atmosphere.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 7</div>
+<div>
+<h3>Chichén Itzá</h3>
+<p>
+Visit the magnificent Maya archaeological city
+and discover the Temple of Kukulcán.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 8</div>
+<div>
+<h3>Tulum</h3>
+<p>
+Explore the coastal Maya ruins and enjoy the
+beautiful beaches of the Caribbean.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 9</div>
+<div>
+<h3>Playa del Carmen</h3>
+<p>
+Discover the beaches, local shops, restaurants
+and lively atmosphere of the Riviera Maya.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 10</div>
+<div>
+<h3>Departure</h3>
+<p>
+Enjoy a final morning by the Caribbean before
+heading to the airport for your return journey.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TRAVEL TIPS -->
+<section class="section light" id="tips">
+<div class="section-heading">
+<span>Travel Smart</span>
+<h2>Mexico Travel Tips</h2>
+<p>
+Prepare ahead and make your Mexican adventure
+comfortable and memorable.
+</p>
+</div>
+
+<div class="tips-grid">
+
+<div class="tip">
+<h3>Visa & Entry Requirements</h3>
+<p>
+Philippine passport holders should check current
+Mexican visa and entry requirements before traveling.
+Confirm the latest rules with the Mexican Embassy
+or official immigration authorities.
+</p>
+</div>
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>
+November to April is generally a popular period
+for drier weather in many destinations. Conditions
+vary by region, so plan according to your route.
+</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>
+Mexico uses the Mexican Peso (MXN). Carry some cash
+for local markets and small businesses while keeping
+a secure payment card available.
+</p>
+</div>
+
+<div class="tip">
+<h3>Language</h3>
+<p>
+Spanish is the main language. Learning simple greetings
+and useful Spanish phrases can make your trip easier.
+</p>
+</div>
+
+<div class="tip">
+<h3>Transportation</h3>
+<p>
+Domestic flights, intercity buses, authorized taxis
+and ride services are available in many destinations.
+Choose reputable transport providers.
+</p>
+</div>
+
+<div class="tip">
+<h3>Climate & Clothing</h3>
+<p>
+Mexico has tropical, desert, coastal and highland
+climates. Pack according to the regions you plan
+to visit and bring comfortable walking shoes.
+</p>
+</div>
+
+<div class="tip">
+<h3>Local Customs</h3>
+<p>
+Respect local traditions, archaeological sites,
+Indigenous communities and religious places.
+Ask permission before photographing people.
+</p>
+</div>
+
+<div class="tip">
+<h3>Travel Safety</h3>
+<p>
+Review current travel advisories for each state,
+use trusted transportation, keep valuables secure
+and follow local guidance.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+<div class="section-heading">
+<span>Captured Moments</span>
+<h2>Mexico Photo Gallery</h2>
+<p>
+A glimpse of Mexico's ancient wonders, colorful cities
+and beautiful coastlines.
+</p>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=700&q=85" alt="Ancient Mexican architecture">
+<img src="https://images.unsplash.com/photo-1510097467424-192d713fd8b2?auto=format&fit=crop&w=700&q=85" alt="Mexican Caribbean beach">
+<img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&w=700&q=85" alt="Mexican historic city">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=85" alt="Mexican coastline">
+</div>
+</section>
+
+<!-- FACEBOOK SHARE -->
+<section class="share-section">
+<h2>Love This Destination?</h2>
+<p>Share the beauty of Mexico with your friends and family.</p>
+<button class="btn" onclick="shareOnFacebook()">SHARE ON FACEBOOK</button>
+</section>
+
+<!-- PLAN YOUR TRIP -->
+<section class="plan">
+<div class="eyebrow">Your Next Adventure Starts Here</div>
+<h2>PLAN YOUR TRIP</h2>
+<p>
+Dreaming of exploring Mexico?
+Let us help you plan your next unforgettable journey.
+Start your travel inquiry with FWORLD.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">PLAN YOUR TRIP</a>
+</section>
+
+</main>
+
+<footer>
+<p>© 2027 <strong>FWORLD TRAVEL GUIDE</strong> | EXPLORE THE WORLD. DISCOVER MORE.</p>
+</footer>
+
+<script>
+function shareOnFacebook() {
+const pageUrl = "https://www.fworld.online/mexico.html";
+const shareUrl =
+"https://www.facebook.com/sharer/sharer.php?u=" +
+encodeURIComponent(pageUrl);
+
+window.open(
+shareUrl,
+"_blank",
+"width=650,height=500,noopener,noreferrer"
+);
+}
+</script>
+
+</body>
+</html>
