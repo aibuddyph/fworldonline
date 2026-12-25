@@ -1,1 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Canada Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Canada with FWORLD Travel Guide. Explore Banff National Park, Lake Louise, Niagara Falls, Vancouver, Toronto, Quebec City and more.">
+<meta name="keywords" content="Canada travel guide, Canada destinations, Banff National Park, Lake Louise, Niagara Falls, Vancouver, Toronto, Quebec City">
+<meta name="author" content="FWORLD Travel Guide">
+
+<meta property="og:title" content="Discover Canada | FWORLD Travel Guide">
+<meta property="og:description" content="Explore Canada's spectacular mountains, turquoise lakes, iconic cities and natural wonders.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503614472-8c93d56cd?auto=format&fit=crop&w=1200&q=85">
+<meta property="og:url" content="https://www.fworld.online/canada.html">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+--black: #090909;
+--gold: #c9a45c;
+--white: #ffffff;
+--light: #f5f3ef;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: var(--black);
+color: var(--white);
+line-height: 1.7;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+.topbar {
+background: #050505;
+border-bottom: 1px solid rgba(201,164,92,.35);
+padding: 20px 6%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.brand {
+color: var(--gold);
+font-size: 19px;
+font-weight: 700;
+letter-spacing: 2px;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 22px;
+}
+
+nav a {
+color: #eee;
+font-size: 12px;
+letter-spacing: 1.4px;
+transition: .3s;
+}
+
+nav a:hover {
+color: var(--gold);
+}
+
+.hero {
+min-height: 620px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 100px 7%;
+background:
+linear-gradient(rgba(0,0,0,.30), rgba(0,0,0,.70)),
+url("https://images.unsplash.com/photo-1503614472-8c93d56cd?auto=format&fit=crop&w=2000&q=90")
+center / cover no-repeat;
+}
+
+.hero-content {
+max-width: 850px;
+}
+
+.eyebrow {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 5px;
+text-transform: uppercase;
+margin-bottom: 18px;
+}
+
+.hero h1 {
+font-size: clamp(43px, 8vw, 86px);
+line-height: 1.05;
+letter-spacing: 3px;
+margin-bottom: 22px;
+text-transform: uppercase;
+}
+
+.hero p {
+max-width: 680px;
+margin: auto;
+color: #eee;
+font-size: 17px;
+}
+
+.hero-line {
+width: 75px;
+height: 3px;
+background: var(--gold);
+margin: 28px auto;
+}
+
+.section {
+padding: 85px 7%;
+}
+
+.section.light {
+background: var(--light);
+color: #171717;
+}
+
+.section-heading {
+text-align: center;
+max-width: 760px;
+margin: 0 auto 48px;
+}
+
+.section-heading span {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 4px;
+text-transform: uppercase;
+}
+
+.section-heading h2 {
+font-size: clamp(29px, 4vw, 43px);
+margin: 10px 0 15px;
+line-height: 1.2;
+}
+
+.section-heading p {
+color: #999;
+font-size: 15px;
+}
+
+.light .section-heading p {
+color: #666;
+}
+
+.intro {
+max-width: 950px;
+margin: auto;
+text-align: center;
+color: #d2d2d2;
+font-size: 17px;
+}
+
+.attraction-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.place-card {
+background: #151515;
+border: 1px solid rgba(201,164,92,.2);
+overflow: hidden;
+transition: transform .3s, border-color .3s;
+}
+
+.place-card:hover {
+transform: translateY(-6px);
+border-color: var(--gold);
+}
+
+.place-card img {
+width: 100%;
+height: 245px;
+object-fit: cover;
+display: block;
+}
+
+.place-info {
+padding: 24px;
+}
+
+.place-info h3 {
+color: var(--gold);
+font-size: 20px;
+margin-bottom: 9px;
+}
+
+.place-info p {
+color: #c4c4c4;
+font-size: 14px;
+}
+
+.food-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+max-width: 1050px;
+margin: auto;
+}
+
+.food-item {
+padding: 28px;
+border: 1px solid #dedbd5;
+background: #fff;
+}
+
+.food-item h3 {
+font-size: 19px;
+margin-bottom: 8px;
+color: #9b7537;
+}
+
+.food-item p {
+font-size: 14px;
+color: #555;
+}
+
+.itinerary {
+max-width: 850px;
+margin: auto;
+}
+
+.day {
+display: grid;
+grid-template-columns: 110px 1fr;
+gap: 25px;
+padding: 22px 0;
+border-bottom: 1px solid #333;
+}
+
+.day-label {
+color: var(--gold);
+font-weight: 700;
+letter-spacing: 1px;
+}
+
+.day h3 {
+margin-bottom: 5px;
+font-size: 18px;
+}
+
+.day p {
+color: #bbb;
+font-size: 14px;
+}
+
+.tips-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+max-width: 1000px;
+margin: auto;
+}
+
+.tip {
+padding: 25px;
+background: #151515;
+border-left: 3px solid var(--gold);
+}
+
+.tip h3 {
+color: var(--gold);
+margin-bottom: 8px;
+font-size: 17px;
+}
+
+.tip p {
+color: #c5c5c5;
+font-size: 14px;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 12px;
+}
+
+.gallery img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+display: block;
+transition: .3s;
+}
+
+.gallery img:hover {
+opacity: .8;
+}
+
+.share-section {
+text-align: center;
+padding: 65px 7%;
+background: #101010;
+}
+
+.share-section h2 {
+font-size: 27px;
+margin-bottom: 12px;
+}
+
+.share-section p {
+color: #aaa;
+margin-bottom: 25px;
+}
+
+.btn {
+display: inline-block;
+padding: 14px 30px;
+background: var(--gold);
+color: #090909;
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 1.5px;
+border: 1px solid var(--gold);
+transition: .3s;
+cursor: pointer;
+}
+
+.btn:hover {
+background: #fff;
+border-color: #fff;
+color: #000;
+}
+
+.plan {
+text-align: center;
+padding: 85px 7%;
+background:
+linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.85)),
+url("https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1800&q=85")
+center / cover no-repeat;
+}
+
+.plan h2 {
+font-size: clamp(30px, 5vw, 44px);
+margin-bottom: 15px;
+}
+
+.plan p {
+max-width: 650px;
+color: #ddd;
+margin: 0 auto 28px;
+}
+
+footer {
+text-align: center;
+padding: 28px 6%;
+background: #050505;
+color: #888;
+font-size: 12px;
+letter-spacing: 1px;
+}
+
+footer strong {
+color: var(--gold);
+}
+
+@media (max-width: 900px) {
+.attraction-grid,
+.food-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 600px) {
+.topbar {
+justify-content: center;
+text-align: center;
+padding: 18px 5%;
+}
+
+nav {
+justify-content: center;
+gap: 13px;
+}
+
+nav a {
+font-size: 10px;
+}
+
+.hero {
+min-height: 510px;
+padding: 80px 6%;
+}
+
+.hero p {
+font-size: 15px;
+}
+
+.section {
+padding: 65px 6%;
+}
+
+.attraction-grid,
+.food-grid,
+.tips-grid {
+grid-template-columns: 1fr;
+}
+
+.place-card img {
+height: 230px;
+}
+
+.day {
+grid-template-columns: 1fr;
+gap: 5px;
+}
+
+.gallery {
+grid-template-columns: 1fr 1fr;
+gap: 8px;
+}
+
+.gallery img {
+height: 155px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">FWORLD TRAVEL GUIDE</a>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">Explore North America</div>
+<h1>Canada</h1>
+<div class="hero-line"></div>
+<p>
+A land of majestic mountains, crystal-clear lakes,
+charming historic cities and breathtaking natural wonders.
+Discover the extraordinary beauty of Canada.
+</p>
+</div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section">
+<div class="section-heading">
+<span>True North, Strong and Free</span>
+<h2>Discover Canada</h2>
+</div>
+
+<p class="intro">
+From the turquoise waters of Lake Louise to the spectacular
+Niagara Falls, Canada is a destination filled with remarkable
+landscapes and unforgettable experiences. Explore vibrant
+cities, historic neighborhoods, peaceful coastlines and
+magnificent national parks. Whether you dream of mountain
+adventures, cultural discoveries or scenic road trips,
+Canada offers something extraordinary in every season.
+</p>
+</section>
+
+<!-- ATTRACTIONS -->
+<section class="section light" id="attractions">
+<div class="section-heading">
+<span>Must-Visit Places</span>
+<h2>Iconic Canadian Attractions</h2>
+<p>
+Explore some of Canada's most celebrated destinations,
+from natural wonders to historic landmarks.
+</p>
+</div>
+
+<div class="attraction-grid">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1503614472-8c93d56cd?auto=format&fit=crop&w=1000&q=85" alt="Lake Louise and Canadian Rocky Mountains">
+<div class="place-info">
+<h3>1. Lake Louise – Alberta</h3>
+<p>
+Famous for its brilliant turquoise water and dramatic
+mountain backdrop, Lake Louise is one of Canada's
+most beautiful natural destinations inside Banff
+National Park.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=1000&q=85" alt="Mountain scenery in Banff National Park">
+<div class="place-info">
+<h3>2. Banff National Park – Alberta</h3>
+<p>
+Canada's first national park is celebrated for its
+towering Rocky Mountains, alpine lakes, wildlife,
+hiking trails and spectacular scenic drives.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1489447068241-b3490214e879?auto=format&fit=crop&w=1000&q=85" alt="Waterfall landscape">
+<div class="place-info">
+<h3>3. Niagara Falls – Ontario</h3>
+<p>
+Witness the incredible power of one of the world's
+most famous waterfall destinations. Enjoy scenic
+viewpoints and seasonal boat experiences.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1000&q=85" alt="Toronto skyline and CN Tower">
+<div class="place-info">
+<h3>4. CN Tower – Toronto</h3>
+<p>
+An iconic feature of Toronto's skyline, the CN Tower
+offers spectacular city views and a memorable
+observation experience.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519852476561-ec618b0183ba?auto=format&fit=crop&w=1000&q=85" alt="Old Quebec historic architecture">
+<div class="place-info">
+<h3>5. Old Québec – Québec City</h3>
+<p>
+Discover cobblestone streets, historic fortifications,
+charming architecture and the famous Château Frontenac
+in this UNESCO World Heritage destination.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?auto=format&fit=crop&w=1000&q=85" alt="Moraine Lake and mountain scenery">
+<div class="place-info">
+<h3>6. Moraine Lake – Alberta</h3>
+<p>
+Surrounded by the Valley of the Ten Peaks, Moraine Lake
+is admired for its striking blue waters and
+spectacular mountain scenery.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85" alt="Vancouver coastal mountain scenery">
+<div class="place-info">
+<h3>7. Vancouver – British Columbia</h3>
+<p>
+Experience a beautiful coastal city surrounded by
+mountains, beaches and green spaces. Explore Stanley
+Park, Granville Island and the waterfront.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85" alt="Canadian Rocky Mountain peaks">
+<div class="place-info">
+<h3>8. Jasper National Park – Alberta</h3>
+<p>
+Explore vast wilderness, mountain lakes, glaciers
+and scenic roads in one of Canada's most remarkable
+national park destinations.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=85" alt="Scenic coastal landscape">
+<div class="place-info">
+<h3>9. Peggy's Cove – Nova Scotia</h3>
+<p>
+Visit this charming Atlantic coastal community,
+known for its picturesque lighthouse, rugged
+shoreline and fishing village atmosphere.
+</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- FOOD AND CULTURE -->
+<section class="section light">
+<div class="section-heading">
+<span>A Taste of Canada</span>
+<h2>Food, Culture & Experiences</h2>
+<p>
+Discover Canada's diverse culinary traditions and
+regional specialties.
+</p>
+</div>
+
+<div class="food-grid">
+
+<div class="food-item">
+<h3>Poutine</h3>
+<p>
+A beloved Québec specialty made with crispy fries,
+cheese curds and rich gravy.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Maple Syrup</h3>
+<p>
+Taste Canada's famous maple syrup, enjoyed with
+pancakes, waffles and traditional desserts.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Butter Tarts</h3>
+<p>
+A classic Canadian pastry filled with a sweet,
+buttery mixture in a delicate crust.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Tourtière</h3>
+<p>
+A traditional Québec meat pie often enjoyed during
+family gatherings and festive occasions.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Fresh Seafood</h3>
+<p>
+Enjoy Atlantic lobster, salmon, mussels and other
+seafood specialties from Canada's coastal regions.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Indigenous Food Traditions</h3>
+<p>
+Learn about the diverse food traditions of First Nations,
+Inuit and Métis communities, including local ingredients
+and regional culinary heritage.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- ITINERARY -->
+<section class="section" id="itinerary">
+<div class="section-heading">
+<span>Suggested Journey</span>
+<h2>10-Day Canada Itinerary</h2>
+<p>
+A sample journey combining Eastern Canada's famous cities
+and Western Canada's spectacular mountain scenery.
+Domestic flights are needed between regions.
+</p>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<div class="day-label">DAY 1–2</div>
+<div>
+<h3>Toronto, Ontario</h3>
+<p>
+Discover the CN Tower, waterfront, city neighborhoods
+and vibrant cultural attractions.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 3</div>
+<div>
+<h3>Niagara Falls, Ontario</h3>
+<p>
+Take a day trip to admire the waterfalls and explore
+the surrounding attractions.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 4</div>
+<div>
+<h3>Ottawa, Ontario</h3>
+<p>
+Explore Parliament Hill, the Rideau Canal and
+Canada's national museums.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 5</div>
+<div>
+<h3>Québec City, Québec</h3>
+<p>
+Walk through Old Québec, admire Château Frontenac
+and experience French Canadian culture.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 6</div>
+<div>
+<h3>Travel to Calgary, Alberta</h3>
+<p>
+Fly west and prepare for your Canadian Rockies
+adventure.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 7–8</div>
+<div>
+<h3>Banff & Lake Louise, Alberta</h3>
+<p>
+Discover the magnificent mountain scenery, turquoise
+lakes and scenic viewpoints of Banff National Park.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 9</div>
+<div>
+<h3>Vancouver, British Columbia</h3>
+<p>
+Fly to Vancouver and explore Stanley Park, the
+waterfront and the city's beautiful surroundings.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 10</div>
+<div>
+<h3>Departure</h3>
+<p>
+Enjoy a final morning in Vancouver before heading
+to the airport for your onward journey.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TRAVEL TIPS -->
+<section class="section light" id="tips">
+<div class="section-heading">
+<span>Travel Smart</span>
+<h2>Canada Travel Tips</h2>
+<p>
+Plan ahead and make the most of your Canadian adventure.
+</p>
+</div>
+
+<div class="tips-grid">
+
+<div class="tip">
+<h3>Visa & Entry Requirements</h3>
+<p>
+Philippine passport holders generally need a visitor visa
+to travel to Canada. Check current entry requirements,
+application procedures and travel documents through
+official Canadian government channels.
+</p>
+</div>
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>
+Summer is popular for sightseeing, hiking and lake visits.
+Autumn offers beautiful foliage, while winter is ideal
+for snow activities and winter scenery.
+</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>
+Canada's official currency is the Canadian Dollar (CAD).
+Carry a payment card and some cash for smaller purchases.
+</p>
+</div>
+
+<div class="tip">
+<h3>Transportation</h3>
+<p>
+Domestic flights are useful for long distances.
+Trains, buses, rental cars and city transit are available
+depending on your destination.
+</p>
+</div>
+
+<div class="tip">
+<h3>Weather & Clothing</h3>
+<p>
+Canadian weather varies by region and season.
+Pack warm layers for colder months and comfortable
+outdoor clothing for national park visits.
+</p>
+</div>
+
+<div class="tip">
+<h3>National Park Reservations</h3>
+<p>
+Check park access, shuttle services, camping availability
+and seasonal restrictions before your visit. Some popular
+attractions require advance planning.
+</p>
+</div>
+
+<div class="tip">
+<h3>Languages</h3>
+<p>
+English and French are Canada's official languages.
+French is especially prominent in Québec.
+</p>
+</div>
+
+<div class="tip">
+<h3>Travel Insurance</h3>
+<p>
+Consider travel insurance that includes emergency
+medical coverage, trip interruptions and baggage
+protection.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+<div class="section-heading">
+<span>Captured Moments</span>
+<h2>Canada Photo Gallery</h2>
+<p>
+A glimpse of Canada's breathtaking lakes, mountains,
+city skylines and natural scenery.
+</p>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1503614472-8c93d56cd?auto=format&fit=crop&w=700&q=85" alt="Canadian mountain lake">
+<img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=700&q=85" alt="Toronto city skyline">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85" alt="Mountain scenery">
+<img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?auto=format&fit=crop&w=700&q=85" alt="Canadian Rockies landscape">
+</div>
+</section>
+
+<!-- FACEBOOK SHARE -->
+<section class="share-section">
+<h2>Love This Destination?</h2>
+<p>Share the beauty of Canada with your friends and family.</p>
+<button class="btn" onclick="shareOnFacebook()">SHARE ON FACEBOOK</button>
+</section>
+
+<!-- PLAN YOUR TRIP -->
+<section class="plan">
+<div class="eyebrow">Your Next Adventure Starts Here</div>
+<h2>PLAN YOUR TRIP</h2>
+<p>
+Dreaming of exploring Canada?
+Let us help you plan your next unforgettable journey.
+Start your travel inquiry with FWORLD.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">PLAN YOUR TRIP</a>
+</section>
+
+</main>
+
+<footer>
+<p>© 2027 <strong>FWORLD TRAVEL GUIDE</strong> | EXPLORE THE WORLD. DISCOVER MORE.</p>
+</footer>
+
+<script>
+function shareOnFacebook() {
+const pageUrl = "https://www.fworld.online/canada.html";
+const shareUrl =
+"https://www.facebook.com/sharer/sharer.php?u=" +
+encodeURIComponent(pageUrl);
+
+window.open(
+shareUrl,
+"_blank",
+"width=650,height=500,noopener,noreferrer"
+);
+}
+</script>
+
+</body>
+</html>
