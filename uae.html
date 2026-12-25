@@ -1,1 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover the United Arab Emirates with FWORLD Travel Guide. Explore Dubai, Abu Dhabi, Burj Khalifa, Sheikh Zayed Grand Mosque and the Arabian Desert.">
+<meta name="keywords" content="UAE travel guide, Dubai, Abu Dhabi, Burj Khalifa, Sheikh Zayed Grand Mosque, UAE attractions">
+<meta property="og:title" content="Discover UAE | FWORLD Travel Guide">
+<meta property="og:description" content="Explore the United Arab Emirates — from iconic skylines to Arabian heritage and desert adventures.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200">
+<meta property="og:url" content="https://www.fworld.online/uae.html">
+<meta property="og:type" content="website">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#f5f5f5;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.topbar{background:#080808;border-bottom:1px solid #a88945;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.brand{color:#d6b56d;font-family:Georgia,serif;font-size:21px;letter-spacing:2px;font-weight:bold}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:12px;letter-spacing:1.5px;color:#eee;transition:.3s}
+nav a:hover{color:#d6b56d}
+.hero{min-height:620px;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.78)),url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=2000") center/cover no-repeat}
+.hero-content{max-width:850px}
+.eyebrow{color:#e0c17a;letter-spacing:5px;font-size:12px;margin-bottom:20px}
+h1{font-family:Georgia,serif;font-size:clamp(48px,8vw,88px);letter-spacing:5px;line-height:1.1;margin-bottom:22px}
+.hero p{max-width:680px;margin:auto;color:#eee;font-size:17px}
+.gold-line{width:75px;height:2px;background:#c9a75d;margin:25px auto}
+.section{padding:80px 7%}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading small{color:#d6b56d;letter-spacing:4px;font-size:11px}
+h2{font-family:Georgia,serif;font-size:clamp(30px,4vw,43px);font-weight:normal;margin-top:10px}
+.intro{max-width:900px;margin:auto;text-align:center;color:#ccc;font-size:16px}
+.intro p+p{margin-top:18px}
+.dark-section{background:#111}
+.attractions{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.place-card{background:#181818;border:1px solid #292929;transition:.3s;overflow:hidden}
+.place-card:hover{transform:translateY(-5px);border-color:#b99a57}
+.place-card img{width:100%;height:230px;object-fit:cover;display:block}
+.place-info{padding:22px}
+.place-info h3{color:#e0c17a;font-family:Georgia,serif;font-size:22px;font-weight:normal;margin-bottom:10px}
+.place-info p{color:#bbb;font-size:14px}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.food-item{background:#171717;padding:25px;border-left:2px solid #b99a57}
+.food-item h3{font-family:Georgia,serif;color:#e0c17a;font-size:21px;margin-bottom:8px}
+.food-item p{color:#bbb;font-size:14px}
+.itinerary{max-width:850px;margin:auto}
+.day{padding:20px 25px;margin-bottom:15px;background:#171717;border-left:3px solid #b99a57}
+.day h3{color:#e0c17a;font-size:17px;margin-bottom:5px}
+.day p{color:#c5c5c5;font-size:14px}
+.tips{max-width:850px;margin:auto;color:#ccc}
+.tips li{margin:12px 0 12px 22px;padding-left:5px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery img{width:100%;height:240px;object-fit:cover;display:block;transition:.3s}
+.gallery img:hover{opacity:.8}
+.share-section{text-align:center;padding:55px 20px;background:#111}
+.share-section p{color:#bbb;margin:10px 0 25px}
+.btn{display:inline-block;padding:13px 28px;background:#c5a45e;color:#111;font-size:12px;font-weight:bold;letter-spacing:2px;transition:.3s;border:1px solid #c5a45e}
+.btn:hover{background:#fff;border-color:#fff}
+.trip-section{text-align:center;padding:80px 20px;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.8)),url("https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1600") center/cover}
+.trip-section p{color:#eee;max-width:650px;margin:15px auto 28px}
+footer{padding:30px 20px;text-align:center;background:#050505;color:#888;font-size:12px;letter-spacing:1px}
+@media(max-width:900px){.attractions,.food-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.topbar{justify-content:center;text-align:center}nav{justify-content:center;gap:13px}nav a{font-size:10px}.hero{min-height:520px}.attractions,.food-grid,.gallery{grid-template-columns:1fr}.place-card img,.gallery img{height:230px}.section{padding:60px 6%}}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">FWORLD TRAVEL GUIDE</a>
+<nav>
+<a href="index.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">MIDDLE EAST • DESTINATION GUIDE</div>
+<h1>UNITED ARAB EMIRATES</h1>
+<div class="gold-line"></div>
+<p>Discover a land where futuristic skylines meet timeless Arabian traditions. From the magnificent Burj Khalifa to the golden desert dunes and grand mosques of Abu Dhabi, the UAE offers an extraordinary journey of culture, luxury and adventure.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<small>WELCOME TO THE UAE</small>
+<h2>Where Tradition Meets Tomorrow</h2>
+<div class="gold-line"></div>
+</div>
+<div class="intro">
+<p>The United Arab Emirates is a federation of seven emirates, each offering its own character, heritage and attractions. Known for its remarkable architecture, luxury experiences, pristine beaches and desert landscapes, the country has become one of the Middle East's most exciting travel destinations.</p>
+<p>Explore Dubai's world-famous landmarks, discover Abu Dhabi's cultural treasures, wander through Sharjah's heritage districts and experience the natural beauty of the mountains and coastlines. The UAE is a destination where modern innovation and Arabian hospitality come together.</p>
+</div>
+</section>
+
+<section class="section dark-section" id="attractions">
+<div class="section-heading">
+<small>DISCOVER THE COUNTRY</small>
+<h2>Must-Visit Attractions</h2>
+<div class="gold-line"></div>
+<p style="color:#aaa">From iconic architecture to unforgettable desert experiences.</p>
+</div>
+
+<div class="attractions">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900" alt="Dubai skyline and Burj Khalifa">
+<div class="place-info">
+<h3>1. Burj Khalifa – Dubai</h3>
+<p>Visit the world's tallest building and experience breathtaking panoramic views of Dubai from its observation decks.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?w=900" alt="Sheikh Zayed Grand Mosque Abu Dhabi">
+<div class="place-info">
+<h3>2. Sheikh Zayed Grand Mosque – Abu Dhabi</h3>
+<p>A magnificent architectural masterpiece known for its grand domes, elegant courtyards and beautiful white marble design.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=900" alt="Burj Al Arab Dubai">
+<div class="place-info">
+<h3>3. Burj Al Arab – Dubai</h3>
+<p>Admire one of Dubai's most recognisable landmarks, famous for its sail-shaped silhouette and luxurious setting by the sea.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=900" alt="Palm Jumeirah Dubai">
+<div class="place-info">
+<h3>4. Palm Jumeirah – Dubai</h3>
+<p>Explore the extraordinary palm-shaped island with its resorts, beaches, dining destinations and spectacular waterfront views.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900" alt="Dubai Frame and modern Dubai">
+<div class="place-info">
+<h3>5. Dubai Frame – Dubai</h3>
+<p>Discover a striking architectural landmark offering views that connect historic Dubai with its modern skyline.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=900" alt="Arabian desert sand dunes">
+<div class="place-info">
+<h3>6. Arabian Desert Safari</h3>
+<p>Experience golden sand dunes, traditional desert camps, sunset views and the timeless beauty of the Arabian landscape.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=900" alt="Louvre Abu Dhabi architecture">
+<div class="place-info">
+<h3>7. Louvre Abu Dhabi</h3>
+<p>Explore an extraordinary museum that brings together art and objects from different cultures and periods of world history.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="Traditional Arabian heritage architecture">
+<div class="place-info">
+<h3>8. Al Fahidi Historical Neighbourhood</h3>
+<p>Walk through traditional lanes and discover the heritage architecture, museums and cultural stories of old Dubai.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Hatta mountain landscape">
+<div class="place-info">
+<h3>9. Hatta – Dubai</h3>
+<p>Escape to mountain scenery, outdoor adventures and the peaceful surroundings of the Hatta region.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<small>THE TASTE OF THE UAE</small>
+<h2>Food & Culture</h2>
+<div class="gold-line"></div>
+</div>
+<div class="food-grid">
+<div class="food-item">
+<h3>Machboos</h3>
+<p>A popular Gulf rice dish prepared with fragrant spices and meat or seafood.</p>
+</div>
+<div class="food-item">
+<h3>Harees</h3>
+<p>A traditional dish made with wheat and meat, slow-cooked until it develops a rich, comforting texture.</p>
+</div>
+<div class="food-item">
+<h3>Luqaimat</h3>
+<p>Golden, bite-sized sweet dumplings traditionally drizzled with date syrup.</p>
+</div>
+<div class="food-item">
+<h3>Arabic Coffee</h3>
+<p>Known as gahwa, this lightly spiced coffee is an important part of Emirati hospitality.</p>
+</div>
+<div class="food-item">
+<h3>Dates & Hospitality</h3>
+<p>Dates are a treasured part of local culture and are often served with coffee to welcome guests.</p>
+</div>
+<div class="food-item">
+<h3>Souks & Traditions</h3>
+<p>Explore traditional markets, crafts, textiles, perfumes and the cultural heritage of the Emirates.</p>
+</div>
+</div>
+</section>
+
+<section class="section dark-section" id="itinerary">
+<div class="section-heading">
+<small>PLAN YOUR JOURNEY</small>
+<h2>Suggested 7-Day UAE Itinerary</h2>
+<div class="gold-line"></div>
+</div>
+<div class="itinerary">
+<div class="day">
+<h3>Day 1 – Arrival in Dubai</h3>
+<p>Arrive in Dubai, check in to your hotel and enjoy an evening walk around Downtown Dubai.</p>
+</div>
+<div class="day">
+<h3>Day 2 – Iconic Dubai</h3>
+<p>Visit Burj Khalifa, Dubai Mall and the Dubai Fountain area. Enjoy the city's spectacular skyline.</p>
+</div>
+<div class="day">
+<h3>Day 3 – Old Dubai & Desert Safari</h3>
+<p>Discover Al Fahidi Historical Neighbourhood, traditional souks and Dubai Creek. Enjoy a desert safari experience.</p>
+</div>
+<div class="day">
+<h3>Day 4 – Palm Jumeirah & Jumeirah</h3>
+<p>Explore Palm Jumeirah, admire Burj Al Arab from the surrounding coastline and enjoy the beach atmosphere.</p>
+</div>
+<div class="day">
+<h3>Day 5 – Abu Dhabi</h3>
+<p>Travel to Abu Dhabi and visit Sheikh Zayed Grand Mosque and Louvre Abu Dhabi. Check access and visiting arrangements in advance.</p>
+</div>
+<div class="day">
+<h3>Day 6 – Abu Dhabi Experiences</h3>
+<p>Discover Qasr Al Watan or enjoy the attractions and entertainment options on Yas Island.</p>
+</div>
+<div class="day">
+<h3>Day 7 – Shopping & Departure</h3>
+<p>Enjoy a relaxed morning, shop for souvenirs and prepare for your departure.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="tips">
+<div class="section-heading">
+<small>TRAVEL SMART</small>
+<h2>Travel Tips for the UAE</h2>
+<div class="gold-line"></div>
+</div>
+<div class="tips">
+<ul>
+<li><strong>Best time to visit:</strong> November to March is generally more comfortable for outdoor sightseeing and desert experiences.</li>
+<li><strong>Currency:</strong> The UAE dirham (AED) is the official currency.</li>
+<li><strong>Language:</strong> Arabic is the official language. English is widely used in tourist areas.</li>
+<li><strong>Clothing:</strong> Dress respectfully in public places and follow specific dress requirements at religious sites.</li>
+<li><strong>Mosque visits:</strong> Check visitor rules, clothing requirements and opening hours before visiting Sheikh Zayed Grand Mosque.</li>
+<li><strong>Transportation:</strong> Dubai has a metro system, taxis and ride-hailing services. Inter-emirate travel can be arranged by bus, taxi or private transport.</li>
+<li><strong>Weather:</strong> Summers can be extremely hot. Stay hydrated and plan outdoor activities for cooler hours.</li>
+<li><strong>Local customs:</strong> Respect local traditions, privacy and public conduct rules. Ask permission before photographing people.</li>
+<li><strong>Travel documents:</strong> Check current UAE visa and entry requirements for your nationality before booking.</li>
+</ul>
+</div>
+</section>
+
+<section class="section dark-section">
+<div class="section-heading">
+<small>PICTURESQUE EMIRATES</small>
+<h2>Destination Gallery</h2>
+<div class="gold-line"></div>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=900" alt="Dubai skyline">
+<img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?w=900" alt="Grand mosque architecture">
+<img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=900" alt="Arabian desert">
+<img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=900" alt="Palm Jumeirah">
+<img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=900" alt="Museum architecture">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Mountain landscape">
+</div>
+</section>
+
+<section class="share-section">
+<h2>Share the Beauty of the UAE</h2>
+<p>Know someone dreaming of a Middle Eastern adventure? Share this travel guide.</p>
+<a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fuae.html" target="_blank" rel="noopener">SHARE ON FACEBOOK</a>
+</section>
+
+<section class="trip-section">
+<div class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</div>
+<h2>PLAN YOUR UAE TRIP</h2>
+<p>Ready to discover Dubai, Abu Dhabi and the beauty of the Emirates? Let us help you plan your next unforgettable journey.</p>
+<a class="btn" href="https://www.fworld.online/#contact">PLAN YOUR TRIP</a>
+</section>
+
+<footer>
+© 2027 FWORLD TRAVEL GUIDE. ALL RIGHTS RESERVED.
+<br><br>
+EXPLORE THE WORLD. DISCOVER YOUR STORY.
+</footer>
+
+</body>
+</html>
 
