@@ -1,1 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Türkiye Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Türkiye with FWORLD Travel Guide. Explore Cappadocia, Istanbul, Hagia Sophia, Pamukkale, Ephesus and the Turkish Riviera.">
+<meta name="keywords" content="Türkiye travel guide, Turkey destinations, Cappadocia, Istanbul, Pamukkale, Ephesus, Antalya">
+<meta property="og:title" content="Discover Türkiye | FWORLD Travel Guide">
+<meta property="og:description" content="Explore Türkiye's extraordinary landscapes, ancient civilizations and cultural treasures.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=1200">
+<meta property="og:url" content="https://www.fworld.online/turkiye.html">
+<meta property="og:type" content="website">
 
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#f5f5f5;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.topbar{background:#080808;border-bottom:1px solid #a88945;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.brand{color:#d6b56d;font-family:Georgia,serif;font-size:21px;letter-spacing:2px;font-weight:bold}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:12px;letter-spacing:1.5px;color:#eee;transition:.3s}
+nav a:hover{color:#d6b56d}
+.hero{min-height:620px;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.78)),url("https://images.unsplash.com/photo-1533105079780-92b9be482077?w=2000") center/cover no-repeat}
+.hero-content{max-width:850px}
+.eyebrow{color:#e0c17a;letter-spacing:5px;font-size:12px;margin-bottom:20px}
+h1{font-family:Georgia,serif;font-size:clamp(48px,8vw,88px);letter-spacing:5px;line-height:1.1;margin-bottom:22px}
+.hero p{max-width:680px;margin:auto;color:#eee;font-size:17px}
+.gold-line{width:75px;height:2px;background:#c9a75d;margin:25px auto}
+.section{padding:80px 7%}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading small{color:#d6b56d;letter-spacing:4px;font-size:11px}
+h2{font-family:Georgia,serif;font-size:clamp(30px,4vw,43px);font-weight:normal;margin-top:10px}
+.intro{max-width:900px;margin:auto;text-align:center;color:#ccc;font-size:16px}
+.intro p+p{margin-top:18px}
+.dark-section{background:#111}
+.attractions{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.place-card{background:#181818;border:1px solid #292929;transition:.3s;overflow:hidden}
+.place-card:hover{transform:translateY(-5px);border-color:#b99a57}
+.place-card img{width:100%;height:230px;object-fit:cover;display:block}
+.place-info{padding:22px}
+.place-info h3{color:#e0c17a;font-family:Georgia,serif;font-size:22px;font-weight:normal;margin-bottom:10px}
+.place-info p{color:#bbb;font-size:14px}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.food-item{background:#171717;padding:25px;border-left:2px solid #b99a57}
+.food-item h3{font-family:Georgia,serif;color:#e0c17a;font-size:21px;margin-bottom:8px}
+.food-item p{color:#bbb;font-size:14px}
+.itinerary{max-width:850px;margin:auto}
+.day{padding:20px 25px;margin-bottom:15px;background:#171717;border-left:3px solid #b99a57}
+.day h3{color:#e0c17a;font-size:17px;margin-bottom:5px}
+.day p{color:#c5c5c5;font-size:14px}
+.tips{max-width:850px;margin:auto;color:#ccc}
+.tips li{margin:12px 0 12px 22px;padding-left:5px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery img{width:100%;height:240px;object-fit:cover;display:block;transition:.3s}
+.gallery img:hover{opacity:.8}
+.share-section{text-align:center;padding:55px 20px;background:#111}
+.share-section p{color:#bbb;margin:10px 0 25px}
+.btn{display:inline-block;padding:13px 28px;background:#c5a45e;color:#111;font-size:12px;font-weight:bold;letter-spacing:2px;transition:.3s;border:1px solid #c5a45e}
+.btn:hover{background:#fff;border-color:#fff}
+.trip-section{text-align:center;padding:80px 20px;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.8)),url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600") center/cover}
+.trip-section p{color:#eee;max-width:650px;margin:15px auto 28px}
+footer{padding:30px 20px;text-align:center;background:#050505;color:#888;font-size:12px;letter-spacing:1px}
+@media(max-width:900px){.attractions,.food-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.topbar{justify-content:center;text-align:center}nav{justify-content:center;gap:13px}nav a{font-size:10px}.hero{min-height:520px}.attractions,.food-grid,.gallery{grid-template-columns:1fr}.place-card img,.gallery img{height:230px}.section{padding:60px 6%}}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">FWORLD TRAVEL GUIDE</a>
+<nav>
+<a href="index.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">EUROPE & ASIA • DESTINATION GUIDE</div>
+<h1>TÜRKİYE</h1>
+<div class="gold-line"></div>
+<p>Discover a country where East meets West, ancient empires meet modern life, and breathtaking landscapes tell stories thousands of years old. From Cappadocia's magical skies to Istanbul's historic beauty, Türkiye is a journey unlike any other.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<small>WELCOME TO TÜRKİYE</small>
+<h2>Where Continents and Civilizations Meet</h2>
+<div class="gold-line"></div>
+</div>
+<div class="intro">
+<p>Türkiye is a fascinating destination connecting Europe and Asia. Its remarkable heritage reflects the influence of ancient civilizations, Byzantine and Ottoman empires, and centuries of cultural exchange. Historic cities, magnificent mosques, archaeological wonders and beautiful coastlines make it one of the world's most diverse travel destinations.</p>
+<p>Explore the extraordinary skyline of Istanbul, witness Cappadocia's famous fairy chimneys, walk through the ancient streets of Ephesus and admire the natural white terraces of Pamukkale. Whether you seek history, adventure, relaxation or culinary discoveries, Türkiye offers an unforgettable experience.</p>
+</div>
+</section>
+
+<section class="section dark-section" id="attractions">
+<div class="section-heading">
+<small>DISCOVER THE COUNTRY</small>
+<h2>Must-Visit Attractions</h2>
+<div class="gold-line"></div>
+<p style="color:#aaa">Explore Türkiye's iconic landmarks, ancient wonders and natural treasures.</p>
+</div>
+
+<div class="attractions">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Cappadocia hot air balloons">
+<div class="place-info">
+<h3>1. Cappadocia</h3>
+<p>Discover a magical landscape of fairy chimneys, cave dwellings and extraordinary valleys. Experience the famous hot-air balloon flights at sunrise, weather permitting.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=900" alt="Hagia Sophia Istanbul">
+<div class="place-info">
+<h3>2. Hagia Sophia – Istanbul</h3>
+<p>Admire one of the world's most remarkable historic monuments, known for its enormous dome and extraordinary Byzantine and Ottoman architectural heritage.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=900" alt="Blue Mosque Istanbul">
+<div class="place-info">
+<h3>3. Blue Mosque – Istanbul</h3>
+<p>Visit the magnificent Sultan Ahmed Mosque, celebrated for its elegant domes, minarets and beautiful blue İznik tile decoration.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?w=900" alt="Pamukkale white travertines">
+<div class="place-info">
+<h3>4. Pamukkale</h3>
+<p>Marvel at the famous white mineral terraces formed by thermal waters, creating one of Türkiye's most extraordinary natural landscapes.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=900" alt="Ephesus ancient city">
+<div class="place-info">
+<h3>5. Ephesus</h3>
+<p>Walk through one of the ancient world's great cities and admire its Roman streets, monumental theatre and celebrated Library of Celsus.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=900" alt="Antalya Turkish Riviera coastline">
+<div class="place-info">
+<h3>6. Antalya</h3>
+<p>Enjoy Mediterranean beaches, historic Kaleiçi, ancient ruins and beautiful coastal scenery along the Turkish Riviera.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=900" alt="Topkapi Palace Istanbul">
+<div class="place-info">
+<h3>7. Topkapı Palace – Istanbul</h3>
+<p>Explore the former residence of Ottoman sultans, with historic courtyards, imperial collections and views over the Bosphorus.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900" alt="Mount Nemrut mountain landscape">
+<div class="place-info">
+<h3>8. Mount Nemrut</h3>
+<p>Discover the monumental stone heads and ancient royal sanctuary on this remarkable mountain in southeastern Türkiye.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="Bosphorus Istanbul waterfront">
+<div class="place-info">
+<h3>9. Bosphorus Strait – Istanbul</h3>
+<p>Enjoy a scenic cruise between Europe and Asia, passing waterfront palaces, historic neighbourhoods and impressive bridges.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<small>THE TASTE OF TÜRKİYE</small>
+<h2>Food & Culture</h2>
+<div class="gold-line"></div>
+</div>
+<div class="food-grid">
+<div class="food-item">
+<h3>Kebabs</h3>
+<p>Discover Türkiye's famous grilled meat dishes, with regional styles, marinades and flavours.</p>
+</div>
+<div class="food-item">
+<h3>Turkish Breakfast</h3>
+<p>Enjoy a traditional spread of cheeses, olives, eggs, breads, tomatoes, honey and tea.</p>
+</div>
+<div class="food-item">
+<h3>Baklava</h3>
+<p>A beloved layered pastry filled with nuts and sweetened with syrup or honey.</p>
+</div>
+<div class="food-item">
+<h3>Turkish Delight</h3>
+<p>Known locally as lokum, this traditional sweet comes in different flavours and textures.</p>
+</div>
+<div class="food-item">
+<h3>Turkish Coffee</h3>
+<p>Experience a traditional coffee preparation served in small cups and deeply connected to local hospitality.</p>
+</div>
+<div class="food-item">
+<h3>Turkish Tea</h3>
+<p>Enjoy çay, the much-loved black tea traditionally served in small tulip-shaped glasses.</p>
+</div>
+</div>
+</section>
+
+<section class="section dark-section" id="itinerary">
+<div class="section-heading">
+<small>PLAN YOUR JOURNEY</small>
+<h2>Suggested 10-Day Türkiye Itinerary</h2>
+<div class="gold-line"></div>
+</div>
+<div class="itinerary">
+<div class="day">
+<h3>Day 1 – Arrival in Istanbul</h3>
+<p>Arrive in Istanbul, settle into your hotel and enjoy an evening walk through the historic city centre.</p>
+</div>
+<div class="day">
+<h3>Day 2 – Historic Istanbul</h3>
+<p>Explore Hagia Sophia, the Blue Mosque and Sultanahmet Square. Discover the city's extraordinary history.</p>
+</div>
+<div class="day">
+<h3>Day 3 – Palaces & Grand Bazaar</h3>
+<p>Visit Topkapı Palace, explore the Grand Bazaar and enjoy a traditional Turkish dining experience.</p>
+</div>
+<div class="day">
+<h3>Day 4 – Bosphorus Experience</h3>
+<p>Enjoy a Bosphorus cruise and discover the city's beautiful waterfront neighbourhoods.</p>
+</div>
+<div class="day">
+<h3>Day 5 – Travel to Cappadocia</h3>
+<p>Fly to Cappadocia and explore the region's extraordinary rock formations and cave villages.</p>
+</div>
+<div class="day">
+<h3>Day 6 – Cappadocia Adventure</h3>
+<p>Enjoy a sunrise hot-air balloon experience if weather permits. Visit Göreme Open-Air Museum and nearby valleys.</p>
+</div>
+<div class="day">
+<h3>Day 7 – Travel to Pamukkale</h3>
+<p>Travel to Denizli and discover Pamukkale's famous white travertines and the ancient city of Hierapolis.</p>
+</div>
+<div class="day">
+<h3>Day 8 – Ephesus</h3>
+<p>Explore the archaeological site of Ephesus, including the Library of Celsus and its impressive ancient theatre.</p>
+</div>
+<div class="day">
+<h3>Day 9 – Antalya</h3>
+<p>Travel to Antalya and enjoy its historic old town, Mediterranean coastline and beautiful scenery.</p>
+</div>
+<div class="day">
+<h3>Day 10 – Departure</h3>
+<p>Enjoy breakfast, collect souvenirs and prepare for your onward journey.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="tips">
+<div class="section-heading">
+<small>TRAVEL SMART</small>
+<h2>Travel Tips for Türkiye</h2>
+<div class="gold-line"></div>
+</div>
+<div class="tips">
+<ul>
+<li><strong>Best time to visit:</strong> Spring (April to June) and autumn (September to October) are popular for comfortable sightseeing. Summer is ideal for many coastal holidays.</li>
+<li><strong>Currency:</strong> Turkish Lira (TRY) is the official currency.</li>
+<li><strong>Language:</strong> Turkish is the official language. English is understood in many major tourist areas.</li>
+<li><strong>Transportation:</strong> Domestic flights, intercity buses, trains, ferries and public transport connect many destinations.</li>
+<li><strong>Clothing:</strong> Wear comfortable walking shoes. Dress respectfully when visiting mosques and religious sites.</li>
+<li><strong>Hot-air balloons:</strong> Balloon flights in Cappadocia depend on weather and aviation approvals. Book with licensed operators and allow flexibility in your schedule.</li>
+<li><strong>Food:</strong> Try local regional specialities, traditional breakfasts, Turkish tea and authentic Turkish coffee.</li>
+<li><strong>Shopping:</strong> Explore traditional bazaars for textiles, ceramics, spices, carpets and souvenirs. Compare prices before purchasing.</li>
+<li><strong>Travel documents:</strong> Check current entry and visa requirements for your nationality before departure.</li>
+</ul>
+</div>
+</section>
+
+<section class="section dark-section">
+<div class="section-heading">
+<small>THE BEAUTY OF TÜRKİYE</small>
+<h2>Destination Gallery</h2>
+<div class="gold-line"></div>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Cappadocia landscape">
+<img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=900" alt="Istanbul historic architecture">
+<img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=900" alt="Istanbul mosque architecture">
+<img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?w=900" alt="Pamukkale landscape">
+<img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=900" alt="Ancient architecture">
+<img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=900" alt="Turkish coastal scenery">
+</div>
+</section>
+
+<section class="share-section">
+<h2>Share the Beauty of Türkiye</h2>
+<p>Know someone dreaming of a Turkish adventure? Share this travel guide.</p>
+<a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fturkiye.html" target="_blank" rel="noopener">SHARE ON FACEBOOK</a>
+</section>
+
+<section class="trip-section">
+<div class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</div>
+<h2>PLAN YOUR TÜRKİYE TRIP</h2>
+<p>Ready to explore the magic of Türkiye? Let us help you plan an unforgettable journey through its historic cities, natural wonders and beautiful coastlines.</p>
+<a class="btn" href="https://www.fworld.online/#contact">PLAN YOUR TRIP</a>
+</section>
+
+<footer>
+© 2027 FWORLD TRAVEL GUIDE. ALL RIGHTS RESERVED.
+<br><br>
+EXPLORE THE WORLD. DISCOVER YOUR STORY.
+</footer>
+
+</body>
+</html>
