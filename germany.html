@@ -1,1 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Germany Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Germany with FWORLD Travel Guide. Explore Neuschwanstein Castle, Brandenburg Gate, Cologne Cathedral, the Black Forest and Rothenburg.">
+<meta name="keywords" content="Germany travel guide, Neuschwanstein Castle, Berlin, Brandenburg Gate, Cologne Cathedral, Black Forest, Bavaria, Rothenburg">
+<meta property="og:title" content="Discover Germany | FWORLD Travel Guide">
+<meta property="og:description" content="Explore fairytale castles, historic cities, medieval villages and beautiful German landscapes.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=1200">
+<meta property="og:url" content="https://www.fworld.online/germany.html">
+<meta property="og:type" content="website">
 
+<style>
+:root {
+--black:#090909;
+--white:#fff;
+--gold:#c9a45c;
+--light:#f5f3ef;
+}
+* {margin:0;padding:0;box-sizing:border-box;}
+html {scroll-behavior:smooth;}
+body {
+font-family:Arial,Helvetica,sans-serif;
+background:#fff;
+color:#222;
+line-height:1.7;
+}
+a {text-decoration:none;}
+.topbar {
+background:var(--black);
+color:var(--gold);
+text-align:center;
+padding:13px 10px;
+font-size:13px;
+letter-spacing:3px;
+font-weight:bold;
+}
+nav {
+background:#111;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+padding:17px 12px;
+border-top:1px solid #292929;
+}
+nav a {
+color:white;
+font-size:11px;
+letter-spacing:1.5px;
+transition:.3s;
+}
+nav a:hover {color:var(--gold);}
+.hero {
+min-height:590px;
+background:
+linear-gradient(rgba(0,0,0,.30),rgba(0,0,0,.68)),
+url("https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=2000") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:50px 20px;
+}
+.hero-content {max-width:850px;}
+.eyebrow {
+color:var(--gold);
+letter-spacing:5px;
+font-size:12px;
+font-weight:bold;
+margin-bottom:18px;
+}
+.hero h1 {
+font-family:Georgia,serif;
+font-size:clamp(45px,9vw,90px);
+letter-spacing:5px;
+line-height:1.1;
+margin-bottom:18px;
+}
+.hero p {
+max-width:650px;
+margin:auto;
+font-size:16px;
+color:#eee;
+}
+.gold-line {
+width:65px;
+height:2px;
+background:var(--gold);
+margin:24px auto;
+}
+.section {padding:75px 7%;}
+.section-heading {
+text-align:center;
+margin-bottom:40px;
+}
+.section-heading span {
+color:#a98747;
+letter-spacing:4px;
+font-size:11px;
+font-weight:bold;
+}
+.section-heading h2 {
+font-family:Georgia,serif;
+font-size:clamp(30px,5vw,43px);
+color:#151515;
+margin-top:8px;
+}
+.intro {
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:16px;
+color:#555;
+}
+.feature-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+.place-card {
+background:white;
+border:1px solid #e9e5dc;
+box-shadow:0 8px 25px rgba(0,0,0,.06);
+overflow:hidden;
+transition:.3s;
+}
+.place-card:hover {
+transform:translateY(-5px);
+box-shadow:0 14px 30px rgba(0,0,0,.12);
+}
+.place-card img {
+width:100%;
+height:235px;
+object-fit:cover;
+display:block;
+}
+.place-card .content {padding:22px;}
+.place-card h3 {
+font-family:Georgia,serif;
+font-size:22px;
+margin-bottom:9px;
+color:#171717;
+}
+.place-card p {font-size:14px;color:#666;}
+.gold-label {
+color:#a98747;
+font-size:10px;
+letter-spacing:2px;
+font-weight:bold;
+text-transform:uppercase;
+margin-bottom:8px;
+}
+.soft-section {background:var(--light);}
+.culture-grid {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+max-width:1100px;
+margin:auto;
+}
+.culture-grid img {
+width:100%;
+height:370px;
+object-fit:cover;
+}
+.culture-grid h3 {
+font-family:Georgia,serif;
+font-size:30px;
+margin-bottom:15px;
+}
+.culture-grid p {color:#555;margin-bottom:12px;}
+.itinerary {max-width:850px;margin:auto;}
+.day {
+padding:20px 25px;
+border-left:2px solid var(--gold);
+margin-bottom:20px;
+background:#faf9f6;
+}
+.day h3 {
+font-family:Georgia,serif;
+font-size:21px;
+margin-bottom:6px;
+}
+.day p {color:#626262;font-size:14px;}
+.tips {
+max-width:900px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+.tip {
+padding:20px;
+background:white;
+border:1px solid #e6e0d4;
+}
+.tip h3 {
+font-size:16px;
+margin-bottom:6px;
+color:#9b783b;
+}
+.tip p {font-size:14px;color:#666;}
+.gallery {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+}
+.gallery img {
+width:100%;
+height:220px;
+object-fit:cover;
+display:block;
+}
+.share-section {
+background:#111;
+color:white;
+text-align:center;
+padding:55px 20px;
+}
+.share-section h2 {
+font-family:Georgia,serif;
+font-size:30px;
+margin-bottom:10px;
+}
+.share-section p {color:#ccc;margin-bottom:22px;}
+.btn {
+display:inline-block;
+padding:13px 27px;
+background:var(--gold);
+color:#111;
+font-size:11px;
+font-weight:bold;
+letter-spacing:1.5px;
+transition:.3s;
+border:1px solid var(--gold);
+}
+.btn:hover {
+background:#fff;
+border-color:white;
+color:#111;
+}
+.plan {
+background:#f5f3ef;
+text-align:center;
+padding:75px 20px;
+}
+.plan h2 {
+font-family:Georgia,serif;
+font-size:clamp(30px,5vw,42px);
+margin-bottom:12px;
+}
+.plan p {
+color:#666;
+max-width:650px;
+margin:0 auto 25px;
+}
+footer {
+background:#090909;
+color:#aaa;
+text-align:center;
+padding:25px 15px;
+font-size:12px;
+letter-spacing:1px;
+}
+footer strong {color:var(--gold);}
+@media(max-width:850px) {
+.feature-grid {grid-template-columns:repeat(2,1fr);}
+.culture-grid {grid-template-columns:1fr;}
+.gallery {grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:560px) {
+.hero {min-height:480px;}
+nav {gap:14px;}
+nav a {font-size:10px;}
+.section {padding:55px 6%;}
+.feature-grid,.tips,.gallery {grid-template-columns:1fr;}
+.place-card img {height:230px;}
+.gallery img {height:240px;}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">FWORLD TRAVEL GUIDE</header>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">EUROPE • CENTRAL EUROPE</div>
+<h1>GERMANY</h1>
+<div class="gold-line"></div>
+<p>
+Discover a land of fairytale castles, medieval towns,
+magnificent architecture, breathtaking forests and rich history.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>THE LAND OF CASTLES & CULTURE</span>
+<h2>Discover Germany</h2>
+<div class="gold-line"></div>
+</div>
+
+<p class="intro">
+Germany is a destination where centuries of history meet modern
+European living. From the iconic landmarks of Berlin to the fairytale
+castles of Bavaria, the country offers extraordinary experiences
+for every traveller. Discover medieval villages, impressive
+cathedrals, scenic rivers, beautiful forests and vibrant cities.
+Every region has its own traditions, landscapes and stories waiting
+to be explored.
+</p>
+</section>
+
+<section class="section soft-section" id="attractions">
+<div class="section-heading">
+<span>EXPLORE THE COUNTRY</span>
+<h2>Must-Visit Attractions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="feature-grid">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=900" alt="Neuschwanstein Castle in Bavaria">
+<div class="content">
+<div class="gold-label">Bavaria • Fairytale Landmark</div>
+<h3>Neuschwanstein Castle</h3>
+<p>Admire the world-famous fairytale castle set against the Bavarian Alps. Its dramatic towers and mountain scenery create one of Germany's most iconic views.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?w=900" alt="Brandenburg Gate Berlin">
+<div class="content">
+<div class="gold-label">Berlin • Historic Landmark</div>
+<h3>Brandenburg Gate</h3>
+<p>Visit one of Germany's most recognised monuments, a powerful symbol of Berlin's history and reunification.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=900" alt="Cologne city and cathedral">
+<div class="content">
+<div class="gold-label">Cologne • Gothic Heritage</div>
+<h3>Cologne Cathedral</h3>
+<p>Discover the magnificent Gothic cathedral with its soaring twin towers, intricate architecture and remarkable religious heritage.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900" alt="Black Forest Germany">
+<div class="content">
+<div class="gold-label">Southwestern Germany • Nature</div>
+<h3>Black Forest</h3>
+<p>Explore wooded mountains, charming villages, scenic walking trails and peaceful landscapes in one of Germany's most beautiful natural regions.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="Rothenburg medieval architecture">
+<div class="content">
+<div class="gold-label">Bavaria • Medieval Town</div>
+<h3>Rothenburg ob der Tauber</h3>
+<p>Step into a storybook setting of half-timbered houses, cobblestone streets, historic towers and beautifully preserved medieval walls.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Bavarian Alps scenery">
+<div class="content">
+<div class="gold-label">Bavaria • Alpine Escape</div>
+<h3>Bavarian Alps</h3>
+<p>Enjoy dramatic mountain scenery, peaceful lakes, traditional villages and spectacular outdoor adventures in southern Germany.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="Hamburg city architecture">
+<div class="content">
+<div class="gold-label">Hamburg • Maritime City</div>
+<h3>Hamburg</h3>
+<p>Discover the historic harbour, beautiful waterways, Speicherstadt warehouse district and modern Elbphilharmonie concert hall.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Heidelberg historic scenery">
+<div class="content">
+<div class="gold-label">Baden-Württemberg • Romantic City</div>
+<h3>Heidelberg</h3>
+<p>Explore a romantic old town, the famous Heidelberg Castle and beautiful views over the Neckar River.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="Dresden historic architecture">
+<div class="content">
+<div class="gold-label">Saxony • Architectural Heritage</div>
+<h3>Dresden</h3>
+<p>Experience a beautiful historic centre filled with Baroque architecture, magnificent churches, museums and riverside views.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>THE GERMAN WAY OF LIFE</span>
+<h2>Food, Culture & Traditions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="culture-grid">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1000" alt="Traditional German cuisine">
+<div>
+<h3>A Taste of Germany</h3>
+<p>
+German cuisine celebrates regional traditions, hearty meals,
+fresh bakery products and delicious local specialities.
+</p>
+<p>
+Try bratwurst, pretzels, schnitzel, sauerkraut, potato dishes,
+Black Forest cake and traditional German bread.
+</p>
+<p>
+Explore local markets, traditional bakeries, historic beer halls,
+cultural festivals and the famous Christmas markets.
+</p>
+<p>
+Every region has its own culinary identity, from Bavarian
+specialities to the traditional dishes of northern Germany.
+</p>
+</div>
+</div>
+</section>
+
+<section class="section soft-section" id="itinerary">
+<div class="section-heading">
+<span>PLAN YOUR EXPERIENCE</span>
+<h2>Suggested 8-Day Itinerary</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<h3>Day 1 – Arrival in Berlin</h3>
+<p>Arrive in Berlin, settle in and enjoy an introductory walk through the historic city centre.</p>
+</div>
+
+<div class="day">
+<h3>Day 2 – Berlin Highlights</h3>
+<p>Visit Brandenburg Gate, Museum Island, the Reichstag area and significant historic landmarks.</p>
+</div>
+
+<div class="day">
+<h3>Day 3 – Travel to Munich</h3>
+<p>Take a train to Munich and discover Marienplatz, the old town and traditional Bavarian architecture.</p>
+</div>
+
+<div class="day">
+<h3>Day 4 – Neuschwanstein Castle</h3>
+<p>Enjoy a day trip to Bavaria's iconic fairytale castle and the beautiful surrounding Alpine scenery.</p>
+</div>
+
+<div class="day">
+<h3>Day 5 – Rothenburg ob der Tauber</h3>
+<p>Explore the medieval town, its historic streets, charming squares and ancient city walls.</p>
+</div>
+
+<div class="day">
+<h3>Day 6 – Heidelberg</h3>
+<p>Discover Heidelberg Castle, the old town and picturesque views along the Neckar River.</p>
+</div>
+
+<div class="day">
+<h3>Day 7 – Cologne</h3>
+<p>Visit Cologne Cathedral, explore the old town and enjoy the scenic Rhine waterfront.</p>
+</div>
+
+<div class="day">
+<h3>Day 8 – Departure</h3>
+<p>Enjoy a final German breakfast, shop for souvenirs and prepare for your journey home.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="travel-tips">
+<div class="section-heading">
+<span>TRAVEL SMART</span>
+<h2>Travel Tips</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>Spring and summer are popular for sightseeing and outdoor activities. December is special for Germany's traditional Christmas markets.</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>Germany uses the Euro (€). Cards are widely accepted, but carrying some cash can be useful in smaller establishments.</p>
+</div>
+
+<div class="tip">
+<h3>Getting Around</h3>
+<p>Germany has an extensive train network. Regional trains, buses and city public transport make exploring convenient.</p>
+</div>
+
+<div class="tip">
+<h3>What to Pack</h3>
+<p>Bring comfortable walking shoes, seasonal clothing and a jacket. Weather conditions can vary between regions.</p>
+</div>
+
+<div class="tip">
+<h3>Local Etiquette</h3>
+<p>Be punctual, respect queues and follow local rules, particularly in public transport and historic attractions.</p>
+</div>
+
+<div class="tip">
+<h3>Book Ahead</h3>
+<p>Reserve popular castle tours and accommodation early, especially during weekends and peak travel seasons.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section soft-section">
+<div class="section-heading">
+<span>MEMORIES OF GERMANY</span>
+<h2>Destination Gallery</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=900" alt="German castle scenery">
+<img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?w=900" alt="Berlin city landmark">
+<img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=900" alt="German city architecture">
+<img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900" alt="Forest landscape">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Alpine mountain landscape">
+<img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="German city scenery">
+</div>
+</section>
+
+<section class="share-section">
+<h2>Love Discovering Germany?</h2>
+<p>Share this travel guide with family and friends.</p>
+<a class="btn"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fgermany.html"
+target="_blank" rel="noopener">
+SHARE ON FACEBOOK
+</a>
+</section>
+
+<section class="plan">
+<div class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</div>
+<h2>Ready to Explore Germany?</h2>
+<p>
+Let us help you plan your German getaway. Start your travel inquiry
+and discover the castles, cities, culture and beautiful landscapes
+of Germany.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">
+PLAN YOUR TRIP
+</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br>
+Discover More. Experience More. Travel Beyond.
+<br><br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
