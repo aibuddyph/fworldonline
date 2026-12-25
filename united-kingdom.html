@@ -1,1 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>United Kingdom Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover the United Kingdom with FWORLD Travel Guide. Explore London, Edinburgh, Stonehenge, the Scottish Highlands, Wales and Northern Ireland.">
+<meta name="keywords" content="United Kingdom travel guide, London, Big Ben, Tower Bridge, Scotland, Wales, Northern Ireland, Edinburgh Castle">
+<meta property="og:title" content="Discover the United Kingdom | FWORLD Travel Guide">
+<meta property="og:description" content="Explore historic cities, royal landmarks, ancient castles and breathtaking British landscapes.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200">
+<meta property="og:url" content="https://www.fworld.online/united-kingdom.html">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+--black:#090909;
+--white:#fff;
+--gold:#c9a45c;
+--light:#f5f3ef;
+}
+* {margin:0;padding:0;box-sizing:border-box;}
+html {scroll-behavior:smooth;}
+body {
+font-family:Arial,Helvetica,sans-serif;
+background:#fff;
+color:#222;
+line-height:1.7;
+}
+a {text-decoration:none;}
+.topbar {
+background:var(--black);
+color:var(--gold);
+text-align:center;
+padding:13px 10px;
+font-size:13px;
+letter-spacing:3px;
+font-weight:bold;
+}
+nav {
+background:#111;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+padding:17px 12px;
+border-top:1px solid #292929;
+}
+nav a {
+color:white;
+font-size:11px;
+letter-spacing:1.5px;
+transition:.3s;
+}
+nav a:hover {color:var(--gold);}
+.hero {
+min-height:590px;
+background:
+linear-gradient(rgba(0,0,0,.30),rgba(0,0,0,.68)),
+url("https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=2000") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:50px 20px;
+}
+.hero-content {max-width:850px;}
+.eyebrow {
+color:var(--gold);
+letter-spacing:5px;
+font-size:12px;
+font-weight:bold;
+margin-bottom:18px;
+}
+.hero h1 {
+font-family:Georgia,serif;
+font-size:clamp(43px,9vw,88px);
+letter-spacing:4px;
+line-height:1.1;
+margin-bottom:18px;
+}
+.hero p {
+max-width:650px;
+margin:auto;
+font-size:16px;
+color:#eee;
+}
+.gold-line {
+width:65px;
+height:2px;
+background:var(--gold);
+margin:24px auto;
+}
+.section {padding:75px 7%;}
+.section-heading {
+text-align:center;
+margin-bottom:40px;
+}
+.section-heading span {
+color:#a98747;
+letter-spacing:4px;
+font-size:11px;
+font-weight:bold;
+}
+.section-heading h2 {
+font-family:Georgia,serif;
+font-size:clamp(30px,5vw,43px);
+color:#151515;
+margin-top:8px;
+}
+.intro {
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:16px;
+color:#555;
+}
+.feature-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+.place-card {
+background:white;
+border:1px solid #e9e5dc;
+box-shadow:0 8px 25px rgba(0,0,0,.06);
+overflow:hidden;
+transition:.3s;
+}
+.place-card:hover {
+transform:translateY(-5px);
+box-shadow:0 14px 30px rgba(0,0,0,.12);
+}
+.place-card img {
+width:100%;
+height:235px;
+object-fit:cover;
+display:block;
+}
+.place-card .content {padding:22px;}
+.place-card h3 {
+font-family:Georgia,serif;
+font-size:22px;
+margin-bottom:9px;
+color:#171717;
+}
+.place-card p {font-size:14px;color:#666;}
+.gold-label {
+color:#a98747;
+font-size:10px;
+letter-spacing:2px;
+font-weight:bold;
+text-transform:uppercase;
+margin-bottom:8px;
+}
+.soft-section {background:var(--light);}
+.culture-grid {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+max-width:1100px;
+margin:auto;
+}
+.culture-grid img {
+width:100%;
+height:370px;
+object-fit:cover;
+}
+.culture-grid h3 {
+font-family:Georgia,serif;
+font-size:30px;
+margin-bottom:15px;
+}
+.culture-grid p {color:#555;margin-bottom:12px;}
+.itinerary {max-width:850px;margin:auto;}
+.day {
+padding:20px 25px;
+border-left:2px solid var(--gold);
+margin-bottom:20px;
+background:#faf9f6;
+}
+.day h3 {
+font-family:Georgia,serif;
+font-size:21px;
+margin-bottom:6px;
+}
+.day p {color:#626262;font-size:14px;}
+.tips {
+max-width:900px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+.tip {
+padding:20px;
+background:white;
+border:1px solid #e6e0d4;
+}
+.tip h3 {
+font-size:16px;
+margin-bottom:6px;
+color:#9b783b;
+}
+.tip p {font-size:14px;color:#666;}
+.gallery {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+}
+.gallery img {
+width:100%;
+height:220px;
+object-fit:cover;
+display:block;
+}
+.share-section {
+background:#111;
+color:white;
+text-align:center;
+padding:55px 20px;
+}
+.share-section h2 {
+font-family:Georgia,serif;
+font-size:30px;
+margin-bottom:10px;
+}
+.share-section p {color:#ccc;margin-bottom:22px;}
+.btn {
+display:inline-block;
+padding:13px 27px;
+background:var(--gold);
+color:#111;
+font-size:11px;
+font-weight:bold;
+letter-spacing:1.5px;
+transition:.3s;
+border:1px solid var(--gold);
+}
+.btn:hover {
+background:#fff;
+border-color:white;
+color:#111;
+}
+.plan {
+background:#f5f3ef;
+text-align:center;
+padding:75px 20px;
+}
+.plan h2 {
+font-family:Georgia,serif;
+font-size:clamp(30px,5vw,42px);
+margin-bottom:12px;
+}
+.plan p {
+color:#666;
+max-width:650px;
+margin:0 auto 25px;
+}
+footer {
+background:#090909;
+color:#aaa;
+text-align:center;
+padding:25px 15px;
+font-size:12px;
+letter-spacing:1px;
+}
+footer strong {color:var(--gold);}
+@media(max-width:850px) {
+.feature-grid {grid-template-columns:repeat(2,1fr);}
+.culture-grid {grid-template-columns:1fr;}
+.gallery {grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:560px) {
+.hero {min-height:480px;}
+nav {gap:14px;}
+nav a {font-size:10px;}
+.section {padding:55px 6%;}
+.feature-grid,.tips,.gallery {grid-template-columns:1fr;}
+.place-card img {height:230px;}
+.gallery img {height:240px;}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">FWORLD TRAVEL GUIDE</header>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">EUROPE • UNITED KINGDOM</div>
+<h1>UNITED KINGDOM</h1>
+<div class="gold-line"></div>
+<p>
+Discover a world of royal heritage, historic cities, magnificent castles
+and breathtaking landscapes across England, Scotland, Wales and
+Northern Ireland.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>FOUR NATIONS • ONE EXTRAORDINARY JOURNEY</span>
+<h2>Discover the United Kingdom</h2>
+<div class="gold-line"></div>
+</div>
+
+<p class="intro">
+The United Kingdom brings together four distinct nations, each with its
+own character, traditions and unforgettable places. From London's iconic
+landmarks and England's historic countryside to Scotland's dramatic
+Highlands, Wales' medieval castles and Northern Ireland's spectacular
+coastline, every destination offers something special. Discover centuries
+of history, vibrant culture, beautiful architecture and timeless travel
+experiences.
+</p>
+</section>
+
+<section class="section soft-section" id="attractions">
+<div class="section-heading">
+<span>EXPLORE THE FOUR NATIONS</span>
+<h2>Must-Visit Attractions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="feature-grid">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="London city skyline">
+<div class="content">
+<div class="gold-label">England • London</div>
+<h3>Big Ben & Westminster</h3>
+<p>Admire London's iconic Elizabeth Tower and the Houses of Parliament beside the River Thames, one of Britain's most recognisable city views.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="Tower Bridge London">
+<div class="content">
+<div class="gold-label">England • London</div>
+<h3>Tower Bridge</h3>
+<p>Discover the magnificent Victorian bridge spanning the Thames, a celebrated landmark and symbol of London's architectural heritage.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1568901839119-631418a3910d?w=900" alt="Edinburgh Scotland">
+<div class="content">
+<div class="gold-label">Scotland • Edinburgh</div>
+<h3>Edinburgh Castle</h3>
+<p>Explore the historic fortress overlooking Scotland's capital, surrounded by medieval streets and remarkable city views.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Scottish Highlands landscape">
+<div class="content">
+<div class="gold-label">Scotland • Highlands</div>
+<h3>Scottish Highlands</h3>
+<p>Experience dramatic mountains, peaceful lochs, scenic valleys and charming villages across one of Europe's most beautiful landscapes.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Stonehenge landscape">
+<div class="content">
+<div class="gold-label">England • Wiltshire</div>
+<h3>Stonehenge</h3>
+<p>Stand before the extraordinary prehistoric stone circle and discover one of the world's most fascinating ancient monuments.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=900" alt="Giant's Causeway Northern Ireland">
+<div class="content">
+<div class="gold-label">Northern Ireland • Antrim</div>
+<h3>Giant's Causeway</h3>
+<p>Marvel at the remarkable natural landscape of interlocking basalt columns along Northern Ireland's dramatic Atlantic coastline.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="Buckingham Palace London">
+<div class="content">
+<div class="gold-label">England • London</div>
+<h3>Buckingham Palace</h3>
+<p>Discover the famous royal residence and its surrounding landmarks, gardens and ceremonial traditions.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900" alt="Welsh countryside">
+<div class="content">
+<div class="gold-label">Wales • Conwy</div>
+<h3>Conwy Castle</h3>
+<p>Visit a remarkable medieval fortress overlooking the historic Welsh town of Conwy and its scenic surroundings.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="Historic British city">
+<div class="content">
+<div class="gold-label">England • London</div>
+<h3>Westminster Abbey</h3>
+<p>Explore one of Britain's most significant historic churches, known for royal ceremonies, remarkable architecture and centuries of history.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>THE BRITISH WAY OF LIFE</span>
+<h2>Food, Culture & Traditions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="culture-grid">
+<img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=1000" alt="Traditional British food">
+<div>
+<h3>A Taste of Britain</h3>
+<p>
+British food culture reflects centuries of tradition and the
+influences of communities from around the world.
+</p>
+<p>
+Try fish and chips, a traditional Sunday roast, Yorkshire pudding,
+Cornish pasties and a classic afternoon tea.
+</p>
+<p>
+Scotland is known for its distinctive regional dishes, Wales for
+traditional favourites such as Welsh cakes, and Northern Ireland
+for its hearty local food.
+</p>
+<p>
+Experience historic pubs, afternoon tea, local markets, music,
+festivals and the warm character of British communities.
+</p>
+</div>
+</div>
+</section>
+
+<section class="section soft-section" id="itinerary">
+<div class="section-heading">
+<span>PLAN YOUR EXPERIENCE</span>
+<h2>Suggested 10-Day Itinerary</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<h3>Day 1 – London Arrival</h3>
+<p>Arrive in London, settle in and enjoy an introductory walk around the city.</p>
+</div>
+
+<div class="day">
+<h3>Day 2 – London's Iconic Landmarks</h3>
+<p>Visit Big Ben, Westminster Abbey, Buckingham Palace and Tower Bridge.</p>
+</div>
+
+<div class="day">
+<h3>Day 3 – Historic England</h3>
+<p>Explore a day trip to Stonehenge and the historic city of Bath.</p>
+</div>
+
+<div class="day">
+<h3>Day 4 – Travel to Edinburgh</h3>
+<p>Travel north to Scotland and discover Edinburgh's Old Town and Royal Mile.</p>
+</div>
+
+<div class="day">
+<h3>Day 5 – Edinburgh Castle</h3>
+<p>Explore Edinburgh Castle, historic streets and beautiful viewpoints around the city.</p>
+</div>
+
+<div class="day">
+<h3>Day 6 – Scottish Highlands</h3>
+<p>Enjoy a scenic journey through the Highlands, with beautiful lochs and mountain landscapes.</p>
+</div>
+
+<div class="day">
+<h3>Day 7 – Travel to Wales</h3>
+<p>Continue to Wales and discover Cardiff's historic centre and waterfront.</p>
+</div>
+
+<div class="day">
+<h3>Day 8 – Castles of Wales</h3>
+<p>Explore a Welsh castle such as Conwy Castle and enjoy the surrounding countryside.</p>
+</div>
+
+<div class="day">
+<h3>Day 9 – Northern Ireland</h3>
+<p>Travel to Belfast and discover the city's history, culture and famous waterfront.</p>
+</div>
+
+<div class="day">
+<h3>Day 10 – Giant's Causeway & Departure</h3>
+<p>Discover the spectacular Causeway Coast before preparing for your departure.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="travel-tips">
+<div class="section-heading">
+<span>TRAVEL SMART</span>
+<h2>Travel Tips</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>Late spring through early autumn is popular for sightseeing and outdoor activities. Weather can change throughout the year.</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>The United Kingdom uses the British Pound Sterling (£). Northern Ireland also uses pound sterling.</p>
+</div>
+
+<div class="tip">
+<h3>Getting Around</h3>
+<p>Use trains, buses and the London Underground. Domestic flights and ferry connections can help with longer journeys.</p>
+</div>
+
+<div class="tip">
+<h3>What to Pack</h3>
+<p>Bring comfortable walking shoes, layered clothing, a waterproof jacket and an umbrella.</p>
+</div>
+
+<div class="tip">
+<h3>Local Etiquette</h3>
+<p>Respect queues, be polite in public spaces and observe local customs when visiting historic and religious sites.</p>
+</div>
+
+<div class="tip">
+<h3>Travel Documents</h3>
+<p>Check passport validity, entry requirements and visa rules for your nationality before travelling.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section soft-section">
+<div class="section-heading">
+<span>MEMORIES OF BRITAIN</span>
+<h2>Destination Gallery</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=900" alt="London city view">
+<img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900" alt="London architecture">
+<img src="https://images.unsplash.com/photo-1568901839119-631418a3910d?w=900" alt="Edinburgh scenery">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Highlands landscape">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="British countryside">
+<img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900" alt="Historic countryside">
+</div>
+</section>
+
+<section class="share-section">
+<h2>Love Discovering the United Kingdom?</h2>
+<p>Share this travel guide with family and friends.</p>
+<a class="btn"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Funited-kingdom.html"
+target="_blank" rel="noopener">
+SHARE ON FACEBOOK
+</a>
+</section>
+
+<section class="plan">
+<div class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</div>
+<h2>Ready to Explore the United Kingdom?</h2>
+<p>
+Let us help you plan your British adventure. Start your travel inquiry
+and discover the history, culture and beauty of the United Kingdom.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">
+PLAN YOUR TRIP
+</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br>
+Discover More. Experience More. Travel Beyond.
+<br><br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
 
