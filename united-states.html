@@ -1,1 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>United States Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover the United States with FWORLD Travel Guide. Explore New York, the Statue of Liberty, Grand Canyon, Yellowstone, Yosemite, San Francisco and more.">
+<meta name="keywords" content="United States travel guide, USA destinations, Statue of Liberty, Grand Canyon, Yellowstone, New York, California, Washington DC">
+<meta name="author" content="FWORLD Travel Guide">
+
+<meta property="og:title" content="Discover the United States | FWORLD Travel Guide">
+<meta property="og:description" content="From iconic American landmarks to breathtaking national parks, discover the beauty of the United States.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=1200&q=85">
+<meta property="og:url" content="https://www.fworld.online/united-states.html">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+--black: #090909;
+--gold: #c9a45c;
+--white: #ffffff;
+--muted: #bdbdbd;
+--light: #f5f3ef;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: var(--black);
+color: var(--white);
+line-height: 1.7;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+.topbar {
+background: #050505;
+border-bottom: 1px solid rgba(201,164,92,.35);
+padding: 20px 6%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.brand {
+color: var(--gold);
+font-size: 19px;
+font-weight: 700;
+letter-spacing: 2px;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 22px;
+}
+
+nav a {
+color: #eee;
+font-size: 12px;
+letter-spacing: 1.4px;
+transition: .3s;
+}
+
+nav a:hover {
+color: var(--gold);
+}
+
+.hero {
+min-height: 610px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 100px 7%;
+background:
+linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.75)),
+url("https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=2000&q=90")
+center 42% / cover no-repeat;
+}
+
+.hero-content {
+max-width: 850px;
+}
+
+.eyebrow {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 5px;
+text-transform: uppercase;
+margin-bottom: 18px;
+}
+
+.hero h1 {
+font-size: clamp(43px, 8vw, 86px);
+line-height: 1.05;
+letter-spacing: 3px;
+margin-bottom: 22px;
+text-transform: uppercase;
+}
+
+.hero p {
+max-width: 680px;
+margin: auto;
+color: #eee;
+font-size: 17px;
+}
+
+.hero-line {
+width: 75px;
+height: 3px;
+background: var(--gold);
+margin: 28px auto;
+}
+
+.section {
+padding: 85px 7%;
+}
+
+.section.light {
+background: var(--light);
+color: #171717;
+}
+
+.section-heading {
+text-align: center;
+max-width: 760px;
+margin: 0 auto 48px;
+}
+
+.section-heading span {
+color: var(--gold);
+font-size: 12px;
+letter-spacing: 4px;
+text-transform: uppercase;
+}
+
+.section-heading h2 {
+font-size: clamp(29px, 4vw, 43px);
+margin: 10px 0 15px;
+line-height: 1.2;
+}
+
+.section-heading p {
+color: #999;
+font-size: 15px;
+}
+
+.light .section-heading p {
+color: #666;
+}
+
+.intro {
+max-width: 950px;
+margin: auto;
+text-align: center;
+color: #d2d2d2;
+font-size: 17px;
+}
+
+.light .intro {
+color: #444;
+}
+
+.attraction-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.place-card {
+background: #151515;
+border: 1px solid rgba(201,164,92,.2);
+overflow: hidden;
+transition: transform .3s, border-color .3s;
+}
+
+.place-card:hover {
+transform: translateY(-6px);
+border-color: var(--gold);
+}
+
+.place-card img {
+width: 100%;
+height: 245px;
+object-fit: cover;
+display: block;
+}
+
+.place-info {
+padding: 24px;
+}
+
+.place-info h3 {
+color: var(--gold);
+font-size: 20px;
+margin-bottom: 9px;
+}
+
+.place-info p {
+color: #c4c4c4;
+font-size: 14px;
+}
+
+.food-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+max-width: 1050px;
+margin: auto;
+}
+
+.food-item {
+padding: 28px;
+border: 1px solid #dedbd5;
+background: #fff;
+}
+
+.food-item h3 {
+font-size: 19px;
+margin-bottom: 8px;
+color: #9b7537;
+}
+
+.food-item p {
+font-size: 14px;
+color: #555;
+}
+
+.itinerary {
+max-width: 850px;
+margin: auto;
+}
+
+.day {
+display: grid;
+grid-template-columns: 110px 1fr;
+gap: 25px;
+padding: 22px 0;
+border-bottom: 1px solid #333;
+}
+
+.day-label {
+color: var(--gold);
+font-weight: 700;
+letter-spacing: 1px;
+}
+
+.day h3 {
+margin-bottom: 5px;
+font-size: 18px;
+}
+
+.day p {
+color: #bbb;
+font-size: 14px;
+}
+
+.tips-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 22px;
+max-width: 1000px;
+margin: auto;
+}
+
+.tip {
+padding: 25px;
+background: #151515;
+border-left: 3px solid var(--gold);
+}
+
+.tip h3 {
+color: var(--gold);
+margin-bottom: 8px;
+font-size: 17px;
+}
+
+.tip p {
+color: #c5c5c5;
+font-size: 14px;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 12px;
+}
+
+.gallery img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+display: block;
+transition: .3s;
+}
+
+.gallery img:hover {
+opacity: .8;
+}
+
+.share-section {
+text-align: center;
+padding: 65px 7%;
+background: #101010;
+}
+
+.share-section h2 {
+font-size: 27px;
+margin-bottom: 12px;
+}
+
+.share-section p {
+color: #aaa;
+margin-bottom: 25px;
+}
+
+.btn {
+display: inline-block;
+padding: 14px 30px;
+background: var(--gold);
+color: #090909;
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 1.5px;
+border: 1px solid var(--gold);
+transition: .3s;
+cursor: pointer;
+}
+
+.btn:hover {
+background: #fff;
+border-color: #fff;
+color: #000;
+}
+
+.plan {
+text-align: center;
+padding: 85px 7%;
+background:
+linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)),
+url("https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1800&q=85")
+center / cover no-repeat;
+}
+
+.plan h2 {
+font-size: clamp(30px, 5vw, 44px);
+margin-bottom: 15px;
+}
+
+.plan p {
+max-width: 650px;
+color: #ddd;
+margin: 0 auto 28px;
+}
+
+footer {
+text-align: center;
+padding: 28px 6%;
+background: #050505;
+color: #888;
+font-size: 12px;
+letter-spacing: 1px;
+}
+
+footer strong {
+color: var(--gold);
+}
+
+@media (max-width: 900px) {
+.attraction-grid,
+.food-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 600px) {
+.topbar {
+justify-content: center;
+text-align: center;
+padding: 18px 5%;
+}
+
+nav {
+justify-content: center;
+gap: 13px;
+}
+
+nav a {
+font-size: 10px;
+}
+
+.hero {
+min-height: 510px;
+padding: 80px 6%;
+}
+
+.hero p {
+font-size: 15px;
+}
+
+.section {
+padding: 65px 6%;
+}
+
+.attraction-grid,
+.food-grid,
+.tips-grid {
+grid-template-columns: 1fr;
+}
+
+.place-card img {
+height: 230px;
+}
+
+.day {
+grid-template-columns: 1fr;
+gap: 5px;
+}
+
+.gallery {
+grid-template-columns: 1fr 1fr;
+gap: 8px;
+}
+
+.gallery img {
+height: 155px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">FWORLD TRAVEL GUIDE</a>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">Explore North America</div>
+<h1>United States</h1>
+<div class="hero-line"></div>
+<p>
+A land of iconic skylines, extraordinary national parks,
+historic landmarks and endless possibilities.
+Discover the remarkable beauty and diversity of America.
+</p>
+</div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section">
+<div class="section-heading">
+<span>The Land of Opportunity</span>
+<h2>Discover the United States</h2>
+</div>
+
+<p class="intro">
+From the bright lights of New York City to the breathtaking
+landscapes of the Grand Canyon, the United States offers
+travelers an incredible range of experiences. Explore famous
+cities, historic monuments, spectacular coastlines and
+world-renowned national parks. Every region has its own
+character, culture and story waiting to be discovered.
+</p>
+</section>
+
+<!-- ATTRACTIONS -->
+<section class="section light" id="attractions">
+<div class="section-heading">
+<span>Must-Visit Places</span>
+<h2>Iconic American Attractions</h2>
+<p>
+Discover some of the most unforgettable landmarks and
+natural wonders across the United States.
+</p>
+</div>
+
+<div class="attraction-grid">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=1000&q=85" alt="Statue of Liberty in New York Harbor">
+<div class="place-info">
+<h3>1. Statue of Liberty – New York</h3>
+<p>
+One of America's most recognizable landmarks, the
+Statue of Liberty stands as a symbol of freedom and
+welcome in New York Harbor. Visit Liberty Island and
+explore nearby Ellis Island.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1000&q=85" alt="Grand Canyon desert landscape">
+<div class="place-info">
+<h3>2. Grand Canyon – Arizona</h3>
+<p>
+Experience one of the world's great natural wonders.
+Its immense cliffs, colorful rock formations and
+dramatic viewpoints create unforgettable scenery.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1000&q=85" alt="Forest landscape representing Yellowstone National Park">
+<div class="place-info">
+<h3>3. Yellowstone National Park</h3>
+<p>
+Famous for its geysers, hot springs, wildlife and
+beautiful wilderness, Yellowstone is a remarkable
+destination for nature lovers and outdoor explorers.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=85" alt="Golden Gate Bridge in San Francisco">
+<div class="place-info">
+<h3>4. Golden Gate Bridge – San Francisco</h3>
+<p>
+Admire the world-famous bridge stretching across the
+San Francisco Bay. Enjoy waterfront views, scenic
+walks and the city's distinctive atmosphere.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85" alt="Mountain and wilderness landscape">
+<div class="place-info">
+<h3>5. Yosemite National Park – California</h3>
+<p>
+Discover towering granite cliffs, waterfalls,
+peaceful forests and spectacular mountain scenery
+in one of America's most celebrated national parks.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1605833556294-ea5c7a74f57d?auto=format&fit=crop&w=1000&q=85" alt="Las Vegas illuminated city skyline">
+<div class="place-info">
+<h3>6. Las Vegas – Nevada</h3>
+<p>
+Known for its dazzling lights, entertainment,
+impressive hotels and vibrant nightlife, Las Vegas
+offers a unique city experience in the desert.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1529101131764-1bda9779b1f7?auto=format&fit=crop&w=1000&q=85" alt="Washington DC historic monument">
+<div class="place-info">
+<h3>7. Washington, D.C.</h3>
+<p>
+Explore the nation's capital, home to the National
+Mall, Washington Monument, Lincoln Memorial and
+remarkable museums and historic sites.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1000&q=85" alt="New York City skyline">
+<div class="place-info">
+<h3>8. New York City</h3>
+<p>
+Experience the energy of Times Square, Central Park,
+Broadway, world-class museums and the unforgettable
+Manhattan skyline.
+</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Scenic American natural landscape">
+<div class="place-info">
+<h3>9. Niagara Falls – New York</h3>
+<p>
+Witness the incredible power of the waterfalls
+along the U.S.–Canada border. Enjoy scenic viewpoints
+and boat experiences when operating.
+</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- FOOD AND CULTURE -->
+<section class="section light">
+<div class="section-heading">
+<span>A Taste of America</span>
+<h2>Food, Culture & Experiences</h2>
+<p>
+American food reflects the country's diverse communities
+and regional traditions.
+</p>
+</div>
+
+<div class="food-grid">
+<div class="food-item">
+<h3>American Barbecue</h3>
+<p>
+Enjoy slow-cooked meats and regional barbecue traditions,
+especially in Texas, Tennessee and the southern states.
+</p>
+</div>
+
+<div class="food-item">
+<h3>New York Pizza</h3>
+<p>
+Try the classic thin-crust pizza, a favorite part of
+New York City's celebrated food culture.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Classic Burgers</h3>
+<p>
+Discover America's iconic burgers, from neighborhood
+diners to popular restaurants.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Southern Cuisine</h3>
+<p>
+Explore comfort food traditions such as fried chicken,
+biscuits, cornbread and regional specialties.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Seafood</h3>
+<p>
+Sample fresh seafood in coastal destinations,
+including New England clam chowder and Gulf Coast dishes.
+</p>
+</div>
+
+<div class="food-item">
+<h3>Local Food Markets</h3>
+<p>
+Experience the country's cultural diversity through
+food markets, international neighborhoods and local cafes.
+</p>
+</div>
+</div>
+</section>
+
+<!-- ITINERARY -->
+<section class="section" id="itinerary">
+<div class="section-heading">
+<span>Suggested Journey</span>
+<h2>10-Day United States Itinerary</h2>
+<p>
+A sample route combining famous cities and natural wonders.
+Travel distances are significant, so allow time for flights
+and transfers.
+</p>
+</div>
+
+<div class="itinerary">
+
+<div class="day">
+<div class="day-label">DAY 1–2</div>
+<div>
+<h3>New York City</h3>
+<p>
+Visit the Statue of Liberty, Times Square, Central Park,
+and explore Manhattan.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 3</div>
+<div>
+<h3>Washington, D.C.</h3>
+<p>
+Discover the National Mall, Washington Monument,
+Lincoln Memorial and Smithsonian museums.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 4</div>
+<div>
+<h3>Las Vegas, Nevada</h3>
+<p>
+Fly west and enjoy the city's famous attractions,
+entertainment and illuminated skyline.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 5</div>
+<div>
+<h3>Grand Canyon, Arizona</h3>
+<p>
+Take a day trip to experience the canyon's remarkable
+viewpoints and spectacular landscapes.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 6–7</div>
+<div>
+<h3>San Francisco, California</h3>
+<p>
+Explore the Golden Gate Bridge, waterfront areas,
+scenic neighborhoods and local food.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 8</div>
+<div>
+<h3>Yosemite National Park</h3>
+<p>
+Enjoy the natural beauty of California's mountains,
+forests and famous valley viewpoints.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 9</div>
+<div>
+<h3>Los Angeles, California</h3>
+<p>
+Discover Hollywood, Santa Monica and the city's
+celebrated entertainment culture.
+</p>
+</div>
+</div>
+
+<div class="day">
+<div class="day-label">DAY 10</div>
+<div>
+<h3>Departure</h3>
+<p>
+Enjoy a final morning in the city before heading
+to the airport for your return journey.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TRAVEL TIPS -->
+<section class="section light" id="tips">
+<div class="section-heading">
+<span>Travel Smart</span>
+<h2>United States Travel Tips</h2>
+<p>
+Prepare ahead and make your American journey more
+comfortable and enjoyable.
+</p>
+</div>
+
+<div class="tips-grid">
+
+<div class="tip">
+<h3>Visa & Entry Requirements</h3>
+<p>
+Philippine passport holders generally need an appropriate
+U.S. visa before traveling. Check current requirements
+and application procedures through official U.S. government
+channels before booking.
+</p>
+</div>
+
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>
+Spring and autumn are pleasant seasons in many regions.
+However, weather varies significantly across the country.
+Choose your travel dates according to your destinations.
+</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>
+The official currency is the United States Dollar (USD).
+Carry a payment card and some cash for small purchases
+and places that may not accept cards.
+</p>
+</div>
+
+<div class="tip">
+<h3>Transportation</h3>
+<p>
+Domestic flights are useful for long distances.
+Cities such as New York and Washington, D.C. have
+public transportation, while road trips are popular
+in many other regions.
+</p>
+</div>
+
+<div class="tip">
+<h3>Climate & Clothing</h3>
+<p>
+The United States has varied climates. Pack according
+to your itinerary, including comfortable walking shoes
+and weather-appropriate clothing.
+</p>
+</div>
+
+<div class="tip">
+<h3>National Park Planning</h3>
+<p>
+Check park alerts, entrance conditions, seasonal road
+closures and reservation requirements before visiting.
+Follow park safety guidance and protect wildlife.
+</p>
+</div>
+
+<div class="tip">
+<h3>Time Zones</h3>
+<p>
+The country spans several time zones. Confirm local
+departure times and arrival times when booking
+connecting flights.
+</p>
+</div>
+
+<div class="tip">
+<h3>Travel Insurance</h3>
+<p>
+Consider comprehensive travel insurance that includes
+medical emergencies, trip interruptions and baggage
+protection.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+<div class="section-heading">
+<span>Captured Moments</span>
+<h2>United States Photo Gallery</h2>
+<p>
+A glimpse of the country's famous cityscapes and
+extraordinary natural scenery.
+</p>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=700&q=85" alt="American landmark">
+<img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=700&q=85" alt="New York City skyline">
+<img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=700&q=85" alt="Desert landscape">
+<img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=700&q=85" alt="San Francisco bridge">
+</div>
+</section>
+
+<!-- FACEBOOK SHARE -->
+<section class="share-section">
+<h2>Love This Destination?</h2>
+<p>Share the beauty of the United States with your friends and family.</p>
+<button class="btn" onclick="shareOnFacebook()">SHARE ON FACEBOOK</button>
+</section>
+
+<!-- PLAN YOUR TRIP -->
+<section class="plan">
+<div class="eyebrow">Your Next Adventure Starts Here</div>
+<h2>PLAN YOUR TRIP</h2>
+<p>
+Dreaming of exploring the United States?
+Let us help you plan your next unforgettable journey.
+Start your travel inquiry with FWORLD.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">PLAN YOUR TRIP</a>
+</section>
+
+</main>
+
+<footer>
+<p>© 2027 <strong>FWORLD TRAVEL GUIDE</strong> | EXPLORE THE WORLD. DISCOVER MORE.</p>
+</footer>
+
+<script>
+function shareOnFacebook() {
+const pageUrl = "https://www.fworld.online/united-states.html";
+const shareUrl =
+"https://www.facebook.com/sharer/sharer.php?u=" +
+encodeURIComponent(pageUrl);
+
+window.open(
+shareUrl,
+"_blank",
+"width=650,height=500,noopener,noreferrer"
+);
+}
+</script>
+
+</body>
+</html>
 
