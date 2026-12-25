@@ -1,1 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Greece Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Greece with FWORLD Travel Guide. Explore Athens, Santorini, Meteora, Delphi, Mykonos and the beauty of the Greek islands.">
+<meta name="keywords" content="Greece travel guide, Athens, Santorini, Meteora, Delphi, Mykonos, Crete, Greece attractions">
+<meta property="og:title" content="Discover Greece | FWORLD Travel Guide">
+<meta property="og:description" content="Explore ancient wonders, breathtaking islands and unforgettable experiences in Greece.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=1200">
+<meta property="og:url" content="https://www.fworld.online/greece.html">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+--black: #090909;
+--white: #ffffff;
+--gold: #c9a45c;
+--muted: #a9a9a9;
+--light: #f5f3ef;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+background: var(--white);
+color: #222;
+line-height: 1.7;
+}
+
+a { text-decoration: none; }
+
+.topbar {
+background: var(--black);
+color: var(--gold);
+text-align: center;
+padding: 13px 10px;
+font-size: 13px;
+letter-spacing: 3px;
+font-weight: bold;
+}
+
+nav {
+background: #111;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 30px;
+padding: 17px 12px;
+border-top: 1px solid #292929;
+}
+
+nav a {
+color: white;
+font-size: 11px;
+letter-spacing: 1.5px;
+transition: .3s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+min-height: 590px;
+background:
+linear-gradient(rgba(0,0,0,.30), rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1533105079780-92b9be482077?w=2000") center/cover no-repeat;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+padding: 50px 20px;
+}
+
+.hero-content { max-width: 850px; }
+
+.eyebrow {
+color: var(--gold);
+letter-spacing: 5px;
+font-size: 12px;
+font-weight: bold;
+margin-bottom: 18px;
+}
+
+.hero h1 {
+font-family: Georgia, serif;
+font-size: clamp(48px, 9vw, 92px);
+letter-spacing: 5px;
+line-height: 1.1;
+margin-bottom: 18px;
+}
+
+.hero p {
+max-width: 650px;
+margin: auto;
+font-size: 16px;
+color: #eee;
+}
+
+.gold-line {
+width: 65px;
+height: 2px;
+background: var(--gold);
+margin: 24px auto;
+}
+
+.section {
+padding: 75px 7%;
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 40px;
+}
+
+.section-heading span {
+color: #a98747;
+letter-spacing: 4px;
+font-size: 11px;
+font-weight: bold;
+}
+
+.section-heading h2 {
+font-family: Georgia, serif;
+font-size: clamp(30px, 5vw, 43px);
+color: #151515;
+margin-top: 8px;
+}
+
+.intro {
+max-width: 900px;
+margin: auto;
+text-align: center;
+font-size: 16px;
+color: #555;
+}
+
+.feature-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.place-card {
+background: white;
+border: 1px solid #e9e5dc;
+box-shadow: 0 8px 25px rgba(0,0,0,.06);
+overflow: hidden;
+transition: .3s;
+}
+
+.place-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 14px 30px rgba(0,0,0,.12);
+}
+
+.place-card img {
+width: 100%;
+height: 235px;
+object-fit: cover;
+display: block;
+}
+
+.place-card .content { padding: 22px; }
+
+.place-card h3 {
+font-family: Georgia, serif;
+font-size: 22px;
+margin-bottom: 9px;
+color: #171717;
+}
+
+.place-card p {
+font-size: 14px;
+color: #666;
+}
+
+.gold-label {
+color: #a98747;
+font-size: 10px;
+letter-spacing: 2px;
+font-weight: bold;
+text-transform: uppercase;
+margin-bottom: 8px;
+}
+
+.soft-section { background: var(--light); }
+
+.culture-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 40px;
+align-items: center;
+max-width: 1100px;
+margin: auto;
+}
+
+.culture-grid img {
+width: 100%;
+height: 370px;
+object-fit: cover;
+}
+
+.culture-grid h3 {
+font-family: Georgia, serif;
+font-size: 30px;
+margin-bottom: 15px;
+}
+
+.culture-grid p {
+color: #555;
+margin-bottom: 12px;
+}
+
+.itinerary {
+max-width: 850px;
+margin: auto;
+}
+
+.day {
+padding: 20px 25px;
+border-left: 2px solid var(--gold);
+margin-bottom: 20px;
+background: #faf9f6;
+}
+
+.day h3 {
+font-family: Georgia, serif;
+font-size: 21px;
+margin-bottom: 6px;
+}
+
+.day p { color: #626262; font-size: 14px; }
+
+.tips {
+max-width: 900px;
+margin: auto;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 18px;
+}
+
+.tip {
+padding: 20px;
+background: white;
+border: 1px solid #e6e0d4;
+}
+
+.tip h3 {
+font-size: 16px;
+margin-bottom: 6px;
+color: #9b783b;
+}
+
+.tip p { font-size: 14px; color: #666; }
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+}
+
+.gallery img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+display: block;
+}
+
+.share-section {
+background: #111;
+color: white;
+text-align: center;
+padding: 55px 20px;
+}
+
+.share-section h2 {
+font-family: Georgia, serif;
+font-size: 30px;
+margin-bottom: 10px;
+}
+
+.share-section p {
+color: #ccc;
+margin-bottom: 22px;
+}
+
+.btn {
+display: inline-block;
+padding: 13px 27px;
+background: var(--gold);
+color: #111;
+font-size: 11px;
+font-weight: bold;
+letter-spacing: 1.5px;
+transition: .3s;
+border: 1px solid var(--gold);
+}
+
+.btn:hover {
+background: #fff;
+border-color: white;
+color: #111;
+}
+
+.plan {
+background: #f5f3ef;
+text-align: center;
+padding: 75px 20px;
+}
+
+.plan h2 {
+font-family: Georgia, serif;
+font-size: clamp(30px, 5vw, 42px);
+margin-bottom: 12px;
+}
+
+.plan p {
+color: #666;
+max-width: 650px;
+margin: 0 auto 25px;
+}
+
+footer {
+background: #090909;
+color: #aaa;
+text-align: center;
+padding: 25px 15px;
+font-size: 12px;
+letter-spacing: 1px;
+}
+
+footer strong { color: var(--gold); }
+
+@media (max-width: 850px) {
+.feature-grid { grid-template-columns: repeat(2, 1fr); }
+.culture-grid { grid-template-columns: 1fr; }
+.gallery { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+.hero { min-height: 480px; }
+nav { gap: 14px; }
+nav a { font-size: 10px; }
+.section { padding: 55px 6%; }
+.feature-grid, .tips, .gallery { grid-template-columns: 1fr; }
+.place-card img { height: 230px; }
+.gallery img { height: 240px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">FWORLD TRAVEL GUIDE</header>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">EUROPE • MEDITERRANEAN</div>
+<h1>GREECE</h1>
+<div class="gold-line"></div>
+<p>
+Discover a land where ancient legends meet breathtaking islands,
+turquoise waters and timeless Mediterranean beauty.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>THE LAND OF MYTHS & WONDERS</span>
+<h2>Discover Greece</h2>
+<div class="gold-line"></div>
+</div>
+
+<p class="intro">
+Greece is a destination filled with history, culture and natural beauty.
+From the ancient monuments of Athens to the whitewashed villages of
+Santorini, every journey reveals a different side of this remarkable
+Mediterranean country. Explore archaeological treasures, charming
+island towns, dramatic coastlines and the traditions of Greek life.
+</p>
+</section>
+
+<section class="section soft-section" id="attractions">
+<div class="section-heading">
+<span>EXPLORE THE COUNTRY</span>
+<h2>Must-Visit Attractions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="feature-grid">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=900" alt="Santorini Greece">
+<div class="content">
+<div class="gold-label">The Iconic Island</div>
+<h3>Santorini</h3>
+<p>Famous for its whitewashed villages, blue-domed churches, volcanic cliffs and unforgettable sunsets over the Aegean Sea.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=900" alt="Acropolis Athens Greece">
+<div class="content">
+<div class="gold-label">Ancient Heritage</div>
+<h3>Acropolis of Athens</h3>
+<p>Visit the legendary hilltop complex and the Parthenon, an enduring symbol of ancient Greek civilisation.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?w=900" alt="Meteora Greece">
+<div class="content">
+<div class="gold-label">Natural Wonder</div>
+<h3>Meteora</h3>
+<p>Marvel at extraordinary rock formations crowned by historic monasteries overlooking the Thessalian landscape.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?w=900" alt="Mykonos Greece">
+<div class="content">
+<div class="gold-label">Island Escape</div>
+<h3>Mykonos</h3>
+<p>Discover charming whitewashed streets, windmills, waterfront cafés and beautiful beaches on this celebrated island.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Greek coastal scenery">
+<div class="content">
+<div class="gold-label">Ancient Sanctuary</div>
+<h3>Delphi</h3>
+<p>Explore the ancient sanctuary of Apollo, once regarded as the centre of the world in Greek mythology.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1513735492246-483525079686?w=900" alt="Crete Greece">
+<div class="content">
+<div class="gold-label">Island of Legends</div>
+<h3>Crete</h3>
+<p>Experience beautiful beaches, mountain villages, historic Chania and the remarkable Palace of Knossos.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<span>THE GREEK WAY OF LIFE</span>
+<h2>Food, Culture & Traditions</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="culture-grid">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000" alt="Mediterranean food">
+<div>
+<h3>A Taste of Greece</h3>
+<p>
+Greek cuisine celebrates fresh ingredients, olive oil, herbs,
+seafood and recipes passed down through generations.
+</p>
+<p>
+Try moussaka, souvlaki, Greek salad, spanakopita, fresh seafood
+and traditional baklava.
+</p>
+<p>
+Enjoy the welcoming atmosphere of local tavernas, traditional
+music, village festivals and the country's rich cultural heritage.
+</p>
+</div>
+</div>
+</section>
+
+<section class="section soft-section" id="itinerary">
+<div class="section-heading">
+<span>PLAN YOUR EXPERIENCE</span>
+<h2>Suggested 7-Day Itinerary</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+<div class="day">
+<h3>Day 1 – Athens</h3>
+<p>Arrive in Athens, explore the historic city centre and enjoy the atmosphere of Plaka.</p>
+</div>
+
+<div class="day">
+<h3>Day 2 – Acropolis & Athens</h3>
+<p>Visit the Acropolis, Parthenon and Acropolis Museum. Discover the city's ancient landmarks.</p>
+</div>
+
+<div class="day">
+<h3>Day 3 – Delphi</h3>
+<p>Take a day trip to Delphi and explore its archaeological treasures and mountain scenery.</p>
+</div>
+
+<div class="day">
+<h3>Day 4 – Santorini</h3>
+<p>Travel to Santorini, explore Fira and Oia, and enjoy the island's famous sunset views.</p>
+</div>
+
+<div class="day">
+<h3>Day 5 – Santorini</h3>
+<p>Discover the island's beaches, local villages and scenic coastal viewpoints.</p>
+</div>
+
+<div class="day">
+<h3>Day 6 – Mykonos</h3>
+<p>Continue to Mykonos for its beautiful old town, windmills and seaside atmosphere.</p>
+</div>
+
+<div class="day">
+<h3>Day 7 – Departure</h3>
+<p>Enjoy a final Greek breakfast, shop for souvenirs and prepare for your departure.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="travel-tips">
+<div class="section-heading">
+<span>TRAVEL SMART</span>
+<h2>Travel Tips</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+<div class="tip">
+<h3>Best Time to Visit</h3>
+<p>Spring and early autumn are popular for pleasant weather and sightseeing. Summer is ideal for island and beach holidays.</p>
+</div>
+
+<div class="tip">
+<h3>Getting Around</h3>
+<p>Use metro and buses in Athens, and ferries or domestic flights to connect with the Greek islands.</p>
+</div>
+
+<div class="tip">
+<h3>Currency</h3>
+<p>Greece uses the Euro (€). Carry some cash for smaller shops and local establishments.</p>
+</div>
+
+<div class="tip">
+<h3>What to Pack</h3>
+<p>Bring comfortable walking shoes, sun protection, light clothing and modest attire for visits to monasteries and religious sites.</p>
+</div>
+
+<div class="tip">
+<h3>Local Etiquette</h3>
+<p>Respect local customs, religious places and community traditions. A friendly greeting is always appreciated.</p>
+</div>
+
+<div class="tip">
+<h3>Book Ahead</h3>
+<p>Reserve accommodation, ferry tickets and popular attraction visits early during busy travel seasons.</p>
+</div>
+</div>
+</section>
+
+<section class="section soft-section">
+<div class="section-heading">
+<span>MEMORIES OF GREECE</span>
+<h2>Destination Gallery</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900" alt="Santorini island scenery">
+<img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=900" alt="Greek island view">
+<img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=900" alt="Athens historic scenery">
+<img src="https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?w=900" alt="Greek island architecture">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=900" alt="Mediterranean coastal landscape">
+<img src="https://images.unsplash.com/photo-1513735492246-483525079686?w=900" alt="Greek island landscape">
+</div>
+</section>
+
+<section class="share-section">
+<h2>Love Discovering Greece?</h2>
+<p>Share this travel guide with family and friends.</p>
+<a class="btn"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fgreece.html"
+target="_blank" rel="noopener">
+SHARE ON FACEBOOK
+</a>
+</section>
+
+<section class="plan">
+<div class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</div>
+<h2>Ready to Explore Greece?</h2>
+<p>
+Let us help you plan your Greek getaway. Start your travel inquiry
+and discover the possibilities of your next European adventure.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">
+PLAN YOUR TRIP
+</a>
+</section>
+
+<footer>
+<strong>FWORLD TRAVEL GUIDE</strong><br>
+Discover More. Experience More. Travel Beyond.
+<br><br>
+© 2027 FWORLD ONLINE. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
 
