@@ -1,1 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Spain Travel Guide 2027 | FWORLD Travel Guide</title>
+<meta name="description" content="Discover Spain with FWORLD Travel Guide 2027. Explore Barcelona, Sagrada Familia, Alhambra, Seville, Madrid and Spain's most beautiful destinations.">
+
+<meta property="og:title" content="Discover Spain | FWORLD Travel Guide 2027">
+<meta property="og:description" content="Explore the architecture, culture, history and unforgettable beauty of Spain.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://images.unsplash.com/photo-1598605272254-16f0c0c6d4b2?auto=format&fit=crop&w=1600&q=85">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--black:#090909;
+--gold:#c6a45c;
+--white:#fff;
+--gray:#aaa;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body {
+background:var(--black);
+color:var(--white);
+font-family:'Montserrat',sans-serif;
+line-height:1.8;
+}
+
+a {text-decoration:none;color:inherit;}
+
+header {
+background:#080808;
+border-bottom:1px solid rgba(198,164,92,.35);
+padding:23px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+
+.brand {
+font-size:19px;
+font-weight:800;
+letter-spacing:3px;
+}
+
+.brand span {color:var(--gold);}
+
+nav {
+display:flex;
+flex-wrap:wrap;
+gap:23px;
+}
+
+nav a {
+font-size:10px;
+letter-spacing:1.5px;
+font-weight:700;
+transition:.3s;
+}
+
+nav a:hover {color:var(--gold);}
+
+.hero {
+min-height:690px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:70px 20px;
+background:
+linear-gradient(rgba(0,0,0,.30),rgba(0,0,0,.76)),
+url("https://images.unsplash.com/photo-1598605272254-16f0c0c6d4b2?auto=format&fit=crop&w=2000&q=90")
+center/cover no-repeat;
+}
+
+.hero-content {max-width:850px;}
+
+.eyebrow {
+color:var(--gold);
+letter-spacing:5px;
+font-size:12px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.hero h1 {
+font-family:'Playfair Display',serif;
+font-size:clamp(58px,10vw,112px);
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero p {
+font-size:14px;
+letter-spacing:2px;
+max-width:650px;
+margin:auto;
+}
+
+.hero-line {
+width:75px;
+height:2px;
+background:var(--gold);
+margin:30px auto;
+}
+
+section {
+padding:90px 8%;
+max-width:1400px;
+margin:auto;
+}
+
+.section-heading {
+text-align:center;
+margin-bottom:45px;
+}
+
+.section-heading span {
+color:var(--gold);
+font-size:10px;
+letter-spacing:4px;
+font-weight:700;
+}
+
+.section-heading h2 {
+font-family:'Playfair Display',serif;
+font-size:clamp(32px,5vw,48px);
+margin:10px 0;
+}
+
+.section-heading p {
+color:var(--gray);
+font-size:13px;
+}
+
+.overview {
+max-width:850px;
+margin:auto;
+text-align:center;
+color:#d0d0d0;
+font-size:14px;
+}
+
+.attraction-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.place-card {
+background:#171717;
+border:1px solid #292929;
+overflow:hidden;
+transition:.3s;
+}
+
+.place-card:hover {
+transform:translateY(-6px);
+border-color:var(--gold);
+}
+
+.place-card img {
+width:100%;
+height:245px;
+object-fit:cover;
+display:block;
+}
+
+.place-info {padding:22px;}
+
+.place-info h3 {
+font-family:'Playfair Display',serif;
+font-size:23px;
+margin-bottom:8px;
+}
+
+.place-info p {
+font-size:12px;
+color:#aaa;
+}
+
+.food-section {
+background:#151515;
+max-width:none;
+padding-left:8%;
+padding-right:8%;
+}
+
+.food-inner {
+max-width:1100px;
+margin:auto;
+text-align:center;
+}
+
+.food-inner p {
+color:#ccc;
+font-size:14px;
+max-width:800px;
+margin:auto;
+}
+
+.journey {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:45px;
+align-items:center;
+}
+
+.journey img {
+width:100%;
+height:380px;
+object-fit:cover;
+}
+
+.journey p {
+color:#bbb;
+font-size:13px;
+}
+
+.itinerary-list {
+max-width:800px;
+margin:auto;
+}
+
+.day {
+padding:23px 25px;
+border-left:2px solid var(--gold);
+background:#151515;
+margin-bottom:15px;
+}
+
+.day h3 {
+color:var(--gold);
+font-size:14px;
+margin-bottom:5px;
+}
+
+.day p {
+color:#bbb;
+font-size:12px;
+}
+
+.tips-grid {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.tip {
+padding:23px;
+background:#151515;
+border:1px solid #292929;
+}
+
+.tip h3 {
+color:var(--gold);
+font-size:14px;
+margin-bottom:8px;
+}
+
+.tip p {
+color:#bbb;
+font-size:12px;
+}
+
+.gallery {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+}
+
+.gallery img {
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.share-section {
+text-align:center;
+padding:55px 20px;
+border-top:1px solid #292929;
+border-bottom:1px solid #292929;
+}
+
+.share-btn {
+display:inline-block;
+padding:15px 30px;
+margin-top:20px;
+border:1px solid var(--gold);
+color:var(--gold);
+font-size:11px;
+font-weight:700;
+letter-spacing:2px;
+transition:.3s;
+}
+
+.share-btn:hover {
+background:var(--gold);
+color:#000;
+}
+
+.plan {
+background:
+linear-gradient(rgba(0,0,0,.76),rgba(0,0,0,.88)),
+url("https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1600&q=85")
+center/cover;
+text-align:center;
+max-width:none;
+padding:100px 20px;
+}
+
+.plan-inner {max-width:750px;margin:auto;}
+
+.plan h2 {
+font-family:'Playfair Display',serif;
+font-size:clamp(36px,6vw,55px);
+margin:15px 0;
+}
+
+.plan p {
+color:#ddd;
+font-size:13px;
+}
+
+.plan-btn {
+display:inline-block;
+background:var(--gold);
+color:#080808;
+padding:16px 35px;
+margin-top:28px;
+font-size:11px;
+font-weight:800;
+letter-spacing:2px;
+transition:.3s;
+}
+
+.plan-btn:hover {
+background:#fff;
+transform:translateY(-3px);
+}
+
+footer {
+text-align:center;
+padding:35px 15px;
+background:#070707;
+border-top:1px solid #292929;
+}
+
+footer p {
+font-size:10px;
+letter-spacing:2px;
+color:#999;
+}
+
+footer span {color:var(--gold);}
+
+@media(max-width:850px) {
+header {
+flex-direction:column;
+padding:20px 12px;
+}
+nav {
+justify-content:center;
+gap:14px;
+}
+nav a {font-size:9px;}
+.hero {min-height:570px;}
+.attraction-grid {grid-template-columns:repeat(2,1fr);}
+.journey {grid-template-columns:1fr;}
+}
+
+@media(max-width:550px) {
+section {padding:65px 6%;}
+.attraction-grid {grid-template-columns:1fr;}
+.place-card img {height:250px;}
+.gallery {grid-template-columns:repeat(2,1fr);}
+.gallery img {height:150px;}
+.tips-grid {grid-template-columns:1fr;}
+.hero {min-height:500px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="travelguide2027.html" class="brand">
+FWORLD <span>TRAVEL GUIDE</span>
+</a>
+
+<nav>
+<a href="travelguide2027.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#travel-tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<!-- MAIN HERO -->
+<div class="hero">
+<div class="hero-content">
+<div class="eyebrow">EUROPE • DESTINATION GUIDE 2027</div>
+<h1>SPAIN</h1>
+<div class="hero-line"></div>
+<p>WHERE CULTURE, PASSION AND HISTORY COME ALIVE.</p>
+</div>
+</div>
+
+<!-- OVERVIEW -->
+<section>
+<div class="section-heading">
+<span>DISCOVER SPAIN</span>
+<h2>DESTINATION OVERVIEW</h2>
+<p>A vibrant journey through art, architecture and Mediterranean beauty.</p>
+</div>
+
+<div class="overview">
+<p>
+Spain is a country where centuries of history meet modern
+creativity, colorful traditions and breathtaking landscapes.
+From the architectural masterpieces of Barcelona to the
+royal heritage of Madrid and the enchanting palaces of
+Andalusia, every region tells a unique story.
+</p>
+<br>
+<p>
+Discover historic cities, beautiful beaches, lively plazas,
+world-famous museums and unforgettable cuisine.
+Whether exploring ancient monuments or enjoying a sunset
+along the Mediterranean coast, Spain offers a remarkable
+travel experience.
+</p>
+</div>
+</section>
+
+<!-- ATTRACTIONS -->
+<section id="attractions">
+<div class="section-heading">
+<span>ICONIC PLACES • UNFORGETTABLE EXPERIENCES</span>
+<h2>ATTRACTIONS</h2>
+<p>Discover some of Spain's most extraordinary destinations.</p>
+</div>
+
+<div class="attraction-grid">
+
+<article class="place-card">
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1598605272254-16f0c0c6d4b2?auto=format&fit=crop&w=1000&q=85"
+alt="Sagrada Familia Barcelona">
+<div class="place-info">
+<h3>Sagrada Família</h3>
+<p>Barcelona — Admire Antoni Gaudí's extraordinary basilica, a masterpiece of architecture and one of Spain's most iconic landmarks.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1000&q=85"
+alt="Alhambra Granada Spain">
+<div class="place-info">
+<h3>The Alhambra</h3>
+<p>Granada — Explore magnificent palaces, intricate architecture and beautiful gardens reflecting Spain's rich history.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1559386484-97dfc0e15539?auto=format&fit=crop&w=1000&q=85"
+alt="Plaza de España Seville">
+<div class="place-info">
+<h3>Plaza de España</h3>
+<p>Seville — Discover an impressive architectural square with beautiful bridges, fountains and colorful ceramic details.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=1000&q=85"
+alt="Park Guell Barcelona">
+<div class="place-info">
+<h3>Park Güell</h3>
+<p>Barcelona — Experience Gaudí's imaginative world of colorful mosaics, artistic structures and panoramic city views.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=1000&q=85"
+alt="Royal Palace Madrid">
+<div class="place-info">
+<h3>Royal Palace of Madrid</h3>
+<p>Madrid — Discover the grandeur of Spain's royal heritage and its magnificent historic palace.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1555990793-da11153b2473?auto=format&fit=crop&w=1000&q=85"
+alt="Cordoba Mosque Cathedral Spain">
+<div class="place-info">
+<h3>Great Mosque of Córdoba</h3>
+<p>Córdoba — Explore a remarkable historic monument celebrated for its arches, columns and extraordinary architectural heritage.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- SPANISH FOOD -->
+<section class="food-section">
+<div class="food-inner">
+<div class="section-heading">
+<span>THE FLAVORS OF SPAIN</span>
+<h2>A TASTE OF SPAIN</h2>
+</div>
+<p>
+Spanish cuisine is a celebration of regional flavors and
+culinary traditions. Enjoy authentic paella, tapas, tortilla
+española, churros with chocolate, jamón and fresh seafood.
+From lively food markets to traditional family restaurants,
+discover the delicious culture of Spain one dish at a time.
+</p>
+</div>
+</section>
+
+<!-- JOURNEY -->
+<section>
+<div class="section-heading">
+<span>EXPERIENCE THE COUNTRY</span>
+<h2>PLAN YOUR JOURNEY</h2>
+</div>
+
+<div class="journey">
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1200&q=85"
+alt="Spain historic architecture">
+
+<div>
+<h2 style="font-family:'Playfair Display',serif;font-size:32px;margin-bottom:15px;">
+A Journey Through Beautiful Spain
+</h2>
+<p>
+Begin in Madrid and experience its royal landmarks,
+beautiful avenues and world-class museums.
+Continue to Barcelona for Gaudí's architectural wonders,
+Mediterranean scenery and lively neighborhoods.
+</p>
+<br>
+<p>
+Travel south to Seville and Granada to discover the
+extraordinary heritage of Andalusia, including the
+Alhambra and historic Moorish architecture.
+</p>
+<br>
+<p>
+Every destination offers a different perspective on
+Spain's art, culture, traditions and unforgettable beauty.
+</p>
+</div>
+</div>
+</section>
+
+<!-- ITINERARY -->
+<section id="itinerary">
+<div class="section-heading">
+<span>SAMPLE TRAVEL PLAN</span>
+<h2>ITINERARY</h2>
+<p>A suggested seven-day introduction to Spain.</p>
+</div>
+
+<div class="itinerary-list">
+
+<div class="day">
+<h3>DAY 1 — ARRIVAL IN MADRID</h3>
+<p>Arrive in Madrid and explore the historic city center, Gran Vía and beautiful plazas.</p>
+</div>
+
+<div class="day">
+<h3>DAY 2 — MADRID HERITAGE</h3>
+<p>Visit the Royal Palace, Retiro Park and the famous museums of Madrid.</p>
+</div>
+
+<div class="day">
+<h3>DAY 3 — BARCELONA</h3>
+<p>Travel to Barcelona and admire the Sagrada Família and the city's extraordinary architecture.</p>
+</div>
+
+<div class="day">
+<h3>DAY 4 — BARCELONA DISCOVERY</h3>
+<p>Explore Park Güell, the Gothic Quarter and the beautiful Mediterranean waterfront.</p>
+</div>
+
+<div class="day">
+<h3>DAY 5 — SEVILLE</h3>
+<p>Discover the Royal Alcázar, Seville Cathedral, Giralda and Plaza de España.</p>
+</div>
+
+<div class="day">
+<h3>DAY 6 — GRANADA</h3>
+<p>Explore the magnificent Alhambra and discover the charm of Granada's historic neighborhoods.</p>
+</div>
+
+<div class="day">
+<h3>DAY 7 — DEPARTURE</h3>
+<p>Enjoy your final Spanish breakfast, shopping and departure preparations.</p>
+</div>
+
+</div>
+</section>
+
+<!-- TRAVEL TIPS -->
+<section id="travel-tips">
+<div class="section-heading">
+<span>TRAVEL SMART</span>
+<h2>TRAVEL TIPS</h2>
+</div>
+
+<div class="tips-grid">
+
+<div class="tip">
+<h3>01. BEST TIME TO VISIT</h3>
+<p>Spring and autumn are popular for comfortable sightseeing weather. Summer is ideal for coastal holidays and festivals.</p>
+</div>
+
+<div class="tip">
+<h3>02. TRANSPORTATION</h3>
+<p>Spain has an extensive railway network, high-speed trains, buses and city public transportation.</p>
+</div>
+
+<div class="tip">
+<h3>03. LOCAL CURRENCY</h3>
+<p>Spain uses the Euro (€). Carry a payment card and some cash for smaller purchases.</p>
+</div>
+
+<div class="tip">
+<h3>04. LANGUAGE</h3>
+<p>Spanish is the official national language. Catalan, Galician and Basque are also official in their respective regions.</p>
+</div>
+
+<div class="tip">
+<h3>05. TRAVEL DOCUMENTS</h3>
+<p>Check passport validity, applicable Schengen visa requirements, travel insurance and entry rules before departure.</p>
+</div>
+
+<div class="tip">
+<h3>06. LOCAL ETIQUETTE</h3>
+<p>Respect local customs, religious landmarks and regional traditions. Keep personal belongings secure in crowded places.</p>
+</div>
+
+</div>
+</section>
+
+<!-- RESPONSIBLE TRAVEL -->
+<section>
+<div class="section-heading">
+<span>RESPECT THE PLACES YOU VISIT</span>
+<h2>TRAVEL RESPONSIBLY</h2>
+</div>
+
+<div class="overview">
+<p>
+Preserve Spain's historic monuments, natural landscapes
+and cultural heritage. Respect local communities, follow
+heritage-site guidelines, reduce waste and support
+independent businesses. Travel thoughtfully and help
+keep Spain beautiful for future generations.
+</p>
+</div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section>
+<div class="section-heading">
+<span>BEAUTY IN EVERY FRAME</span>
+<h2>PHOTO GALLERY</h2>
+</div>
+
+<div class="gallery">
+
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1598605272254-16f0c0c6d4b2?auto=format&fit=crop&w=800&q=85"
+alt="Sagrada Familia">
+
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=800&q=85"
+alt="Alhambra">
+
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1559386484-97dfc0e15539?auto=format&fit=crop&w=800&q=85"
+alt="Plaza de España">
+
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=800&q=85"
+alt="Park Guell">
+
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=800&q=85"
+alt="Madrid">
+
+<img loading="lazy"
+src="https://images.unsplash.com/photo-1555990793-da11153b2473?auto=format&fit=crop&w=800&q=85"
+alt="Cordoba">
+
+</div>
+</section>
+
+<!-- FACEBOOK SHARE -->
+<div class="share-section">
+<div class="eyebrow">SHARE THE BEAUTY OF SPAIN</div>
+
+<h2 style="font-family:'Playfair Display',serif;">
+Share This Destination
+</h2>
+
+<p style="color:#aaa;font-size:12px;">
+Let your friends discover Spain with FWORLD Travel Guide.
+</p>
+
+<a class="share-btn"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Fspain.html"
+target="_blank"
+rel="noopener noreferrer">
+SHARE ON FACEBOOK
+</a>
+</div>
+
+<!-- PLAN YOUR TRIP -->
+<section class="plan" id="plan-your-trip">
+<div class="plan-inner">
+
+<div class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</div>
+
+<h2>PLAN YOUR TRIP</h2>
+
+<p>
+Dreaming of Spain? Let FWORLD Travel Guide help you
+take the next step toward your European adventure.
+</p>
+
+<a href="https://www.fworld.online/#contact" class="plan-btn">
+INQUIRE NOW
+</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2027 <span>FWORLD TRAVEL GUIDE</span> • ALL RIGHTS RESERVED</p>
+<p style="margin-top:8px;">DISCOVER • EXPERIENCE • EXPLORE</p>
+</footer>
+
+</body>
+</html>
 
