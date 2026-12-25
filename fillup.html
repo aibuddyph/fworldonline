@@ -1,1 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Plan Your Trip | FWORLD Travel Guide</title>
+<meta name="description" content="Plan your next adventure with FWORLD Travel Guide and FMSI Travel and Tours. Send us your travel inquiry.">
+
+<meta property="og:title" content="Plan Your Trip | FWORLD Travel Guide">
+<meta property="og:description" content="Your next adventure starts here. Send us your travel inquiry.">
+<meta property="og:url" content="https://www.fworld.online/fillup.html">
+<meta property="og:type" content="website">
+
+<style>
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body {
+font-family:Arial, Helvetica, sans-serif;
+background:#f7f6f2;
+color:#222;
+line-height:1.6;
+}
+
+.top {
+background:#090909;
+color:#d9ba77;
+text-align:center;
+padding:20px 15px;
+letter-spacing:3px;
+font-size:13px;
+font-weight:bold;
+}
+
+nav {
+background:#151515;
+padding:14px;
+text-align:center;
+}
+
+nav a {
+color:#fff;
+text-decoration:none;
+font-size:11px;
+letter-spacing:1.5px;
+margin:0 12px;
+}
+
+nav a:hover {
+color:#d9ba77;
+}
+
+.hero {
+background:linear-gradient(120deg,#151515,#343027);
+color:white;
+text-align:center;
+padding:55px 20px;
+}
+
+.hero .small {
+color:#dfc17e;
+letter-spacing:4px;
+font-size:11px;
+margin-bottom:12px;
+}
+
+.hero h1 {
+font-family:Georgia,serif;
+font-size:clamp(34px,7vw,55px);
+font-weight:normal;
+margin-bottom:12px;
+}
+
+.hero p {
+max-width:570px;
+margin:auto;
+color:#e1e1e1;
+font-size:14px;
+}
+
+.container {
+width:92%;
+max-width:760px;
+margin:40px auto;
+}
+
+.form-card {
+background:white;
+padding:clamp(20px,5vw,42px);
+border-radius:15px;
+box-shadow:0 8px 35px rgba(0,0,0,.07);
+border:1px solid #e8e3d8;
+}
+
+.welcome {
+text-align:center;
+margin-bottom:30px;
+}
+
+.welcome h2 {
+font-family:Georgia,serif;
+font-size:27px;
+font-weight:normal;
+color:#26221b;
+}
+
+.welcome p {
+color:#777;
+font-size:13px;
+margin-top:7px;
+}
+
+.step {
+margin:30px 0 17px;
+padding-bottom:9px;
+border-bottom:1px solid #e9e3d7;
+color:#9b793b;
+font-size:13px;
+letter-spacing:1.5px;
+font-weight:bold;
+}
+
+.field {
+margin-bottom:18px;
+}
+
+label {
+display:block;
+margin-bottom:7px;
+font-size:13px;
+font-weight:bold;
+color:#333;
+}
+
+input, select, textarea {
+width:100%;
+padding:14px;
+border:1px solid #dedbd4;
+border-radius:8px;
+background:#fcfbf8;
+font-family:Arial,sans-serif;
+font-size:14px;
+color:#222;
+outline:none;
+}
+
+input:focus, select:focus, textarea:focus {
+border-color:#b99a5a;
+box-shadow:0 0 0 2px rgba(185,154,90,.12);
+}
+
+textarea {
+resize:vertical;
+min-height:105px;
+}
+
+.row {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.services {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+.service {
+display:flex;
+align-items:center;
+gap:9px;
+padding:13px;
+border:1px solid #e8e3d8;
+border-radius:8px;
+background:#fcfbf8;
+font-size:13px;
+cursor:pointer;
+}
+
+.service input {
+width:17px;
+height:17px;
+accent-color:#a8894e;
+}
+
+.note {
+background:#f7f1e4;
+border-radius:9px;
+padding:17px;
+margin:25px 0;
+color:#675638;
+font-size:12px;
+}
+
+.submit {
+width:100%;
+padding:17px;
+border:0;
+border-radius:8px;
+background:#171717;
+color:#e5c783;
+font-size:13px;
+letter-spacing:2px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.submit:hover {
+background:#b18d4d;
+color:#fff;
+}
+
+.form-message {
+display:none;
+background:#f7f1e4;
+padding:13px;
+border-radius:8px;
+margin-top:15px;
+font-size:13px;
+color:#604d2c;
+}
+
+.contact {
+margin-top:30px;
+text-align:center;
+}
+
+.contact h3 {
+font-family:Georgia,serif;
+font-size:24px;
+font-weight:normal;
+margin-bottom:7px;
+}
+
+.contact p {
+color:#777;
+font-size:13px;
+margin-bottom:17px;
+}
+
+.contact-buttons {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+}
+
+.contact-btn {
+display:block;
+padding:13px 7px;
+border-radius:8px;
+text-decoration:none;
+font-size:12px;
+font-weight:bold;
+color:white;
+}
+
+.whatsapp { background:#25a75a; }
+.viber { background:#665cac; }
+.telegram { background:#229ed9; }
+
+.social {
+margin-top:22px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.social a {
+padding:11px 15px;
+border:1px solid #c6b58e;
+border-radius:7px;
+text-decoration:none;
+color:#5e4b27;
+font-size:12px;
+font-weight:bold;
+}
+
+.email {
+margin-top:22px;
+color:#666;
+font-size:13px;
+}
+
+.email a {
+color:#80642e;
+text-decoration:none;
+}
+
+.back {
+display:block;
+text-align:center;
+margin:30px auto;
+color:#80642e;
+text-decoration:none;
+font-size:12px;
+letter-spacing:1px;
+}
+
+footer {
+background:#090909;
+color:#999;
+text-align:center;
+padding:25px 15px;
+font-size:11px;
+letter-spacing:1px;
+}
+
+@media(max-width:550px) {
+.row {
+grid-template-columns:1fr;
+gap:0;
+}
+
+.services {
+grid-template-columns:1fr;
+}
+
+.contact-buttons {
+grid-template-columns:1fr;
+}
+
+nav a {
+margin:0 6px;
+font-size:9px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">FWORLD TRAVEL GUIDE</div>
+
+<nav>
+<a href="travelguide2027.html">HOME</a>
+<a href="travelguide2027.html#destinations">DESTINATIONS</a>
+<a href="travelguide2027.html#contact">CONTACT</a>
+</nav>
+
+<header class="hero">
+<div class="small">YOUR JOURNEY STARTS HERE</div>
+<h1>Plan Your Trip</h1>
+<p>
+Tell us where you want to go. We'll help you explore
+travel options and plan an unforgettable journey.
+</p>
+</header>
+
+<main class="container">
+
+<div class="form-card">
+
+<div class="welcome">
+<h2>Let's Get You There!</h2>
+<p>Complete the details below. It only takes a few minutes.</p>
+</div>
+
+<form id="travelForm">
+
+<div class="step">01 — YOUR PERSONAL DETAILS</div>
+
+<div class="field">
+<label for="fullname">Full Name *</label>
+<input id="fullname" name="fullname" type="text"
+placeholder="Enter your full name" required>
+</div>
+
+<div class="row">
+<div class="field">
+<label for="email">Email Address *</label>
+<input id="email" name="email" type="email"
+placeholder="you@example.com" required>
+</div>
+
+<div class="field">
+<label for="phone">Mobile Number *</label>
+<input id="phone" name="phone" type="tel"
+placeholder="+63 ..." required>
+</div>
+</div>
+
+<div class="step">02 — YOUR TRAVEL PLANS</div>
+
+<div class="field">
+<label for="destination">Where would you like to go? *</label>
+<input id="destination" name="destination" type="text"
+placeholder="Example: Japan, Paris, Boracay..." required>
+</div>
+
+<div class="field">
+<label for="departure">Departure From</label>
+<input id="departure" name="departure" type="text"
+placeholder="Example: Davao, Manila, Cebu">
+</div>
+
+<div class="row">
+<div class="field">
+<label for="departDate">Departure Date *</label>
+<input id="departDate" name="departDate" type="date" required>
+</div>
+
+<div class="field">
+<label for="returnDate">Return Date</label>
+<input id="returnDate" name="returnDate" type="date">
+</div>
+</div>
+
+<div class="step">03 — NUMBER OF TRAVELLERS</div>
+
+<div class="row">
+<div class="field">
+<label for="adults">Adults *</label>
+<select id="adults" name="adults" required>
+<option value="1">1 Adult</option>
+<option value="2" selected>2 Adults</option>
+<option value="3">3 Adults</option>
+<option value="4">4 Adults</option>
+<option value="5">5 Adults</option>
+<option value="6">6 Adults</option>
+<option value="7">7 Adults</option>
+<option value="8">8 Adults</option>
+<option value="9">9 Adults</option>
+<option value="10">10 Adults</option>
+<option value="11+">More than 10</option>
+</select>
+</div>
+
+<div class="field">
+<label for="children">Children</label>
+<select id="children" name="children">
+<option value="0" selected>0 Children</option>
+<option value="1">1 Child</option>
+<option value="2">2 Children</option>
+<option value="3">3 Children</option>
+<option value="4">4 Children</option>
+<option value="5">5 Children</option>
+<option value="6+">More than 5</option>
+</select>
+</div>
+</div>
+
+<div class="step">04 — WHAT SERVICES DO YOU NEED?</div>
+
+<div class="services">
+<label class="service">
+<input type="checkbox" name="services" value="Airline Tickets">
+Airline Tickets
+</label>
+
+<label class="service">
+<input type="checkbox" name="services" value="Hotel Accommodation">
+Hotel Accommodation
+</label>
+
+<label class="service">
+<input type="checkbox" name="services" value="Tour Packages">
+Tour Packages
+</label>
+
+<label class="service">
+<input type="checkbox" name="services" value="Travel Insurance">
+Travel Insurance
+</label>
+
+<label class="service">
+<input type="checkbox" name="services" value="Visa Assistance">
+Visa Assistance
+</label>
+
+<label class="service">
+<input type="checkbox" name="services" value="Complete Travel Arrangement">
+Complete Travel Arrangement
+</label>
+</div>
+
+<div class="step">05 — TELL US MORE</div>
+
+<div class="field">
+<label for="budget">Estimated Budget Per Person</label>
+<select id="budget" name="budget">
+<option value="">Select your budget (optional)</option>
+<option>Below ₱10,000</option>
+<option>₱10,000 – ₱20,000</option>
+<option>₱20,001 – ₱50,000</option>
+<option>₱50,001 – ₱100,000</option>
+<option>Above ₱100,000</option>
+<option>Not yet decided</option>
+</select>
+</div>
+
+<div class="field">
+<label for="message">Additional Requests or Questions</label>
+<textarea id="message" name="message"
+placeholder="Tell us about your preferred activities, hotel, special requests or other questions..."></textarea>
+</div>
+
+<div class="note">
+<strong>PLEASE NOTE:</strong><br>
+Submitting an inquiry does not confirm a booking
+or require payment. Our travel team will contact
+you to discuss your travel requirements.
+</div>
+
+<button class="submit" type="submit">
+SEND MY TRAVEL INQUIRY
+</button>
+
+<div class="form-message" id="formMessage" role="status">
+Your inquiry details are ready. WhatsApp will open
+so you can review and send your message.
+</div>
+
+</form>
+
+<div class="contact">
+<h3>Prefer to Chat Directly?</h3>
+<p>Our team is just one message away.</p>
+
+<div class="contact-buttons">
+
+<a class="contact-btn whatsapp"
+href="https://wa.me/639205535280"
+target="_blank" rel="noopener">
+WHATSAPP
+</a>
+
+<a class="contact-btn viber"
+href="viber://chat?number=%2B639205535280">
+VIBER
+</a>
+
+<a class="contact-btn telegram"
+href="https://t.me/azurepearlph"
+target="_blank" rel="noopener">
+TELEGRAM
+</a>
+
+</div>
+
+<div class="social">
+<a href="https://www.facebook.com/share/1EAodJo1SF/?mibextid=wwXIfr"
+target="_blank" rel="noopener">
+AZURE PEARL FACEBOOK
+</a>
+
+<a href="https://www.facebook.com/share/16fZr9Qhgfv/?mibextid=wwXIfr"
+target="_blank" rel="noopener">
+FMSI TRAVEL AND TOURS
+</a>
+</div>
+
+<div class="email">
+EMAIL US<br><br>
+<a href="mailto:fmsitravel@gmail.com">fmsitravel@gmail.com</a>
+<br>
+<a href="mailto:azurepearlph@gmail.com">azurepearlph@gmail.com</a>
+</div>
+
+</div>
+
+</div>
+
+<a class="back" href="travelguide2027.html">
+← BACK TO FWORLD TRAVEL GUIDE
+</a>
+
+</main>
+
+<footer>
+© 2027 FWORLD TRAVEL GUIDE · FMSI TRAVEL AND TOURS · AZURE PEARL
+</footer>
+
+<script>
+const form = document.getElementById("travelForm");
+
+form.addEventListener("submit", function(event) {
+event.preventDefault();
+
+if (!form.reportValidity()) return;
+
+const get = id => document.getElementById(id).value.trim();
+
+const selectedServices = Array.from(
+document.querySelectorAll('input[name="services"]:checked')
+).map(item => item.value);
+
+const servicesText = selectedServices.length
+? selectedServices.join(", ")
+: "Not specified";
+
+const details = [
+"FWORLD TRAVEL GUIDE - TRAVEL INQUIRY",
+"",
+"PERSONAL DETAILS",
+"Full Name: " + get("fullname"),
+"Email: " + get("email"),
+"Mobile: " + get("phone"),
+"",
+"TRAVEL PLANS",
+"Destination: " + get("destination"),
+"Departure From: " + (get("departure") || "Not specified"),
+"Departure Date: " + get("departDate"),
+"Return Date: " + (get("returnDate") || "Not specified"),
+"",
+"TRAVELLERS",
+"Adults: " + get("adults"),
+"Children: " + get("children"),
+"",
+"REQUESTED SERVICES",
+servicesText,
+"",
+"Estimated Budget: " + (get("budget") || "Not specified"),
+"",
+"Additional Message:",
+get("message") || "None",
+"",
+"Sent through FWORLD Travel Guide"
+].join("\n");
+
+const whatsappURL =
+"https://wa.me/639205535280?text=" + encodeURIComponent(details);
+
+document.getElementById("formMessage").style.display = "block";
+
+window.open(whatsappURL, "_blank", "noopener");
+});
+</script>
+
+</body>
+</html>
