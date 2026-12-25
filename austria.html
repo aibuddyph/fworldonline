@@ -1,1 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Austria Travel Guide | FWORLD Travel Guide</title>
+<meta name="description" content="Explore Austria with FWORLD Travel Guide. Discover Vienna, Salzburg, Hallstatt, Innsbruck, the Austrian Alps and more.">
+<meta name="keywords" content="Austria travel guide, Vienna, Salzburg, Hallstatt, Innsbruck, Austrian Alps, Austria attractions">
+<meta property="og:title" content="Discover Austria | FWORLD Travel Guide">
+<meta property="og:description" content="Explore Austria's imperial cities, alpine landscapes, historic villages and unforgettable attractions.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=1200">
+<meta property="og:url" content="https://www.fworld.online/austria.html">
+<meta property="og:type" content="website">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+font-family: Arial, Helvetica, sans-serif;
+background:#0b0b0b;
+color:#f5f5f5;
+line-height:1.7;
+}
+a { color:inherit; text-decoration:none; }
+.topbar {
+background:#080808;
+border-bottom:1px solid #a88945;
+padding:20px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+}
+.brand {
+color:#d6b56d;
+font-family:Georgia,serif;
+font-size:21px;
+letter-spacing:2px;
+font-weight:bold;
+}
+nav { display:flex; gap:22px; flex-wrap:wrap; }
+nav a {
+font-size:12px;
+letter-spacing:1.5px;
+color:#eee;
+transition:.3s;
+}
+nav a:hover { color:#d6b56d; }
+.hero {
+min-height:620px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:70px 20px;
+background:
+linear-gradient(rgba(0,0,0,.38),rgba(0,0,0,.76)),
+url("https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=2000") center/cover no-repeat;
+}
+.hero-content { max-width:850px; }
+.eyebrow {
+color:#e0c17a;
+letter-spacing:5px;
+font-size:12px;
+margin-bottom:20px;
+}
+h1 {
+font-family:Georgia,serif;
+font-size:clamp(48px,8vw,88px);
+letter-spacing:5px;
+line-height:1.1;
+margin-bottom:22px;
+}
+.hero p { max-width:680px; margin:auto; color:#eee; font-size:17px; }
+.gold-line { width:75px; height:2px; background:#c9a75d; margin:25px auto; }
+.section { padding:80px 7%; }
+.section-heading { text-align:center; margin-bottom:45px; }
+.section-heading small {
+color:#d6b56d;
+letter-spacing:4px;
+font-size:11px;
+}
+h2 {
+font-family:Georgia,serif;
+font-size:clamp(30px,4vw,43px);
+font-weight:normal;
+margin-top:10px;
+}
+.intro {
+max-width:900px;
+margin:auto;
+text-align:center;
+color:#ccc;
+font-size:16px;
+}
+.intro p + p { margin-top:18px; }
+.dark-section { background:#111; }
+.attractions {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+.place-card {
+background:#181818;
+border:1px solid #292929;
+transition:.3s;
+overflow:hidden;
+}
+.place-card:hover {
+transform:translateY(-5px);
+border-color:#b99a57;
+}
+.place-card img {
+width:100%;
+height:230px;
+object-fit:cover;
+display:block;
+}
+.place-info { padding:22px; }
+.place-info h3 {
+color:#e0c17a;
+font-family:Georgia,serif;
+font-size:22px;
+font-weight:normal;
+margin-bottom:10px;
+}
+.place-info p { color:#bbb; font-size:14px; }
+.food-grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+.food-item {
+background:#171717;
+padding:25px;
+border-left:2px solid #b99a57;
+}
+.food-item h3 {
+font-family:Georgia,serif;
+color:#e0c17a;
+font-size:21px;
+margin-bottom:8px;
+}
+.food-item p { color:#bbb; font-size:14px; }
+.itinerary {
+max-width:850px;
+margin:auto;
+}
+.day {
+padding:20px 25px;
+margin-bottom:15px;
+background:#171717;
+border-left:3px solid #b99a57;
+}
+.day h3 { color:#e0c17a; font-size:17px; margin-bottom:5px; }
+.day p { color:#c5c5c5; font-size:14px; }
+.tips {
+max-width:850px;
+margin:auto;
+color:#ccc;
+}
+.tips li { margin:12px 0 12px 22px; padding-left:5px; }
+.gallery {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:12px;
+}
+.gallery img {
+width:100%;
+height:240px;
+object-fit:cover;
+display:block;
+transition:.3s;
+}
+.gallery img:hover { opacity:.8; }
+.share-section {
+text-align:center;
+padding:55px 20px;
+background:#111;
+}
+.share-section p { color:#bbb; margin:10px 0 25px; }
+.btn {
+display:inline-block;
+padding:13px 28px;
+background:#c5a45e;
+color:#111;
+font-size:12px;
+font-weight:bold;
+letter-spacing:2px;
+transition:.3s;
+border:1px solid #c5a45e;
+}
+.btn:hover { background:#fff; border-color:#fff; }
+.trip-section {
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.8)),
+url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600") center/cover;
+}
+.trip-section p {
+color:#eee;
+max-width:650px;
+margin:15px auto 28px;
+}
+footer {
+padding:30px 20px;
+text-align:center;
+background:#050505;
+color:#888;
+font-size:12px;
+letter-spacing:1px;
+}
+@media(max-width:900px) {
+.attractions,.food-grid { grid-template-columns:repeat(2,1fr); }
+.gallery { grid-template-columns:repeat(2,1fr); }
+}
+@media(max-width:600px) {
+.topbar { justify-content:center; text-align:center; }
+nav { justify-content:center; gap:13px; }
+nav a { font-size:10px; }
+.hero { min-height:520px; }
+.attractions,.food-grid,.gallery { grid-template-columns:1fr; }
+.place-card img { height:230px; }
+.gallery img { height:230px; }
+.section { padding:60px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+<a class="brand" href="index.html">FWORLD TRAVEL GUIDE</a>
+<nav>
+<a href="index.html">HOME</a>
+<a href="#attractions">ATTRACTIONS</a>
+<a href="#itinerary">ITINERARY</a>
+<a href="#tips">TRAVEL TIPS</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">EUROPE • DESTINATION GUIDE</div>
+<h1>AUSTRIA</h1>
+<div class="gold-line"></div>
+<p>
+Discover a country where imperial elegance meets breathtaking Alpine beauty.
+From Vienna's grand palaces to Hallstatt's lakeside charm, Austria invites
+you to experience history, culture and nature in one unforgettable journey.
+</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<small>WELCOME TO AUSTRIA</small>
+<h2>A Journey Through Alpine Elegance</h2>
+<div class="gold-line"></div>
+</div>
+<div class="intro">
+<p>
+Located in the heart of Central Europe, Austria is a destination of
+magnificent architecture, classical music, charming villages and
+spectacular mountain scenery. Its cities preserve centuries of history,
+while its lakes and Alpine landscapes offer extraordinary outdoor
+experiences.
+</p>
+<p>
+Explore Vienna's imperial heritage, walk through Salzburg's historic
+streets, admire Hallstatt's picture-perfect setting and discover the
+mountain beauty of Tyrol. Whether you love culture, food, adventure or
+peaceful scenery, Austria offers something memorable in every season.
+</p>
+</div>
+</section>
+
+<section class="section dark-section" id="attractions">
+<div class="section-heading">
+<small>DISCOVER THE COUNTRY</small>
+<h2>Must-Visit Attractions</h2>
+<div class="gold-line"></div>
+<p style="color:#aaa">Explore Austria's most iconic places and unforgettable views.</p>
+</div>
+
+<div class="attractions">
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=900" alt="Vienna Austria city architecture">
+<div class="place-info">
+<h3>1. Vienna</h3>
+<p>Austria's elegant capital is celebrated for imperial palaces, grand boulevards, classical music, museums and traditional coffee houses.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1573599852326-2d4da0bbe613?w=900" alt="Schönbrunn Palace Vienna">
+<div class="place-info">
+<h3>2. Schönbrunn Palace</h3>
+<p>Discover the former summer residence of the Habsburg imperial family, surrounded by magnificent gardens and historic architecture.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?w=900" alt="Salzburg historic city">
+<div class="place-info">
+<h3>3. Salzburg</h3>
+<p>Walk through the UNESCO-listed historic centre, admire Baroque architecture and explore the birthplace of Wolfgang Amadeus Mozart.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900" alt="Hallstatt alpine lake and mountains">
+<div class="place-info">
+<h3>4. Hallstatt</h3>
+<p>A beautiful lakeside village framed by dramatic mountains, known for its historic charm and remarkable Alpine scenery.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?w=900" alt="Innsbruck Austria alpine city">
+<div class="place-info">
+<h3>5. Innsbruck</h3>
+<p>Experience an Alpine city surrounded by mountain peaks, with a charming old town and the famous Golden Roof.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Austrian Alps mountain lake">
+<div class="place-info">
+<h3>6. Austrian Alps</h3>
+<p>Enjoy spectacular mountain scenery, hiking trails, winter sports and scenic villages across Austria's breathtaking Alpine regions.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Grossglockner High Alpine Road landscape">
+<div class="place-info">
+<h3>7. Grossglockner High Alpine Road</h3>
+<p>Take in dramatic mountain panoramas along one of Europe's most impressive scenic high mountain roads.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=900" alt="Wachau Valley Austria river landscape">
+<div class="place-info">
+<h3>8. Wachau Valley</h3>
+<p>Explore a beautiful Danube landscape of vineyards, historic towns, abbeys and riverside scenery recognised by UNESCO.</p>
+</div>
+</article>
+
+<article class="place-card">
+<img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=900" alt="Melk Abbey Austria">
+<div class="place-info">
+<h3>9. Melk Abbey</h3>
+<p>Admire an extraordinary Baroque Benedictine abbey overlooking the Danube, famous for its architecture, collections and gardens.</p>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">
+<small>THE TASTE OF AUSTRIA</small>
+<h2>Food & Culture</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="food-grid">
+<div class="food-item">
+<h3>Wiener Schnitzel</h3>
+<p>A classic Austrian dish of thin breaded veal, traditionally served with lemon and side dishes.</p>
+</div>
+<div class="food-item">
+<h3>Apfelstrudel</h3>
+<p>A beloved pastry filled with apples, cinnamon and raisins, often enjoyed with coffee or vanilla sauce.</p>
+</div>
+<div class="food-item">
+<h3>Sachertorte</h3>
+<p>A famous Viennese chocolate cake traditionally layered with apricot jam.</p>
+</div>
+<div class="food-item">
+<h3>Viennese Coffee Houses</h3>
+<p>Enjoy Austria's celebrated café culture, where coffee, conversation and elegant interiors come together.</p>
+</div>
+<div class="food-item">
+<h3>Classical Music</h3>
+<p>Experience the musical legacy of Mozart, Strauss and other celebrated composers through concerts and performances.</p>
+</div>
+<div class="food-item">
+<h3>Alpine Traditions</h3>
+<p>Discover regional festivals, traditional crafts, mountain villages and the warm hospitality of Austria's regions.</p>
+</div>
+</div>
+</section>
+
+<section class="section dark-section" id="itinerary">
+<div class="section-heading">
+<small>PLAN YOUR JOURNEY</small>
+<h2>Suggested 8-Day Austria Itinerary</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="itinerary">
+<div class="day">
+<h3>Day 1 – Arrive in Vienna</h3>
+<p>Settle in and explore the historic city centre, St. Stephen's Cathedral and traditional Viennese streets.</p>
+</div>
+<div class="day">
+<h3>Day 2 – Imperial Vienna</h3>
+<p>Visit Schönbrunn Palace, Hofburg Palace and the Belvedere area. Enjoy a Viennese coffee house experience.</p>
+</div>
+<div class="day">
+<h3>Day 3 – Vienna to Salzburg</h3>
+<p>Travel to Salzburg and discover its charming Old Town, Mozart-related landmarks and historic squares.</p>
+</div>
+<div class="day">
+<h3>Day 4 – Salzburg Highlights</h3>
+<p>Explore Hohensalzburg Fortress, Mirabell Gardens and the city's beautiful Baroque architecture.</p>
+</div>
+<div class="day">
+<h3>Day 5 – Hallstatt Excursion</h3>
+<p>Spend the day discovering Hallstatt, its lakeside scenery and the surrounding Salzkammergut region.</p>
+</div>
+<div class="day">
+<h3>Day 6 – Innsbruck</h3>
+<p>Travel to Innsbruck and explore the Golden Roof, historic streets and mountain views.</p>
+</div>
+<div class="day">
+<h3>Day 7 – Alpine Adventure</h3>
+<p>Enjoy an Alpine excursion, mountain viewpoints or a scenic drive depending on the season and road conditions.</p>
+</div>
+<div class="day">
+<h3>Day 8 – Departure</h3>
+<p>Enjoy a relaxed breakfast, pick up souvenirs and prepare for your onward journey.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="tips">
+<div class="section-heading">
+<small>TRAVEL SMART</small>
+<h2>Travel Tips for Austria</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="tips">
+<ul>
+<li><strong>Best time to visit:</strong> Spring and autumn are excellent for city sightseeing. Summer is popular for lakes and hiking, while winter is ideal for snow activities and seasonal markets.</li>
+<li><strong>Currency:</strong> Austria uses the Euro (€).</li>
+<li><strong>Language:</strong> German is the official language. English is commonly understood in many tourist areas.</li>
+<li><strong>Transportation:</strong> Trains connect major cities and many popular destinations. Check connections and schedules when planning regional trips.</li>
+<li><strong>Clothing:</strong> Bring comfortable walking shoes and layers. Mountain weather can change quickly.</li>
+<li><strong>Mountain travel:</strong> Check seasonal opening dates, weather and road conditions before visiting Alpine routes.</li>
+<li><strong>Booking:</strong> Reserve popular accommodation and major attractions in advance, especially during peak travel periods.</li>
+<li><strong>Travel documents:</strong> Check current entry, visa and travel requirements for your nationality before departure.</li>
+</ul>
+</div>
+</section>
+
+<section class="section dark-section">
+<div class="section-heading">
+<small>PICTURESQUE AUSTRIA</small>
+<h2>Destination Gallery</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=900" alt="Austria city scenery">
+<img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?w=900" alt="Salzburg scenery">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900" alt="Alpine mountain landscape">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Mountain lake">
+<img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=900" alt="River valley scenery">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Mountain road scenery">
+</div>
+</section>
+
+<section class="share-section">
+<h2>Share the Beauty of Austria</h2>
+<p>Know someone dreaming of an Austrian getaway? Share this travel guide.</p>
+<a class="btn"
+href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.fworld.online%2Faustria.html"
+target="_blank" rel="noopener">
+SHARE ON FACEBOOK
+</a>
+</section>
+
+<section class="trip-section">
+<div class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</div>
+<h2>PLAN YOUR AUSTRIA TRIP</h2>
+<p>
+Ready to experience Austria? Let us help you plan your next European
+adventure, from city discoveries to unforgettable Alpine escapes.
+</p>
+<a class="btn" href="https://www.fworld.online/#contact">PLAN YOUR TRIP</a>
+</section>
+
+<footer>
+© 2027 FWORLD TRAVEL GUIDE. ALL RIGHTS RESERVED.
+<br><br>
+EXPLORE THE WORLD. DISCOVER YOUR STORY.
+</footer>
+
+</body>
+</html>
 
