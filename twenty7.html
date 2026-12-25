@@ -74,6 +74,142 @@ border-radius: 5px;
 background: #d97706;
 }
 
+/* OTHER BOOKS & PUBLICATIONS */
+
+.other-publications {
+padding: 70px 6%;
+background: #f7f7f7;
+color: #111;
+}
+
+.publication-heading {
+text-align: center;
+margin-bottom: 45px;
+}
+
+.publication-heading p {
+letter-spacing: 4px;
+font-size: 11px;
+color: #a17c37;
+}
+
+.publication-heading h2 {
+font-size: 28px;
+letter-spacing: 2px;
+margin: 12px 0;
+}
+
+.publication-heading span {
+color: #666;
+font-size: 14px;
+}
+
+.book-card {
+max-width: 1100px;
+margin: auto;
+display: grid;
+grid-template-columns: 0.85fr 1.15fr;
+gap: 35px;
+align-items: center;
+background: #fff;
+padding: 35px;
+border: 1px solid #e5e5e5;
+border-radius: 10px;
+}
+
+.book-label {
+color: #a17c37;
+letter-spacing: 3px;
+font-size: 11px;
+font-weight: bold;
+}
+
+.book-details h2 {
+font-size: 34px;
+letter-spacing: 2px;
+margin: 15px 0;
+}
+
+.book-details h3 {
+font-size: 18px;
+line-height: 1.5;
+}
+
+.book-description {
+color: #666;
+line-height: 1.8;
+font-size: 14px;
+}
+
+.book-includes {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+margin: 25px 0;
+}
+
+.book-includes span {
+border: 1px solid #c5a15c;
+padding: 8px 10px;
+font-size: 10px;
+letter-spacing: 1px;
+}
+
+.book-download {
+display: inline-block;
+background: #000;
+color: #fff;
+padding: 15px 22px;
+text-decoration: none;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 1px;
+border-radius: 4px;
+transition: 0.3s;
+}
+
+.book-download:hover {
+background: #c28b32;
+}
+
+.book-preview {
+width: 100%;
+height: 600px;
+overflow: hidden;
+border: 1px solid #ddd;
+border-radius: 6px;
+}
+
+.book-preview iframe {
+width: 100%;
+height: 100%;
+border: 0;
+}
+
+@media (max-width: 768px) {
+.book-card {
+grid-template-columns: 1fr;
+padding: 22px;
+}
+
+.publication-heading h2 {
+font-size: 22px;
+}
+
+.book-details h2 {
+font-size: 28px;
+}
+
+.book-preview {
+height: 480px;
+}
+
+.book-download {
+display: block;
+text-align: center;
+}
+
+
 footer {
 background: #000;
 color: white;
@@ -129,6 +265,52 @@ background: #d97706;
 
 </section>
 
+<!-- OTHER BOOKS & PUBLICATIONS -->
+<section class="other-publications">
+
+<div class="publication-heading">
+<p>FWORLD DIGITAL LIBRARY</p>
+<h2>OTHER BOOKS & PUBLICATIONS</h2>
+<span>Ideas, wisdom and inspiration for everyday living.</span>
+</div>
+
+<div class="book-card">
+
+<div class="book-details">
+<p class="book-label">FEATURED BOOK</p>
+
+<h2>THE HIDDEN KEY</h2>
+
+<h3>43 Laws That I Learned in Life, Love and In-Between.</h3>
+
+<p class="book-description">
+A collection of life lessons, reflections and wisdom,
+together with a special 2027 Calendar and Planner.
+</p>
+
+<div class="book-includes">
+<span>43 LAWS</span>
+<span>2027 CALENDAR</span>
+<span>2027 PLANNER</span>
+</div>
+
+<a class="book-download"
+href="https://drive.google.com/uc?export=download&id=1-EIECmefgI9EjmdIJ71Pwi1DqlbMUN5e"
+target="_blank">
+↓ DOWNLOAD THE BOOK (PDF)
+</a>
+</div>
+
+<div class="book-preview">
+<iframe
+src="https://drive.google.com/file/d/1-EIECmefgI9EjmdIJ71Pwi1DqlbMUN5e/preview"
+allow="autoplay">
+</iframe>
+</div>
+
+</div>
+
+</section>
 <footer>
 © 2027 FWORLD ONLINE
 <br>
